@@ -1,0 +1,29 @@
+# DBPL 1997 (6th DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Sophie Cluet {Sophie Cluet Dblpcxsophiecluet} [organizer]; Richard Hull {Richard Hull Dblphxrichardhull} [organizer]
+@session Papers | 
+Eucil, Tarski, and Engler Encompassed (Preliminary Report) | Jan Paredaens {Jan Paredaens Dblppxjparedaens}; Bart Kuijpers {Bart Kuijpers Dblpkxbartkuijpers}; Gabriel M. Kuper {Gabriel M. Kuper Dblphbxeaia}; Luc Vandeurzen {Luc Vandeurzen Dblpabxbaaf}
+Functional Programming: An Angry Half-Dozen | Philip Wadler {Philip Wadler Dblpwxphilipwadler}
+Panel Session: Metadata for Database Interoperation | Sophie Cluet {Sophie Cluet Dblpcxsophiecluet}; Richard Connor {Richard C. H. Connor Dblpcxrchconnor}; Richard Hull {Richard Hull Dblphxrichardhull}; David Maier {David Maier Dblpmxdavidmaier}; Florian Matthes {Florian Matthes Dblpmxflorianmatthes}; Dan Suciu {Dan Suciu Dblpsxdansuciu}
+DEDALE, A Spatial Constraint Database | Stéphane Grumbach {Stéphane Grumbach Dblpgxsgrumbach}; Philippe Rigaux {Philippe Rigaux Dblprxprigaux}; Michel Scholl {Michel Scholl Dblpsxmichelscholl}; Luc Segoufin {Luc Segoufin Dblpsxlucsegoufin}
+Degrees of Monotonicity of Spatial Transformations | Bart Kuijpers {Bart Kuijpers Dblpkxbartkuijpers}
+Constrained Matching is Type Safe | Suad Alagic {Suad Alagic Dblpaxsuadalagic}
+Existentially Quantified Procedures: A Mechanism for Abstracting Type in Dynamic Typing Constructs | Richard Connor {Richard C. H. Connor Dblpcxrchconnor}
+Querying String Databases with Transducers | Anthony J. Bonner {Anthony J. Bonner Dblpbxajbonner}; Giansalvatore Mecca {Giansalvatore Mecca Dblpmxgmecca}
+A Structure-Based Approach to Querying Semi-Structured Data | Mary F. Fernandez {Mary F. Fernandez Dblpfxmaryffernandez}; Lucian Popa {Lucian Popa Dblppxlucianpopa}; Dan Suciu {Dan Suciu Dblpsxdansuciu}
+VQL: A Query Language for Multiversion Databases | Talel Abdessalem {Talel Abdessalem Dblpaxtabdessalem}; Geneviève Jomier {Geneviève Jomier Dblphdxgjfh}
+Object Views and Database Restructuring | Zoé Lacroix {Zoé Lacroix Dblplxzlacroix}; Claude Delobel {Claude Delobel Dblpafxgbb}; Philippe Brèche {Philippe Brèche Dblpigxfhbd}
+Implementing Incremental View Maintenance in Nested Data Models | Akira Kawaguchi {Akira Kawaguchi Dblpjcxfifb}; Daniel F. Lieuwen {Daniel F. Lieuwen Dblplxdflieuwen}; Inderpal Singh Mumick {Inderpal Singh Mumick Dblpmxismumick}; Kenneth A. Ross {Kenneth A. Ross Dblprxkaross}
+Incremental Recomputation of Recursive Queries with Nested Sets and Aggregate Functions | Leonid Libkin {Leonid Libkin Dblplxleonidlibkin}; Limsoon Wong {Limsoon Wong Dblpwxlimsoonwong}
+Towards a Language for the Fully Generic Queries | Catriel Beeri {Catriel Beeri Dblpbxcbeeri}; Tova Milo {Tova Milo Dblpmxtovamilo}; Paula Ta-Shma {Paula Ta-Shma Dblpdixbihh}
+On the Power of Aggregation in Relational Query Languages | Leonid Libkin {Leonid Libkin Dblplxleonidlibkin}; Limsoon Wong {Limsoon Wong Dblpwxlimsoonwong}
+Datalog and Description Logics: Expressive Power | Marco Cadoli {Marco Cadoli Dblpcxmarcocadoli}; Luigi Palopoli {Luigi Palopoli Dblppxluigipalopoli}; Maurizio Lenzerini {Maurizio Lenzerini Dblplxmlenzerini}
+Formal Foundations for Optimising Aggregation Functions in Database Programming Languages | Alexandra Poulovassilis {Alexandra Poulovassilis Dblppxapoulovassilis}; Carol Small {Carol Small Dblpbbxfbjf}
+Querying Multidimensional Databases | Luca Cabibbo {Luca Cabibbo Dblpcxlucacabibbo}; Riccardo Torlone {Riccardo Torlone Dblptxriccardotorlone}
+Integrating Organisational and Transactional Aspects of Cooperative Activities | Frans J. Faase {Frans J. Faase Dblpeixefga}; Susan J. Even {Susan J. Even Dblpchxdjdi}; Rolf A. de By {Rolf A. de By Dblpccxbdda}; Peter M. G. Apers {Peter M. G. Apers Dblpaxpetermgapers}
+Business Conversations: A High-level System Model for Agent Coordination | Florian Matthes {Florian Matthes Dblpmxflorianmatthes}
+Modular Composition of Transaction Programs with Deductive Databases | Anthony J. Bonner {Anthony J. Bonner Dblpbxajbonner}
+Automatic Verification of Transactions on an Object-Oriented Database | David Spelt {David Spelt Dblpfbxcdjc}; Herman Balsters {Herman Balsters Dblpgdxdfgd}
+Static Analysis of Transactions for Conservative Multigranularity Locking | Giuseppe Amato {Giuseppe Amato Dblpfexgif}; Fosca Giannotti {Fosca Giannotti Dblpgxfoscagiannotti}; Gianni Mainetto {Gianni Mainetto Dblpaaxgjjf}

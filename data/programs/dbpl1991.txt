@@ -1,0 +1,34 @@
+# DBPL 1991 (3rd DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Paris C. Kanellakis {Paris C. Kanellakis Dblpkxparisckanellakis} [organizer]; Joachim W. Schmidt {Joachim W. Schmidt Dblpsxjoachimwschmidt} [organizer]
+@session Papers | 
+A Classification of Object-Oriented Database Systems | François Bancilhon {François Bancilhon Dblpcixhbi}
+Structural Recursion as a Query Language | Val Tannen {Val Tannen Dblptxvaltannen}; Peter Buneman {Peter Buneman Dblpbxpeterbuneman}; Shamim A. Naqvi {Shamim A. Naqvi Dblpbgxdaid}
+Design Issues in a Map Language | Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}; Christophe Lécluse {Christophe Lécluse Dblpicxgh}; Paul Philbrow {Paul Philbrow Dblpbgxdfef}; Philippe Richard {Philippe Richard Dblpcjxcgij}
+Bulk Types: Built-In or Add-On? | Florian Matthes {Florian Matthes Dblpmxflorianmatthes}; Joachim W. Schmidt {Joachim W. Schmidt Dblpsxjoachimwschmidt}
+Comprehensions, a Query Notation for DBPLs | Philip W. Trinder {Philip W. Trinder Dblpihxejfd}
+Rationale and Design of BULK | Steve Rozen {Steve Rozen Dblpfhxbeie}; Dennis E. Shasha {Dennis E. Shasha Dblpsxdennisshasha}
+MDM: An Object-Oriented Data Model | Joel E. Richardson {Joel E. Richardson Dblpebxfdi}; Peter M. Schwarz {Peter M. Schwarz Dblpcaxdfgj}
+An Overview of PFL | Carol Small {Carol Small Dblpbbxfbjf}; Alexandra Poulovassilis {Alexandra Poulovassilis Dblppxapoulovassilis}
+Expressiveness and Complexity of Restricted Languages for Complex Objects | Stéphane Grumbach {Stéphane Grumbach Dblpgxsgrumbach}; Victor Vianu {Victor Vianu Dblpvxvictorvianu}
+A Remote Execution Mechanism For Distributed Homogeneous Stable Stores | Alan Dearle {Alan Dearle Dblpdxalandearle}; John Rosenberg {John Rosenberg Dblpbhxdebb}; Francis Vaughan {Francis Vaughan Dblphcxgbid}
+Unifying Programming Languages and Databases: Scoping, Metadata, and Process Communication | T. H. Merrett {T. H. Merrett Dblpmxthmerrett}; Heping Shang {Heping Shang Dblpgaxgjg}
+Implementation of Information System Design Specifications: A Performance Perspective | Brian A. Nixon {Brian A. Nixon Dblpdfxggha}
+Management of Multiple Models: A Metamodel for Conceptual Models | Paolo Atzeni {Paolo Atzeni Dblpaxpatzeni}; Riccardo Torlone {Riccardo Torlone Dblptxriccardotorlone}
+A Pure Calculus of Subtyping, and Applications (Outline) | Luca Cardelli {Luca Cardelli Dblpcxlucacardelli}
+A Type System that Reconsiles Classes and Extents | Peter Buneman {Peter Buneman Dblpbxpeterbuneman}; Atsushi Ohori {Atsushi Ohori Dblpoxatsushiohori}
+A Semantics of Object-Oriented Sets | Herman Balsters {Herman Balsters Dblpgdxdfgd}; Chris C. de Vreeze {Chris C. de Vreeze Dblpahxeehc}
+A Type System for Object-Oriented Database Programming and Querying Languages | Yves Caseau {Yves Caseau Dblpcxyvescaseau}; Laurent Perron {Laurent Perron Dblphdxejgd}
+Objects for a Database Programming Language | Antonio Albano {Antonio Albano Dblpaxaalbano}; Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli}; Renzo Orsini {Renzo Orsini Dblpoxrenzoorsini}
+From LP to LP: Programming with Constraints | Jean-Louis Lassez {Jean-Louis Lassez Dblphhxgeii}
+Optimizing Loops in Database Programming Languages | Daniel F. Lieuwen {Daniel F. Lieuwen Dblplxdflieuwen}; David J. DeWitt {David J. DeWitt Dblpdxdjdewitt}
+A Functional DBPL Revealing High Level Optimizations | Martin Erwig {Martin Erwig Dblpexmerwig}; Udo W. Lipeck {Udo W. Lipeck Dblplxudowlipeck}
+Adapting Relational Optimization Technology to Deductive and Object-Oriented Declarative Database Languages | Rosana S. G. Lanzelotte {Rosana S. G. Lanzelotte Dblphhxgbhf}; Jean-Pierre Cheiney {Jean-Pierre Cheiney Dblpaixcafc}
+Using Type Transformation in Database Implementation | Leonidas Fegaras {Leonidas Fegaras Dblpfxleonidasfegaras}; David W. Stemple {David W. Stemple Dblpsxdavidwstemple}
+Type-safe Linguistic Reflection | David W. Stemple {David W. Stemple Dblpsxdavidwstemple}; Ronald Morrison {Ronald Morrison Dblpicxcbid}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}
+Subtyping and Assignment in Database Programming Languages | Richard C. H. Connor {Richard C. H. Connor Dblpcxrchconnor}; David J. McNally {David J. McNally Dblpijxedcd}; Ronald Morrison {Ronald Morrison Dblpicxcbid}
+Object Behaviors and Scripts | Guozhu Dong {Guozhu Dong Dblpdxguozhudong}; Jianwen Su {Jianwen Su Dblpsxjwsu}
+Integrating Active Concepts into an Object-Oriented database System | Stella Gatziu {Stella Gatziu Dblpjgxbjaf}; Andreas Geppert {Andreas Geppert Dblpgxandreasgeppert}; Klaus R. Dittrich {Klaus R. Dittrich Dblpdxkrdittrich}
+Database Programming with Delayed Updates | Dean Jacobs {Dean Jacobs Dblpjgxcjab}; Richard Hull {Richard Hull Dblphxrichardhull}

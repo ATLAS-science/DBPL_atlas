@@ -1,0 +1,355 @@
+# One row per programme item of DBPL. Read by tools/import_items.py.
+year	kind	title	people	source
+1987	session	Organizers		https://dblp.org/db/conf/dbpl/
+1987	talk	Organizing committee	François Bancilhon [organizer]#28/718;Peter Buneman [organizer]#b/PeterBuneman	https://dblp.org/db/conf/dbpl/
+1987	session	Papers		https://dblp.org/db/conf/dbpl/
+1987	paper	Construction and Calculus of Types for Database Systems	David W. Stemple#s/DavidWStemple;Tim Sheard#s/TimSheard	https://dblp.org/db/conf/dbpl/
+1987	paper	On the Relationship of Congruence Closure and Unification	Paris C. Kanellakis#k/ParisCKanellakis;Peter Z. Revesz#r/PZRevesz	https://dblp.org/db/conf/dbpl/
+1987	paper	Class Hierarchies and Their Complexity	Maurizio Lenzerini#l/MLenzerini	https://dblp.org/db/conf/dbpl/
+1987	paper	Static and Dynamic Type Checking	David C. J. Matthews#81/1541	https://dblp.org/db/conf/dbpl/
+1987	paper	An Algebraic Model of Subtype and Inheritance	Kim B. Bruce#b/KimBBruce;Peter Wegner#w/PeterWegner	https://dblp.org/db/conf/dbpl/
+1987	paper	Orderings and Types in Databases	Atsushi Ohori#o/AtsushiOhori	https://dblp.org/db/conf/dbpl/
+1987	paper	Algorithms for Set Containment Inference	Paolo Atzeni#a/PAtzeni;Douglas Stott Parker Jr.#p/DSParkerJr	https://dblp.org/db/conf/dbpl/
+1987	paper	Intensional Concepts in an Object Database Model	David Beech#39/1371	https://dblp.org/db/conf/dbpl/
+1987	paper	The Vision Object-Oriented Database Management System	Michael Caruso#97/3787;Edward Sciore#44/2304	https://dblp.org/db/conf/dbpl/
+1987	paper	Implementing Functional Databases	Guy Argo#43/2728;John Hughes#h/JohnHughes;Philip W. Trinder#87/4953;Jon Fairbairn#24/2782;John Launchbury#l/JLaunchbury	https://dblp.org/db/conf/dbpl/
+1987	paper	Data Abstraction amd Transaction Processing in the Database Programming Language RAPP	John G. Hughes#h/JohnGHughes;Michelle Connolly#23/174	https://dblp.org/db/conf/dbpl/
+1987	paper	Integration Issues in Implementing Semantic Data Models	Brian A. Nixon#35/6670;John Mylopoulos#m/JohnMylopoulos	https://dblp.org/db/conf/dbpl/
+1987	paper	Sharing, Persistence, and Object-Orientation: A Database Perspective	Setrag Khoshafian#14/6635;Patrick Valduriez#v/PatrickValduriez	https://dblp.org/db/conf/dbpl/
+1987	paper	Polymorphic Names and Iterations	Malcolm P. Atkinson#a/MalcolmPAtkinson;Ronald Morrison#82/2183	https://dblp.org/db/conf/dbpl/
+1987	paper	O2, an Object-Oriented Data Model	Christophe Lécluse#82/67;Philippe Richard#29/2689;Fernando Vélez#56/5816	https://dblp.org/db/conf/dbpl/
+1987	paper	Object-Oriented Type Evolution	Stanley B. Zdonik#z/SBZdonik	https://dblp.org/db/conf/dbpl/
+1987	paper	Semantics for Transactions in Shared Object Worlds	J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/dbpl/
+1987	paper	A Practical Language to Provide Persistence and a rich Typing System	Deborah A. Baker#44/6931;David A. Fisher#90/859;Jonathan C. Shultis#87/4391	https://dblp.org/db/conf/dbpl/
+1987	paper	Semantics of Updates in Logic Programming	Shamim A. Naqvi#16/3083;Ravi Krishnamurthy#97/5651	https://dblp.org/db/conf/dbpl/
+1987	paper	Control and Optimization Strategies in the Implementation of LDL	Ravi Krishnamurthy#97/5651;Carlo Zaniolo#z/CZaniolo	https://dblp.org/db/conf/dbpl/
+1987	paper	COL: A Logic-Based Language for Complex Objects	Serge Abiteboul#a/SergeAbiteboul;Stéphane Grumbach#g/SGrumbach	https://dblp.org/db/conf/dbpl/
+1987	paper	Representing Database Programs as Objects	David Maier#m/DavidMaier	https://dblp.org/db/conf/dbpl/
+1987	paper	Data and Knowledge Model: A Proposal	Maurice A. W. Houtsma#95/4052;Peter M. G. Apers#a/PeterMGApers	https://dblp.org/db/conf/dbpl/
+1987	paper	The Semantics of Update in a Functional Database Programming Language	Rishiyur S. Nikhil#91/346	https://dblp.org/db/conf/dbpl/
+1987	paper	Towards a Formalism for Module Interconnection and Version Selection	Richard Hull#h/RichardHull;Dean Jacobs#96/2901	https://dblp.org/db/conf/dbpl/
+1987	paper	Manipulating Complex Objects	M. Lacroix#53/1650;M. Vanhoedenaghe#44/4097	https://dblp.org/db/conf/dbpl/
+1989	session	Organizers		https://dblp.org/db/conf/dbpl/
+1989	talk	Organizing committee	Richard Hull [organizer]#h/RichardHull;Ronald Morrison [organizer]#82/2183;David W. Stemple [organizer]#s/DavidWStemple	https://dblp.org/db/conf/dbpl/
+1989	session	Papers		https://dblp.org/db/conf/dbpl/
+1989	paper	Questioning Persistent Types	Malcolm P. Atkinson#a/MalcolmPAtkinson	https://dblp.org/db/conf/dbpl/
+1989	paper	Rationale for the Design of Persistence and Query Processing Facilities in the Database Programming Language O++	Rakesh Agrawal#a/RAgrawal;Narain H. Gehani#88/911	https://dblp.org/db/conf/dbpl/
+1989	paper	A Different Tack to Providing Persistence in a Language	Peri L. Tarr#t/PeriLTarr;Jack C. Wileden#w/JackCWileden;Alexander L. Wolf#w/AlexanderLWolf	https://dblp.org/db/conf/dbpl/
+1989	paper	Supporting an Object-Oriented Programming Methodology using PS-Algol	Paul Philbrow#16/3545;David Harper#17/4058;Malcolm P. Atkinson#a/MalcolmPAtkinson	https://dblp.org/db/conf/dbpl/
+1989	paper	Queries and Views in an Object-Oriented Data Model	Umeshwar Dayal#76/2198	https://dblp.org/db/conf/dbpl/
+1989	paper	An Object-Oriented Query Algebra	Gail M. Shaw#81/2278;Stanley B. Zdonik#z/SBZdonik	https://dblp.org/db/conf/dbpl/
+1989	paper	Manipulation of Structured Values in Object-Oriented Databases	Christophe Lécluse#82/67;Philippe Richard#29/2689	https://dblp.org/db/conf/dbpl/
+1989	paper	A Query Language for the O2 Object-Oriented Database System	François Bancilhon#28/718;Sophie Cluet#c/SophieCluet;Claude Delobel#05/611	https://dblp.org/db/conf/dbpl/
+1989	paper	Computational Objects in Object-Oriented Data Models	Jianhua Zhu#71/4551;David Maier#m/DavidMaier	https://dblp.org/db/conf/dbpl/
+1989	paper	Mistaking Identity	Jacob Stein#72/5426;T. Lougenia Anderson#32/5577;David Maier#m/DavidMaier	https://dblp.org/db/conf/dbpl/
+1989	paper	A Framework for Comparing Type Systems for Database Programming Languages	Antonio Albano#a/AAlbano;Alan Dearle#d/AlanDearle;Giorgio Ghelli#g/GiorgioGhelli;Chris D. Marlin#m/ChrisDMarlin;Ronald Morrison#82/2183;Renzo Orsini#o/RenzoOrsini;David W. Stemple#s/DavidWStemple	https://dblp.org/db/conf/dbpl/
+1989	paper	Napier88 - A Database Programming Language?	Alan Dearle#d/AlanDearle;Richard C. H. Connor#c/RCHConnor;Fred Brown#b/AlfredLBrown;Ronald Morrison#82/2183	https://dblp.org/db/conf/dbpl/
+1989	paper	Types for Databases: The Galileo Experience	Antonio Albano#a/AAlbano;Giorgio Ghelli#g/GiorgioGhelli;Renzo Orsini#o/RenzoOrsini	https://dblp.org/db/conf/dbpl/
+1989	paper	The ADABTPL Type System	Leonidas Fegaras#f/LeonidasFegaras;Tim Sheard#s/TimSheard;David W. Stemple#s/DavidWStemple	https://dblp.org/db/conf/dbpl/
+1989	paper	The Type System of DBPL	Florian Matthes#m/FlorianMatthes;Joachim W. Schmidt#s/JoachimWSchmidt	https://dblp.org/db/conf/dbpl/
+1989	paper	Can Object-Oriented Databases be Statically Typed?	Val Tannen#t/ValTannen;Peter Buneman#b/PeterBuneman;Atsushi Ohori#o/AtsushiOhori	https://dblp.org/db/conf/dbpl/
+1989	paper	A Type System for Algebraic Database Programming Languages	Dean Jacobs#96/2901	https://dblp.org/db/conf/dbpl/
+1989	paper	Models of Inheritance	Peter Wegner#w/PeterWegner;Stanley B. Zdonik#z/SBZdonik	https://dblp.org/db/conf/dbpl/
+1989	paper	Support for Data-Intensive Applications: Conceptual Design and Software Development	Alexander Borgida#b/ABorgida;John Mylopoulos#m/JohnMylopoulos;Joachim W. Schmidt#s/JoachimWSchmidt;Ingrid Wetzel#w/IngridWetzel	https://dblp.org/db/conf/dbpl/
+1989	paper	PROQUEL: a PROgramming QUEry Language	Jean-Yves Lingat#25/533;Colette Rolland#r/CRolland	https://dblp.org/db/conf/dbpl/
+1989	paper	An Extensible Rule-Based Language with Complex Objects and data-Functions	Serge Abiteboul#a/SergeAbiteboul;Stéphane Grumbach#g/SGrumbach;Agnès Voisard#v/AVoisard;Emmanuel Waller#w/EmmanuelWaller	https://dblp.org/db/conf/dbpl/
+1989	paper	HiLog as a Platform for Database Languages	Weidong Chen#10/1448-5;Michael Kifer#k/MichaelKifer;David Scott Warren#w/DavidScottWarren	https://dblp.org/db/conf/dbpl/
+1989	paper	"Higher-Order" Logic As a Data Model	Sanjay Manchanda#85/4350	https://dblp.org/db/conf/dbpl/
+1989	paper	Stratification as a Design Principle in Logical Query Langugages	Shamim A. Naqvi#16/3083	https://dblp.org/db/conf/dbpl/
+1989	paper	Addressing Large Distributed Collections of Persistent Objects: The Mneme Project's Approach	J. Eliot B. Moss#m/JEliotBMoss	https://dblp.org/db/conf/dbpl/
+1989	paper	Compiling FAD, a Database Programming Language	Patrick Valduriez#v/PatrickValduriez;Scott Danforth#20/1607;Brian E. Hart#38/1663;Ted Briggs#58/2420;Munir Cochinwala#20/317	https://dblp.org/db/conf/dbpl/
+1989	paper	On Bulk Data type Constructors and Manipulation Primitives: A Framework for Analyzing Power and Complexity	Richard Hull#h/RichardHull;Jianwen Su#s/JWSu	https://dblp.org/db/conf/dbpl/
+1989	paper	On the Expressive Power of the Bounded Iteration Construct	Xiaolei Qian#91/2417	https://dblp.org/db/conf/dbpl/
+1989	paper	Basic Abstractions for a Database Programming Language	Peter A. Buhr#b/PeterABuhr;Glen Ditchfield#65/6720;C. Robert Zarnke#54/7038	https://dblp.org/db/conf/dbpl/
+1991	session	Organizers		https://dblp.org/db/conf/dbpl/
+1991	talk	Organizing committee	Paris C. Kanellakis [organizer]#k/ParisCKanellakis;Joachim W. Schmidt [organizer]#s/JoachimWSchmidt	https://dblp.org/db/conf/dbpl/
+1991	session	Papers		https://dblp.org/db/conf/dbpl/
+1991	paper	A Classification of Object-Oriented Database Systems	François Bancilhon#28/718	https://dblp.org/db/conf/dbpl/
+1991	paper	Structural Recursion as a Query Language	Val Tannen#t/ValTannen;Peter Buneman#b/PeterBuneman;Shamim A. Naqvi#16/3083	https://dblp.org/db/conf/dbpl/
+1991	paper	Design Issues in a Map Language	Malcolm P. Atkinson#a/MalcolmPAtkinson;Christophe Lécluse#82/67;Paul Philbrow#16/3545;Philippe Richard#29/2689	https://dblp.org/db/conf/dbpl/
+1991	paper	Bulk Types: Built-In or Add-On?	Florian Matthes#m/FlorianMatthes;Joachim W. Schmidt#s/JoachimWSchmidt	https://dblp.org/db/conf/dbpl/
+1991	paper	Comprehensions, a Query Notation for DBPLs	Philip W. Trinder#87/4953	https://dblp.org/db/conf/dbpl/
+1991	paper	Rationale and Design of BULK	Steve Rozen#57/1484;Dennis E. Shasha#s/DennisShasha	https://dblp.org/db/conf/dbpl/
+1991	paper	MDM: An Object-Oriented Data Model	Joel E. Richardson#41/538;Peter M. Schwarz#20/3569	https://dblp.org/db/conf/dbpl/
+1991	paper	An Overview of PFL	Carol Small#11/5195;Alexandra Poulovassilis#p/APoulovassilis	https://dblp.org/db/conf/dbpl/
+1991	paper	Expressiveness and Complexity of Restricted Languages for Complex Objects	Stéphane Grumbach#g/SGrumbach;Victor Vianu#v/VictorVianu	https://dblp.org/db/conf/dbpl/
+1991	paper	A Remote Execution Mechanism For Distributed Homogeneous Stable Stores	Alan Dearle#d/AlanDearle;John Rosenberg#17/3411;Francis Vaughan#72/6183	https://dblp.org/db/conf/dbpl/
+1991	paper	Unifying Programming Languages and Databases: Scoping, Metadata, and Process Communication	T. H. Merrett#m/THMerrett;Heping Shang#60/696	https://dblp.org/db/conf/dbpl/
+1991	paper	Implementation of Information System Design Specifications: A Performance Perspective	Brian A. Nixon#35/6670	https://dblp.org/db/conf/dbpl/
+1991	paper	Management of Multiple Models: A Metamodel for Conceptual Models	Paolo Atzeni#a/PAtzeni;Riccardo Torlone#t/RiccardoTorlone	https://dblp.org/db/conf/dbpl/
+1991	paper	A Pure Calculus of Subtyping, and Applications (Outline)	Luca Cardelli#c/LucaCardelli	https://dblp.org/db/conf/dbpl/
+1991	paper	A Type System that Reconsiles Classes and Extents	Peter Buneman#b/PeterBuneman;Atsushi Ohori#o/AtsushiOhori	https://dblp.org/db/conf/dbpl/
+1991	paper	A Semantics of Object-Oriented Sets	Herman Balsters#63/3563;Chris C. de Vreeze#07/4472	https://dblp.org/db/conf/dbpl/
+1991	paper	A Type System for Object-Oriented Database Programming and Querying Languages	Yves Caseau#c/YvesCaseau;Laurent Perron#73/4963	https://dblp.org/db/conf/dbpl/
+1991	paper	Objects for a Database Programming Language	Antonio Albano#a/AAlbano;Giorgio Ghelli#g/GiorgioGhelli;Renzo Orsini#o/RenzoOrsini	https://dblp.org/db/conf/dbpl/
+1991	paper	From LP to LP: Programming with Constraints	Jean-Louis Lassez#77/6488	https://dblp.org/db/conf/dbpl/
+1991	paper	Optimizing Loops in Database Programming Languages	Daniel F. Lieuwen#l/DFLieuwen;David J. DeWitt#d/DJDeWitt	https://dblp.org/db/conf/dbpl/
+1991	paper	A Functional DBPL Revealing High Level Optimizations	Martin Erwig#e/MErwig;Udo W. Lipeck#l/UdoWLipeck	https://dblp.org/db/conf/dbpl/
+1991	paper	Adapting Relational Optimization Technology to Deductive and Object-Oriented Declarative Database Languages	Rosana S. G. Lanzelotte#77/6175;Jean-Pierre Cheiney#08/2052	https://dblp.org/db/conf/dbpl/
+1991	paper	Using Type Transformation in Database Implementation	Leonidas Fegaras#f/LeonidasFegaras;David W. Stemple#s/DavidWStemple	https://dblp.org/db/conf/dbpl/
+1991	paper	Type-safe Linguistic Reflection	David W. Stemple#s/DavidWStemple;Ronald Morrison#82/2183;Malcolm P. Atkinson#a/MalcolmPAtkinson	https://dblp.org/db/conf/dbpl/
+1991	paper	Subtyping and Assignment in Database Programming Languages	Richard C. H. Connor#c/RCHConnor;David J. McNally#89/4323;Ronald Morrison#82/2183	https://dblp.org/db/conf/dbpl/
+1991	paper	Object Behaviors and Scripts	Guozhu Dong#d/GuozhuDong;Jianwen Su#s/JWSu	https://dblp.org/db/conf/dbpl/
+1991	paper	Integrating Active Concepts into an Object-Oriented database System	Stella Gatziu#96/1905;Andreas Geppert#g/AndreasGeppert;Klaus R. Dittrich#d/KRDittrich	https://dblp.org/db/conf/dbpl/
+1991	paper	Database Programming with Delayed Updates	Dean Jacobs#96/2901;Richard Hull#h/RichardHull	https://dblp.org/db/conf/dbpl/
+1993	session	Organizers		https://dblp.org/db/conf/dbpl/
+1993	talk	Organizing committee	Catriel Beeri [organizer]#b/CBeeri;Atsushi Ohori [organizer]#o/AtsushiOhori;Dennis E. Shasha [organizer]#s/DennisShasha	https://dblp.org/db/conf/dbpl/
+1993	session	Papers		https://dblp.org/db/conf/dbpl/
+1993	paper	Designing Linguistic Interfaces to an Object Database or What do C++, SQL, and Hell have in Common?	Tim Andrews#37/6556	https://dblp.org/db/conf/dbpl/
+1993	paper	Extensible Grammars for Language Specialization	Luca Cardelli#c/LucaCardelli;Florian Matthes#m/FlorianMatthes;Martín Abadi#a/MartinAbadi	https://dblp.org/db/conf/dbpl/
+1993	paper	Linguistic Support for Persistent Modules and Capabilities	John Rosenberg#17/3411;Michael Hitchens#89/6080	https://dblp.org/db/conf/dbpl/
+1993	paper	Octopus: A Reflective Language Mechanism for Object Manipulation	Alex Farkas#91/3786;Alan Dearle#d/AlanDearle	https://dblp.org/db/conf/dbpl/
+1993	paper	Calculi for Bags and their Complexity	Stéphane Grumbach#g/SGrumbach;Tova Milo#m/TovaMilo;Yoram Kornatzky#20/563	https://dblp.org/db/conf/dbpl/
+1993	paper	Bulk Data Types, A Theoretical Approach	Catriel Beeri#b/CBeeri;Paula Ta-Shma#38/1877	https://dblp.org/db/conf/dbpl/
+1993	paper	Some Properties of Query Languages for Bags	Leonid Libkin#l/LeonidLibkin;Limsoon Wong#w/LimsoonWong	https://dblp.org/db/conf/dbpl/
+1993	paper	Ordered Types in the AQUA Data Model	Bharathi Subramanian#20/436;Stanley B. Zdonik#z/SBZdonik;Theodore W. Leung#14/1402;Scott L. Vandenberg#72/5367	https://dblp.org/db/conf/dbpl/
+1993	paper	A Functional Object Language	Christian Laasch#52/3896;Marc H. Scholl#s/MarcHScholl	https://dblp.org/db/conf/dbpl/
+1993	paper	The AQUA Data Model and Algebra	Theodore W. Leung#14/1402;Gail Mitchell#86/1150;Bharathi Subramanian#20/436;Bennet Vance#35/6080;Scott L. Vandenberg#72/5367;Stanley B. Zdonik#z/SBZdonik	https://dblp.org/db/conf/dbpl/
+1993	paper	An Abstract Object-Oriented Query Execution Language	Bennet Vance#35/6080	https://dblp.org/db/conf/dbpl/
+1993	paper	Efficient Optimization of Iterative Queries	Leonidas Fegaras#f/LeonidasFegaras	https://dblp.org/db/conf/dbpl/
+1993	paper	Nested Queries in Object Bases	Sophie Cluet#c/SophieCluet;Guido Moerkotte#m/GuidoMoerkotte	https://dblp.org/db/conf/dbpl/
+1993	paper	Thémis: a database programming language with integrity constraints	Véronique Benzaken#b/VBenzaken;Anne Doucet#d/AnneDoucet	https://dblp.org/db/conf/dbpl/
+1993	paper	Bounded Fixpoints for Complex Objects	Dan Suciu#s/DanSuciu	https://dblp.org/db/conf/dbpl/
+1993	paper	Aggregate Functions, Conservative Extensions, and Linear Orders	Leonid Libkin#l/LeonidLibkin;Limsoon Wong#w/LimsoonWong	https://dblp.org/db/conf/dbpl/
+1993	paper	First-Order Incremental Evaluation of Datalog Queries	Guozhu Dong#d/GuozhuDong;Jianwen Su#s/JWSu	https://dblp.org/db/conf/dbpl/
+1993	paper	Database Programming in Transaction Logic	Anthony J. Bonner#b/AJBonner;Michael Kifer#k/MichaelKifer;Mariano P. Consens#c/MPConsens	https://dblp.org/db/conf/dbpl/
+1993	paper	F&<=: integrating parametric and "ad hoc" second order polymorphism	Giuseppe Castagna#c/GiuseppeCastagna	https://dblp.org/db/conf/dbpl/
+1993	paper	Building an Integrated Persistent Application	Dag I. K. Sjøberg#32/889;Malcolm P. Atkinson#a/MalcolmPAtkinson;João Lopes#11/4129;Philip W. Trinder#87/4953	https://dblp.org/db/conf/dbpl/
+1993	paper	A Moose and a Fox Can Aid Scientists with Data Management Problems	Janet L. Wiener#w/JanetLWiener;Yannis E. Ioannidis#i/YEIoannidis	https://dblp.org/db/conf/dbpl/
+1993	paper	InterSQL: A Multidatabase Transaction Programming Language	James G. Mullen#21/1639;Ahmed K. Elmagarmid#e/AKElmagarmid	https://dblp.org/db/conf/dbpl/
+1993	paper	The Joy of Sets	Richard C. H. Connor#c/RCHConnor;Malcolm P. Atkinson#a/MalcolmPAtkinson;Sonia Berman#73/4908;Quintin I. Cutts#c/QICutts;Graham N. C. Kirby#k/GNCKirby;Ronald Morrison#82/2183	https://dblp.org/db/conf/dbpl/
+1995	session	Organizers		https://dblp.org/db/conf/dbpl/
+1995	talk	Organizing committee	Paolo Atzeni [organizer]#a/PAtzeni;Val Tannen [organizer]#t/ValTannen	https://dblp.org/db/conf/dbpl/
+1995	session	Papers		https://dblp.org/db/conf/dbpl/
+1995	paper	Viaggio Lungo il Nilo: OLE DB and Component Databases (abstract only)	José A. Blakeley#79/2594	https://dblp.org/db/conf/dbpl/
+1995	paper	From Database Programming to Business Process Programming	Umeshwar Dayal#76/2198;Qiming Chen#00/536	https://dblp.org/db/conf/dbpl/
+1995	paper	Union-Types in Object-Oriented Schemes	Jan Hidders#h/JanHidders	https://dblp.org/db/conf/dbpl/
+1995	paper	Data Mapping and Matching: Languages for Scientific Datasets	Paris C. Kanellakis#k/ParisCKanellakis	https://dblp.org/db/conf/dbpl/
+1995	paper	Investigating Extension Polymorphism	Richard Connor#c/RCHConnor;Dharini Balasubramaniam#03/427;Ronald Morrison#82/2183	https://dblp.org/db/conf/dbpl/
+1995	paper	Scaling Database Languages to Higher-Order Distributed Programming	Bernd Mathiske#66/4864;Florian Matthes#m/FlorianMatthes;Joachim W. Schmidt#s/JoachimWSchmidt	https://dblp.org/db/conf/dbpl/
+1995	paper	Consistency Checking in Complex Object Database Schemata with Integrity Constraints	Domenico Beneventano#b/DBeneventano;Sonia Bergamaschi#b/SBergamaschi;Stefano Lodi#61/3451;Claudio Sartori#s/ClaudioSartori	https://dblp.org/db/conf/dbpl/
+1995	paper	A Framework for the Specification of Active Rule Language Semantics	Danilo Montesi#69/5578;Riccardo Torlone#t/RiccardoTorlone	https://dblp.org/db/conf/dbpl/
+1995	paper	The Restricted and Bounded Fixpoint Closures of the Nested Relational Algebra are Equivalent	Marc Gyssens#g/MarcGyssens;Dan Suciu#s/DanSuciu;Dirk Van Gucht#g/DirkVanGucht	https://dblp.org/db/conf/dbpl/
+1995	paper	Semantical Considerations on Workflows: An Algebra for Intertask Dependencies	Munindar P. Singh#s/MunindarPSingh	https://dblp.org/db/conf/dbpl/
+1995	paper	To Form a More Perfect Union (Intersection, Difference)	Mitch Cherniack#c/MitchCherniack;Stanley B. Zdonik#z/SBZdonik;Marian H. Nodine#95/2148	https://dblp.org/db/conf/dbpl/
+1995	paper	Query Language Primitives for Programming with Incomplete Databases	Leonid Libkin#l/LeonidLibkin	https://dblp.org/db/conf/dbpl/
+1995	paper	On Detecting Conflict Between Proposed Updates	Michael Doherty#34/3458;Richard Hull#h/RichardHull;Marcia A. Derr#71/1021;Jacques Durand#66/6751	https://dblp.org/db/conf/dbpl/
+1995	paper	On Impossibility of Decremental Recomputation of Recursive Queries in Relational Calculus and SQL	Guozhu Dong#d/GuozhuDong;Leonid Libkin#l/LeonidLibkin;Limsoon Wong#w/LimsoonWong	https://dblp.org/db/conf/dbpl/
+1995	paper	Efficient Evaluation of Aggregates on Bulk Types	Sophie Cluet#c/SophieCluet;Guido Moerkotte#m/GuidoMoerkotte	https://dblp.org/db/conf/dbpl/
+1995	paper	Database States in Lazy Functional Programming Languages: Imperative Update and Lazy Retrieval	Yoshihiko Ichikawa#57/2294	https://dblp.org/db/conf/dbpl/
+1995	paper	An Algebraic Framework for Physical OODB Design	Leonidas Fegaras#f/LeonidasFegaras;David Maier#m/DavidMaier	https://dblp.org/db/conf/dbpl/
+1995	paper	Scheduling Resource Usage in Object-Oriented Queries	Theodore W. Leung#14/1402	https://dblp.org/db/conf/dbpl/
+1995	paper	IQL(2): A Model with Ubiquitous Objects	Serge Abiteboul#a/SergeAbiteboul;Cássio Souza dos Santos#14/2667	https://dblp.org/db/conf/dbpl/
+1995	paper	Extensible Objects for Database Evolution: Language Features and Implementation Issues	Antonio Albano#a/AAlbano;Milena Diotallevi#94/3586;Giorgio Ghelli#g/GiorgioGhelli	https://dblp.org/db/conf/dbpl/
+1995	paper	Observational Distinguishability of Databases with Object Identity	Anthony Kosky#92/1572	https://dblp.org/db/conf/dbpl/
+1995	paper	Computing Queries on Linear Constraint Databases	Stéphane Grumbach#g/SGrumbach;Zoé Lacroix#l/ZLacroix	https://dblp.org/db/conf/dbpl/
+1995	paper	Programming Constructs for Unstructured Data	Peter Buneman#b/PeterBuneman;Susan B. Davidson#d/SBDavidson;Dan Suciu#s/DanSuciu	https://dblp.org/db/conf/dbpl/
+1995	paper	Finite Query Languages for Sequence Databases	Giansalvatore Mecca#m/GMecca;Anthony J. Bonner#b/AJBonner	https://dblp.org/db/conf/dbpl/
+1997	session	Organizers		https://dblp.org/db/conf/dbpl/
+1997	talk	Organizing committee	Sophie Cluet [organizer]#c/SophieCluet;Richard Hull [organizer]#h/RichardHull	https://dblp.org/db/conf/dbpl/
+1997	session	Papers		https://dblp.org/db/conf/dbpl/
+1997	paper	Eucil, Tarski, and Engler Encompassed (Preliminary Report)	Jan Paredaens#p/JParedaens;Bart Kuijpers#k/BartKuijpers;Gabriel M. Kuper#71/4080;Luc Vandeurzen#01/1005	https://dblp.org/db/conf/dbpl/
+1997	paper	Functional Programming: An Angry Half-Dozen	Philip Wadler#w/PhilipWadler	https://dblp.org/db/conf/dbpl/
+1997	paper	Panel Session: Metadata for Database Interoperation	Sophie Cluet#c/SophieCluet;Richard Connor#c/RCHConnor;Richard Hull#h/RichardHull;David Maier#m/DavidMaier;Florian Matthes#m/FlorianMatthes;Dan Suciu#s/DanSuciu	https://dblp.org/db/conf/dbpl/
+1997	paper	DEDALE, A Spatial Constraint Database	Stéphane Grumbach#g/SGrumbach;Philippe Rigaux#r/PRigaux;Michel Scholl#s/MichelScholl;Luc Segoufin#s/LucSegoufin	https://dblp.org/db/conf/dbpl/
+1997	paper	Degrees of Monotonicity of Spatial Transformations	Bart Kuijpers#k/BartKuijpers	https://dblp.org/db/conf/dbpl/
+1997	paper	Constrained Matching is Type Safe	Suad Alagic#a/SuadAlagic	https://dblp.org/db/conf/dbpl/
+1997	paper	Existentially Quantified Procedures: A Mechanism for Abstracting Type in Dynamic Typing Constructs	Richard Connor#c/RCHConnor	https://dblp.org/db/conf/dbpl/
+1997	paper	Querying String Databases with Transducers	Anthony J. Bonner#b/AJBonner;Giansalvatore Mecca#m/GMecca	https://dblp.org/db/conf/dbpl/
+1997	paper	A Structure-Based Approach to Querying Semi-Structured Data	Mary F. Fernandez#f/MaryFFernandez;Lucian Popa#p/LucianPopa;Dan Suciu#s/DanSuciu	https://dblp.org/db/conf/dbpl/
+1997	paper	VQL: A Query Language for Multiversion Databases	Talel Abdessalem#a/TAbdessalem;Geneviève Jomier#73/6957	https://dblp.org/db/conf/dbpl/
+1997	paper	Object Views and Database Restructuring	Zoé Lacroix#l/ZLacroix;Claude Delobel#05/611;Philippe Brèche#86/5713	https://dblp.org/db/conf/dbpl/
+1997	paper	Implementing Incremental View Maintenance in Nested Data Models	Akira Kawaguchi#92/5851;Daniel F. Lieuwen#l/DFLieuwen;Inderpal Singh Mumick#m/ISMumick;Kenneth A. Ross#r/KARoss	https://dblp.org/db/conf/dbpl/
+1997	paper	Incremental Recomputation of Recursive Queries with Nested Sets and Aggregate Functions	Leonid Libkin#l/LeonidLibkin;Limsoon Wong#w/LimsoonWong	https://dblp.org/db/conf/dbpl/
+1997	paper	Towards a Language for the Fully Generic Queries	Catriel Beeri#b/CBeeri;Tova Milo#m/TovaMilo;Paula Ta-Shma#38/1877	https://dblp.org/db/conf/dbpl/
+1997	paper	On the Power of Aggregation in Relational Query Languages	Leonid Libkin#l/LeonidLibkin;Limsoon Wong#w/LimsoonWong	https://dblp.org/db/conf/dbpl/
+1997	paper	Datalog and Description Logics: Expressive Power	Marco Cadoli#c/MarcoCadoli;Luigi Palopoli#p/LuigiPalopoli;Maurizio Lenzerini#l/MLenzerini	https://dblp.org/db/conf/dbpl/
+1997	paper	Formal Foundations for Optimising Aggregation Functions in Database Programming Languages	Alexandra Poulovassilis#p/APoulovassilis;Carol Small#11/5195	https://dblp.org/db/conf/dbpl/
+1997	paper	Querying Multidimensional Databases	Luca Cabibbo#c/LucaCabibbo;Riccardo Torlone#t/RiccardoTorlone	https://dblp.org/db/conf/dbpl/
+1997	paper	Integrating Organisational and Transactional Aspects of Cooperative Activities	Frans J. Faase#48/4560;Susan J. Even#27/3938;Rolf A. de By#22/1330;Peter M. G. Apers#a/PeterMGApers	https://dblp.org/db/conf/dbpl/
+1997	paper	Business Conversations: A High-level System Model for Agent Coordination	Florian Matthes#m/FlorianMatthes	https://dblp.org/db/conf/dbpl/
+1997	paper	Modular Composition of Transaction Programs with Deductive Databases	Anthony J. Bonner#b/AJBonner	https://dblp.org/db/conf/dbpl/
+1997	paper	Automatic Verification of Transactions on an Object-Oriented Database	David Spelt#51/2392;Herman Balsters#63/3563	https://dblp.org/db/conf/dbpl/
+1997	paper	Static Analysis of Transactions for Conservative Multigranularity Locking	Giuseppe Amato#54/685;Fosca Giannotti#g/FoscaGiannotti;Gianni Mainetto#00/6995	https://dblp.org/db/conf/dbpl/
+1999	session	Organizers		https://dblp.org/db/conf/dbpl/
+1999	talk	Organizing committee	Richard Connor [organizer]#226/1729;Alberto O. Mendelzon [organizer]#m/AOMendelzon	https://dblp.org/db/conf/dbpl/
+1999	session	Papers		https://dblp.org/db/conf/dbpl/
+1999	paper	Semistructured Computation	Luca Cardelli#c/LucaCardelli	https://dblp.org/db/conf/dbpl/
+1999	paper	On the Power of Incremental Evaluation in SQL-Like Languages	Leonid Libkin#l/LeonidLibkin;Limsoon Wong#w/LimsoonWong	https://dblp.org/db/conf/dbpl/
+1999	paper	Optimization of Nested SQL Queries by Tableau Equivalence	Vasilis Aggelis#48/2596-1;Stavros S. Cosmadakis#41/2063	https://dblp.org/db/conf/dbpl/
+1999	paper	User-Defined Aggregates in Database Languages	Haixun Wang#w/HaixunWang;Carlo Zaniolo#z/CZaniolo	https://dblp.org/db/conf/dbpl/
+1999	paper	How to Make SQL Stand for String Query Language	Gösta Grahne#g/GostaGrahne;Emmanuel Waller#w/EmmanuelWaller	https://dblp.org/db/conf/dbpl/
+1999	paper	Structured Document Transformations Based on XSL	Sebastian Maneth#m/SebastianManeth;Frank Neven#n/FrankNeven	https://dblp.org/db/conf/dbpl/
+1999	paper	Extensions of Attribute Grammars for Structured Document Queries	Frank Neven#n/FrankNeven	https://dblp.org/db/conf/dbpl/
+1999	paper	An Overview of Souk Nets: A Component-Based Paradigm for Data Source Integration	William J. McIver Jr.#84/4651;Karim Keddara#85/2174;Christian Och#71/1906;Roger King#64/2075;Clarence A. Ellis#e/ClarenceAEllis;John Todd#33/4490;Nathan Getrich#89/4610;Richard Osborne#98/4908;Brian Temple#75/4518	https://dblp.org/db/conf/dbpl/
+1999	paper	Defining and Handling Transient Fields in PJama	Tony Printezis#p/TPrintezis;Malcolm P. Atkinson#a/MalcolmPAtkinson;Mick J. Jordan#30/6126	https://dblp.org/db/conf/dbpl/
+1999	paper	A Framework for Optimizing Distributed Workflow Executions	Guozhu Dong#d/GuozhuDong;Richard Hull#h/RichardHull;Bharat Kumar#99/5669;Jianwen Su#s/JWSu;Gang Zhou#67/4904	https://dblp.org/db/conf/dbpl/
+1999	paper	Querying Semistructured Data Based on Schema Matching	André Bergholz#b/AndreBergholz;Johann Christoph Freytag#f/JCFreytag	https://dblp.org/db/conf/dbpl/
+1999	paper	Union Types for Semistructured Data	Peter Buneman#b/PeterBuneman;Benjamin C. Pierce#p/BenjaminCPierce	https://dblp.org/db/conf/dbpl/
+1999	paper	Query Optimization for Semistructured Data Using Path Constraints in a Deterministic Data Model	Peter Buneman#b/PeterBuneman;Wenfei Fan#94/2372;Scott Weinstein#w/ScottWeinstein	https://dblp.org/db/conf/dbpl/
+1999	paper	Expressing Topological Connectivity of Spatial Databases	Floris Geerts#g/FlorisGeerts;Bart Kuijpers#k/BartKuijpers	https://dblp.org/db/conf/dbpl/
+1999	paper	A Representation Independent Language for Planar Spatial Databases with Euclidean Distance	Gabriel M. Kuper#71/4080;Jianwen Su#s/JWSu	https://dblp.org/db/conf/dbpl/
+1999	paper	An Abstract Interpretation Framework for Termination Analysis of Active Rules	James Bailey#b/JamesBailey;Alexandra Poulovassilis#p/APoulovassilis	https://dblp.org/db/conf/dbpl/
+1999	paper	On the Difference between Navigating Semi-structured Data and Querying It	Gösta Grahne#g/GostaGrahne;Laks V. S. Lakshmanan#l/LVSLakshmanan	https://dblp.org/db/conf/dbpl/
+1999	paper	Ozone: Integrating Structured and Semistructured Data	Tirthankar Lahiri#46/49;Serge Abiteboul#a/SergeAbiteboul;Jennifer Widom#w/JenniferWidom	https://dblp.org/db/conf/dbpl/
+2001	session	Organizers		https://dblp.org/db/conf/dbpl/
+2001	talk	Organizing committee	Giorgio Ghelli [organizer]#g/GiorgioGhelli;Gösta Grahne [organizer]#g/GostaGrahne	https://dblp.org/db/conf/dbpl/
+2001	session	Papers		https://dblp.org/db/conf/dbpl/
+2001	paper	Typechecking for Semistructured Data	Dan Suciu#s/DanSuciu	https://dblp.org/db/conf/dbpl/
+2001	paper	Optimization Properties for Classes of Conjunctive Regular Path Queries	Alin Deutsch#d/AlinDeutsch;Val Tannen#t/ValTannen	https://dblp.org/db/conf/dbpl/
+2001	paper	View-Based Query Answering and Query Containment over Semistructured Data	Diego Calvanese#c/DiegoCalvanese;Giuseppe De Giacomo#g/GDGiacomo;Maurizio Lenzerini#l/MLenzerini;Moshe Y. Vardi#v/MosheYVardi	https://dblp.org/db/conf/dbpl/
+2001	paper	Model-Checking Based Data Retrieval	Agostino Dovier#d/ADovier;Elisa Quintarelli#85/6716	https://dblp.org/db/conf/dbpl/
+2001	paper	A Temporal Query Language for OLAP: Implementation and a Case Study	Alejandro A. Vaisman#58/6139;Alberto O. Mendelzon#m/AOMendelzon	https://dblp.org/db/conf/dbpl/
+2001	paper	Attribute Metadata for Relational OLAP and Data Mining	T. H. Merrett#m/THMerrett	https://dblp.org/db/conf/dbpl/
+2001	paper	On Monotone Data Mining Languages	Toon Calders#c/ToonCalders;Jef Wijsen#w/JefWijsen	https://dblp.org/db/conf/dbpl/
+2001	paper	Reasoning about Keys for XML	Peter Buneman#b/PeterBuneman;Susan B. Davidson#d/SBDavidson;Wenfei Fan#94/2372;Carmem S. Hara#26/3914;Wang Chiew Tan#t/WangChiewTan	https://dblp.org/db/conf/dbpl/
+2001	paper	TAX: A Tree Algebra for XML	H. V. Jagadish#j/HVJagadish;Laks V. S. Lakshmanan#l/LVSLakshmanan;Divesh Srivastava#s/DiveshSrivastava;Keith Thompson#24/4720	https://dblp.org/db/conf/dbpl/
+2001	paper	A Rule-Based Querying and Updating Language for XML	Wolfgang May#m/WolfgangMay	https://dblp.org/db/conf/dbpl/
+2001	paper	Linear Approximation of Semi-algebraic Spatial Databases Using Transitive Closure Logic, in Arbitrary Dimension	Floris Geerts#g/FlorisGeerts	https://dblp.org/db/conf/dbpl/
+2001	paper	A Theory of Spatio-Temporal Database Queries	Floris Geerts#g/FlorisGeerts;Sofie Haesevoets#h/SofieHaesevoets;Bart Kuijpers#k/BartKuijpers	https://dblp.org/db/conf/dbpl/
+2001	paper	An Application-Specific Database	Kathleen Fisher#83/5986;Colin R. Goodall#50/1897;Karin Högstedt#17/6172;Anne Rogers#26/503	https://dblp.org/db/conf/dbpl/
+2001	paper	A Model Theory for Generic Schema Management	Suad Alagic#a/SuadAlagic;Philip A. Bernstein#b/PhilipABernstein	https://dblp.org/db/conf/dbpl/
+2001	paper	View Serializable Updates of Concurrent Index Structures	Stavros S. Cosmadakis#41/2063;Kleoni Ioannidou#31/2472;Stergios Stergiou#12/6001	https://dblp.org/db/conf/dbpl/
+2001	paper	SQL4X: A Flexible Query Language for XML and Relational Databases	Sara Cohen#c/SaraCohen;Yaron Kanza#k/YaronKanza;Yehoshua Sagiv#26/5086	https://dblp.org/db/conf/dbpl/
+2001	paper	ERX-QL: Querying an Entity-Relationship DB to Obtain XML Documents	Giuseppe Psaila#85/5528	https://dblp.org/db/conf/dbpl/
+2001	paper	Optimising Active Database Rules by Partial Evaluation and Abstract Interpretation	James Bailey#b/JamesBailey;Alexandra Poulovassilis#p/APoulovassilis;Simon Courtenage#c/SimonCourtenage	https://dblp.org/db/conf/dbpl/
+2001	paper	Simulation of Advanced Transaction Models Using GOLOG	Iluju Kiringa#85/3509	https://dblp.org/db/conf/dbpl/
+2003	session	Organizers		https://dblp.org/db/conf/dbpl/
+2003	talk	Organizing committee	Georg Lausen [organizer]#l/GeorgLausen;Dan Suciu [organizer]#s/DanSuciu	https://dblp.org/db/conf/dbpl/
+2003	session	Papers		https://dblp.org/db/conf/dbpl/
+2003	paper	CQL: A Language for Continuous Queries over Streams and Relations	Arvind Arasu#a/ArvindArasu;Shivnath Babu#b/ShivnathBabu;Jennifer Widom#w/JenniferWidom	https://dblp.org/db/conf/dbpl/
+2003	paper	XPath Query Processing	Georg Gottlob#g/GeorgGottlob;Christoph Koch#k/ChristophKoch	https://dblp.org/db/conf/dbpl/
+2003	paper	Satisfiability of XPath Expressions	Jan Hidders#h/JanHidders	https://dblp.org/db/conf/dbpl/
+2003	paper	Containment of Relational Queries with Annotation Propagation	Wang Chiew Tan#t/WangChiewTan	https://dblp.org/db/conf/dbpl/
+2003	paper	Avoiding Unnecessary Ordering Operations in XPath	Jan Hidders#h/JanHidders;Philippe Michiels#m/PhilippeMichiels	https://dblp.org/db/conf/dbpl/
+2003	paper	Consistency of Java Transactions	Suad Alagic#a/SuadAlagic;Jeremy Logan#55/6599	https://dblp.org/db/conf/dbpl/
+2003	paper	Integrating Database and Programming Language Constraints	Oded Shmueli#s/OShmueli;Mukund Raghavachari#34/1092;Vivek Sarkar#s/VivekSarkar;Rajesh Bordawekar#28/6851;Michael G. Burke#37/1608	https://dblp.org/db/conf/dbpl/
+2003	paper	A Unifying Semantics for Active Databases Using Non-Markovian Theories of Actions	Iluju Kiringa#85/3509;Raymond Reiter#r/RaymondReiter	https://dblp.org/db/conf/dbpl/
+2003	paper	Modelling Dynamic Web Data	Philippa Gardner#g/PhilippaGardner;Sergio Maffeis#m/SergioMaffeis	https://dblp.org/db/conf/dbpl/
+2003	paper	Semantics of Objectified XML Constraints	Suad Alagic#a/SuadAlagic;David Briggs#54/197	https://dblp.org/db/conf/dbpl/
+2003	paper	M2ORM2: A Model for the Transparent Management of Relationally Persistent Objects	Luca Cabibbo#c/LucaCabibbo;Roberto Porcelli#48/6566	https://dblp.org/db/conf/dbpl/
+2003	paper	Using XQuery for Flat-File Based Scientific Datasets	Xiaogang Li#03/2078-1;Gagan Agrawal#a/GAgrawal	https://dblp.org/db/conf/dbpl/
+2003	paper	A Query Algebra for Fragmented XML Stream Data	Sujoe Bose#47/983;Leonidas Fegaras#f/LeonidasFegaras;David Levine#55/6715;Vamsi Chaluvadi#35/2090	https://dblp.org/db/conf/dbpl/
+2003	paper	Updates and Incremental Validation of XML Documents	Béatrice Bouchou#16/1677;Mirian Halfeld Ferrari Alves#f/MirianHalfeldFerrariAlves	https://dblp.org/db/conf/dbpl/
+2003	paper	Attribute Grammars for Scalable Query Processing on XML Streams	Christoph Koch#k/ChristophKoch;Stefanie Scherzinger#s/StefanieScherzinger	https://dblp.org/db/conf/dbpl/
+2003	paper	A General Framework for Estimating XML Query Cardinality	Carlo Sartiani#89/5076	https://dblp.org/db/conf/dbpl/
+2005	session	Organizers		https://dblp.org/db/conf/dbpl/
+2005	talk	Organizing committee	Gavin M. Bierman [organizer]#b/GavinMBierman;Christoph Koch [organizer]#k/ChristophKoch	https://dblp.org/db/conf/dbpl/
+2005	session	Papers		https://dblp.org/db/conf/dbpl/
+2005	paper	Patterns and Types for Querying XML Documents	Giuseppe Castagna#c/GiuseppeCastagna	https://dblp.org/db/conf/dbpl/
+2005	paper	Dual Syntax for XML Languages	Claus Brabrand#61/6274;Anders Møller#55/6739;Michael I. Schwartzbach#s/MichaelISchwartzbach	https://dblp.org/db/conf/dbpl/
+2005	paper	Exploiting Schemas in Data Synchronization	J. Nathan Foster#15/3253;Michael B. Greenwald#g/MichaelBGreenwald;Christian Kirkegaard#29/404;Benjamin C. Pierce#p/BenjaminCPierce;Alan Schmitt#36/5932	https://dblp.org/db/conf/dbpl/
+2005	paper	Efficiently Enumerating Results of Keyword Search	Benny Kimelfeld#74/3195;Yehoshua Sagiv#26/5086	https://dblp.org/db/conf/dbpl/
+2005	paper	Mapping Maintenance in XML P2P Databases	Dario Colazzo#c/DarioColazzo;Carlo Sartiani#89/5076	https://dblp.org/db/conf/dbpl/
+2005	paper	Inconsistency Tolerance in P2P Data Integration: An Epistemic Logic Approach	Diego Calvanese#c/DiegoCalvanese;Giuseppe De Giacomo#g/GDGiacomo;Domenico Lembo#91/2168;Maurizio Lenzerini#l/MLenzerini;Riccardo Rosati#00/4014	https://dblp.org/db/conf/dbpl/
+2005	paper	XML Data Integration with Identification	Antonella Poggi#03/4524;Serge Abiteboul#a/SergeAbiteboul	https://dblp.org/db/conf/dbpl/
+2005	paper	Satisfiability of XPath Queries with Sibling Axes	Floris Geerts#g/FlorisGeerts;Wenfei Fan#94/2372	https://dblp.org/db/conf/dbpl/
+2005	paper	XML Subtree Queries: Specification and Composition	Michael Benedikt#b/MichaelBenedikt;Irini Fundulaki#74/6086	https://dblp.org/db/conf/dbpl/
+2005	paper	On the Expressive Power of XQuery Fragments	Jan Hidders#h/JanHidders;Stefania Marrara#14/4797;Jan Paredaens#p/JParedaens;Roel Vercammen#v/RoelVercammen	https://dblp.org/db/conf/dbpl/
+2005	paper	A Type Safe DOM API	Peter Thiemann#t/PeterThiemann	https://dblp.org/db/conf/dbpl/
+2005	paper	Type-Based Optimization for Regular Patterns	Michael Y. Levin#17/6092;Benjamin C. Pierce#p/BenjaminCPierce	https://dblp.org/db/conf/dbpl/
+2005	paper	Efficient Memory Representation of XML Documents	Giorgio Busatto#96/1070;Markus Lohrey#76/1674;Sebastian Maneth#m/SebastianManeth	https://dblp.org/db/conf/dbpl/
+2005	paper	N-Ary Queries by Tree Automata	Joachim Niehren#n/JNiehren;Laurent Planque#46/4536;Jean-Marc Talbot#t/JMTalbot;Sophie Tison#t/SophieTison	https://dblp.org/db/conf/dbpl/
+2005	paper	Minimizing Tree Automata for Unranked Trees	Wim Martens#95/3517;Joachim Niehren#n/JNiehren	https://dblp.org/db/conf/dbpl/
+2005	paper	Dependency-Preserving Normalization of Relational and XML Data	Solmaz Kolahi#25/498	https://dblp.org/db/conf/dbpl/
+2005	paper	Complexity and Approximation of Fixing Numerical Attributes in Databases Under Integrity Constraints	Leopoldo E. Bertossi#399/0589;Loreto Bravo#b/LoretoBravo;Enrico Franconi#f/EnricoFranconi;Andrei Lopatenko#35/4309	https://dblp.org/db/conf/dbpl/
+2005	paper	Consistent Query Answers on Numerical Databases Under Aggregate Constraints	Sergio Flesca#99/5874;Filippo Furfaro#91/2642;Francesco Parisi#p/FrancescoParisi	https://dblp.org/db/conf/dbpl/
+2007	session	Organizers		https://dblp.org/db/conf/dbpl/
+2007	talk	Organizing committee	Marcelo Arenas [organizer]#76/6735;Michael I. Schwartzbach [organizer]#s/MichaelISchwartzbach	https://dblp.org/db/conf/dbpl/
+2007	session	Papers		https://dblp.org/db/conf/dbpl/
+2007	paper	XML Publishing: Bridging Theory and Practice	Wenfei Fan#94/2372	https://dblp.org/db/conf/dbpl/
+2007	paper	Efficient Algorithms for the Tree Homeomorphism Problem	Michaela Götz#g/MichaelaGotz;Christoph Koch#k/ChristophKoch;Wim Martens#95/3517	https://dblp.org/db/conf/dbpl/
+2007	paper	Datalog Programs over Infinite Databases, Revisited	Sara Cohen#c/SaraCohen;Joseph Gil#g/JosephGil;Evelina Zarivach#87/2821	https://dblp.org/db/conf/dbpl/
+2007	paper	A Methodology for Coupling Fragments of XPath with Structural Indexes for XML Documents	George H. L. Fletcher#f/GeorgeHLFletcher;Dirk Van Gucht#g/DirkVanGucht;Yuqing Wu#20/473;Marc Gyssens#g/MarcGyssens;Sofia Brenes#73/5566;Jan Paredaens#p/JParedaens	https://dblp.org/db/conf/dbpl/
+2007	paper	Conjunctive Query Containment over Trees	Henrik Björklund#24/853;Wim Martens#95/3517;Thomas Schwentick#s/TSchwentick	https://dblp.org/db/conf/dbpl/
+2007	paper	A Better Semantics for XQuery with Side-Effects	Giorgio Ghelli#g/GiorgioGhelli;Nicola Onose#o/NicolaOnose;Kristoffer Høgsbro Rose#32/85;Jérôme Siméon#15/4061	https://dblp.org/db/conf/dbpl/
+2007	paper	Repairing Inconsistent XML Write-Access Control Policies	Loreto Bravo#b/LoretoBravo;James Cheney#96/3253;Irini Fundulaki#74/6086	https://dblp.org/db/conf/dbpl/
+2007	paper	On the Consistent Rewriting of Conjunctive Queries Under Primary Key Constraints	Jef Wijsen#w/JefWijsen	https://dblp.org/db/conf/dbpl/
+2007	paper	Relational Completeness of Query Languages for Annotated Databases	Floris Geerts#g/FlorisGeerts;Jan Van den Bussche#b/JVdBussche	https://dblp.org/db/conf/dbpl/
+2007	paper	Provenance as Dependency Analysis	James Cheney#96/3253;Amal Ahmed#a/AmalAhmed;Umut A. Acar#44/3421	https://dblp.org/db/conf/dbpl/
+2007	paper	A Theory of Stream Queries	Yuri Gurevich#g/YuriGurevich;Dirk Leinders#82/6171;Jan Van den Bussche#b/JVdBussche	https://dblp.org/db/conf/dbpl/
+2007	paper	Querying Structural and Behavioral Properties of Business Processes	Daniel Deutch#98/6876;Tova Milo#m/TovaMilo	https://dblp.org/db/conf/dbpl/
+2007	paper	Efficient Evaluation of	Christopher Ré#r/ChristopherRe;Dan Suciu#s/DanSuciu	https://dblp.org/db/conf/dbpl/
+2007	paper	Succinctness of Pattern-Based Schema Languages for XML	Wouter Gelade#63/5842;Frank Neven#n/FrankNeven	https://dblp.org/db/conf/dbpl/
+2007	paper	Analysis of Imperative XML Programs	Michael G. Burke#37/1608;Igor Peshansky#57/874;Mukund Raghavachari#34/1092;Christoph Reichenbach#98/4527	https://dblp.org/db/conf/dbpl/
+2007	paper	Efficient Inclusion for a Class of XML Types with Interleaving and Counting	Giorgio Ghelli#g/GiorgioGhelli;Dario Colazzo#c/DarioColazzo;Carlo Sartiani#89/5076	https://dblp.org/db/conf/dbpl/
+2007	paper	Towards Practical Typechecking for Macro Tree Transducers	Alain Frisch#54/4381;Haruo Hosoya#13/6560	https://dblp.org/db/conf/dbpl/
+2009	session	Organizers		https://dblp.org/db/conf/dbpl/
+2009	talk	Organizing committee	Philippa Gardner [organizer]#g/PhilippaGardner;Floris Geerts [organizer]#g/FlorisGeerts	https://dblp.org/db/conf/dbpl/
+2009	session	Papers		https://dblp.org/db/conf/dbpl/
+2009	paper	Semantics, Types and Effects for XML Updates	Michael Benedikt#b/MichaelBenedikt;James Cheney#96/3253	https://dblp.org/db/conf/dbpl/
+2009	paper	An Automata-Theoretic Approach to Regular XPath	Diego Calvanese#c/DiegoCalvanese;Giuseppe De Giacomo#g/GDGiacomo;Maurizio Lenzerini#l/MLenzerini;Moshe Y. Vardi#v/MosheYVardi	https://dblp.org/db/conf/dbpl/
+2009	paper	The Script-Writer's Dream: How to Write Great SQL in Your Own Language, and Be Sure It Will Succeed	Ezra Cooper#84/1010	https://dblp.org/db/conf/dbpl/
+2009	paper	XML Security Views Revisited	Benoît Groz#30/7228;Slawomir Staworko#47/5817;Anne-Cécile Caron#c/ACCaron;Yves Roos#23/4048;Sophie Tison#t/SophieTison	https://dblp.org/db/conf/dbpl/
+2009	paper	A Tractable Subclass of DTDs for XPath Satisfiability with Sibling Axes	Yasunori Ishihara#28/2411;Takuji Morimoto#55/7227;Shougo Shimizu#23/188;Kenji Hashimoto#22/5692;Toru Fujiwara#51/1928	https://dblp.org/db/conf/dbpl/
+2009	paper	General Database Statistics Using Entropy Maximization	Raghav Kaushik#09/2901;Christopher Ré#r/ChristopherRe;Dan Suciu#s/DanSuciu	https://dblp.org/db/conf/dbpl/
+2011	session	Organizers		https://dblp.org/db/conf/dbpl/
+2011	talk	Organizing committee	Nate Foster [organizer]#15/3253;Anastasios Kementsietsidis [organizer]#41/5464	https://dblp.org/db/conf/dbpl/
+2011	session	Papers		https://dblp.org/db/conf/dbpl/
+2011	paper	PSPARQL Query Containment	Melisachew Wudage Chekol#116/4883;Jérôme Euzenat#85/192;Pierre Genevès#g/PGeneves;Nabil Layaïda#l/NabilLayaida	https://dblp.org/db/conf/dbpl/
+2011	paper	Using Links to prototype a Database Wiki	James Cheney#96/3253;Sam Lindley#97/4946;Heiko Müller#m/HeikoMuller	https://dblp.org/db/conf/dbpl/
+2011	paper	Remote Batch Invocation for SQL Databases	William R. Cook#c/WilliamRCook;Ben Wiedermann#44/1019	https://dblp.org/db/conf/dbpl/
+2011	paper	On guarded simulations and acyclic first-order languages	George H. L. Fletcher#f/GeorgeHLFletcher;Jan Hidders#h/JanHidders;Stijn Vansummeren#28/3797;Yongming Luo#34/11424;François Picalausa#10/9589;Paul De Bra#82/5181	https://dblp.org/db/conf/dbpl/
+2011	paper	Next Generation Database Programming and Execution Environment	Dirk Habich#97/5806;Matthias Böhm#75/887;Maik Thiele#48/2949;Benjamin Schlegel#78/7402;Ulrike Fischer#56/2172;Hannes Voigt#19/1082;Wolfgang Lehner#l/WLehner	https://dblp.org/db/conf/dbpl/
+2011	paper	Validity of Positive XPath Queries with Wildcard in the Presence of DTDs	Kenji Hashimoto#22/5692;Yohei Kusunoki#141/1322;Yasunori Ishihara#28/2411;Toru Fujiwara#51/1928	https://dblp.org/db/conf/dbpl/
+2011	paper	Temporal Data Model for Program Debugging	Demian Lessa#30/10987;Bharat Jayaraman#89/1843;Jan Chomicki#c/JChomicki	https://dblp.org/db/conf/dbpl/
+2011	paper	Chasing One's Tail: XPath Containment Under Cyclic DTDs	Manizheh Montazerian#01/419;Peter T. Wood#w/PeterTWood	https://dblp.org/db/conf/dbpl/
+2015	session	Organizers		https://dblp.org/db/conf/dbpl/
+2015	talk	Organizing committee	James Cheney [organizer]#96/3253;Thomas Neumann [organizer]#n/ThomasNeumann	https://dblp.org/db/conf/dbpl/
+2015	session	Papers		https://dblp.org/db/conf/dbpl/
+2015	paper	The Gremlin graph traversal machine and language (invited talk)	Marko A. Rodriguez#r/MarkoRodriguez	https://dblp.org/db/conf/dbpl/
+2015	paper	A common data manipulation language for nested data in heterogeneous environments	João Costa Seco#08/5259;Hugo Lourenço#82/4569;Paulo Ferreira#181/2728	https://dblp.org/db/conf/dbpl/
+2015	paper	Relational foundations for functorial data migration	David I. Spivak#59/5301;Ryan Wisnesky#62/829	https://dblp.org/db/conf/dbpl/
+2015	paper	Abstract rewriting Approach to solve Datalog programs	Fernando Tarin Morales#169/6844;Fuyuki Ishikawa#03/2671;Shinichi Honiden#11/2522	https://dblp.org/db/conf/dbpl/
+2015	paper	Requesting heterogeneous data sources with array comprehensions in hop.js	Yoann Couillec#169/6845;Manuel Serrano#s/ManuelSerrano	https://dblp.org/db/conf/dbpl/
+2015	paper	A Datalog-based protocol for lazy data migration in agile NoSQL Application development	Stefanie Scherzinger#s/StefanieScherzinger;Uta Störl#82/1426;Meike Klettke#k/MeikeKlettke	https://dblp.org/db/conf/dbpl/
+2015	paper	Function inlining in XQuery 3.0 optimization	Leonard Wörteler#121/8787;Michael Grossniklaus#73/6114;Christian Grün#25/3630;Marc H. Scholl#s/MarcHScholl	https://dblp.org/db/conf/dbpl/
+2015	paper	Using dependent types and tactics to enable semantic optimization of language-integrated queries	Gregory Malecha#74/7373;Ryan Wisnesky#62/829	https://dblp.org/db/conf/dbpl/
+2015	paper	Relative expressive power of downward fragments of navigational query languages on trees and chains	Jelle Hellings#05/10671;Marc Gyssens#g/MarcGyssens;Yuqing Wu#20/473;Dirk Van Gucht#g/DirkVanGucht;Jan Van den Bussche#b/JVdBussche;Stijn Vansummeren#28/3797;George H. L. Fletcher#f/GeorgeHLFletcher	https://dblp.org/db/conf/dbpl/
+2015	paper	Typing regular path query languages for data graphs	Dario Colazzo#c/DarioColazzo;Carlo Sartiani#89/5076	https://dblp.org/db/conf/dbpl/
+2017	session	Organizers		https://dblp.org/db/conf/dbpl/
+2017	talk	Organizing committee	Tiark Rompf [organizer]#19/7373;Alexander Alexandrov [organizer]#	https://dblp.org/db/conf/dbpl/
+2017	session	Papers		https://dblp.org/db/conf/dbpl/
+2017	paper	Take everything from me, but leave me the comprehension: invited talk	Torsten Grust#g/TorstenGrust	https://dblp.org/db/conf/dbpl/
+2017	paper	Modern stored procedures using GraalVM: invited talk	Matthias Brantner#82/1740	https://dblp.org/db/conf/dbpl/
+2017	paper	Bridging the semantical gap between relational data and application-level business objects with core data services: invited talk	Stefan Bäuerle#34/5290;Alexander Böhm#92/6505	https://dblp.org/db/conf/dbpl/
+2017	paper	DDO-Free XQuery	Hiroyuki Kato#67/1744;Yasunori Ishihara#28/2411;Torsten Grust#g/TorstenGrust	https://dblp.org/db/conf/dbpl/
+2017	paper	From relation algebra to semi-join algebra: an approach for graph query optimization	Jelle Hellings#05/10671;Catherine L. Pilachowski#205/5322;Dirk Van Gucht#g/DirkVanGucht;Marc Gyssens#g/MarcGyssens;Yuqing Wu#20/473	https://dblp.org/db/conf/dbpl/
+2017	paper	The data cube as a typed linear algebra operator	José Nuno Oliveira#o/JoseNunoOliveira;Hugo Daniel Macedo#46/1948	https://dblp.org/db/conf/dbpl/
+2017	paper	AL: unified analytics in domain specific terms	Johannes Luong#187/1011;Dirk Habich#97/5806;Wolfgang Lehner#l/WLehner	https://dblp.org/db/conf/dbpl/
+2017	paper	Property-based testing of SPARQL queries	Jesús Manuel Almendros-Jiménez#a/JesusManuelAlmendrosJimenez;Antonio Becerra-Terón#08/2105	https://dblp.org/db/conf/dbpl/
+2017	paper	Counting types for massive JSON datasets	Mohamed-Amine Baazizi#17/5657;Dario Colazzo#c/DarioColazzo;Giorgio Ghelli#g/GiorgioGhelli;Carlo Sartiani#89/5076	https://dblp.org/db/conf/dbpl/
+2017	paper	Temporal graph algebra	Vera Zaychik Moffitt#68/9254;Julia Stoyanovich#s/JuliaStoyanovich	https://dblp.org/db/conf/dbpl/
+2017	paper	Variational databases	Parisa Ataei#185/4376;Arash Termehchy#t/ArashTermehchy;Eric Walkingshaw#21/5375	https://dblp.org/db/conf/dbpl/
+2017	paper	Locomotor: transparent migration of client-side database code	Michael J. Mior#20/9709	https://dblp.org/db/conf/dbpl/
+2017	paper	GraphScript: implementing complex graph algorithms in SAP HANA	Marcus Paradies#31/8766;Cornelia Kinder#205/5281;Jan Bross#150/4986;Thomas Fischer#39/3861-17;Romans Kasperovics#67/4705;Hinnerk Gildhoff#205/5329	https://dblp.org/db/conf/dbpl/
+2019	session	Organizers		https://dblp.org/db/conf/dbpl/
+2019	talk	Organizing committee	Alvin Cheung [organizer]#16/4915;Kim Nguyen [organizer]#72/5342	https://dblp.org/db/conf/dbpl/
+2019	session	Papers		https://dblp.org/db/conf/dbpl/
+2019	paper	Comprehending Ringads (keynote)	Jeremy Gibbons#53/1090	https://dblp.org/db/conf/dbpl/
+2019	paper	Programming support for database schema refactoring (keynote)	Isil Dillig#85/3688	https://dblp.org/db/conf/dbpl/
+2019	paper	Fluid data structures	Darshana Balakrishnan#234/8513;Lukasz Ziarek#54/645;Oliver Kennedy#75/5478	https://dblp.org/db/conf/dbpl/
+2019	paper	Detecting unsatisfiable CSS rules in the presence of DTDs	Nobutaka Suzuki#77/892;Takuya Okada#02/10007;Yeondae Kwon#98/7244	https://dblp.org/db/conf/dbpl/
+2019	paper	Towards compiling graph queries in relational engines	Ruby Y. Tahboub#18/8896;Xilun Wu#187/9590;Grégory M. Essertel#187/9576;Tiark Rompf#19/7373	https://dblp.org/db/conf/dbpl/
+2019	paper	Streaming saturation for large RDF graphs with dynamic schema information	Mohammad Amin Farvardin#146/9289;Dario Colazzo#c/DarioColazzo;Khalid Belhajjame#39/3585;Carlo Sartiani#89/5076	https://dblp.org/db/conf/dbpl/
+2019	paper	Arc: an IR for batch and stream programming	Lars Kroll#183/5118;Klas Segeljakt#201/9309;Paris Carbone#90/7704;Christian Schulte#s/ChristianSchulte;Seif Haridi#h/SeifHaridi	https://dblp.org/db/conf/dbpl/
+2019	paper	On the semantics of Cypher's implicit group-by	Filip Murlak#14/4251;Jan Posiadala#221/1725;Pawel Susicki#221/1832	https://dblp.org/db/conf/dbpl/
+2019	paper	Mixing set and bag semantics	Wilmer Ricciotti#05/7050;James Cheney#96/3253	https://dblp.org/db/conf/dbpl/
+2019	paper	Language-integrated provenance by trace analysis	Stefan Fehrenbach#136/7691;James Cheney#96/3253	https://dblp.org/db/conf/dbpl/
+2021	session	Organizers		https://dblp.org/db/conf/dbpl/
+2021	talk	Organizing committee	Amir Shaikhha [organizer]#143/6186;Norman May [organizer]#89/6071	https://dblp.org/db/conf/dbpl/
+2021	session	Papers		https://dblp.org/db/conf/dbpl/
+2021	paper	A PACTful Agenda for Cloud Programming Research: (Invited Talk)	Alvin Cheung#16/4915	https://dblp.org/db/conf/dbpl/
+2021	paper	Unified Optimization of Declarative and Imperative Code in Relational Databases: (Invited Talk)	Young-Koo Lee#53/1318	https://dblp.org/db/conf/dbpl/
+2021	paper	Comprehending nulls	James Cheney#96/3253;Wilmer Ricciotti#05/7050	https://dblp.org/db/conf/dbpl/
+2021	paper	Debugging of Wrong and Missing Answers in SPARQL✱	Jesús Manuel Almendros-Jiménez#a/JesusManuelAlmendrosJimenez;Antonio Becerra-Terón#08/2105	https://dblp.org/db/conf/dbpl/
+2021	paper	Comprehending Monoids with Class	Lionel Parreaux#181/5785	https://dblp.org/db/conf/dbpl/
+2021	paper	Optimizing Data Science Applications using Static Analysis	Bhushan Pal Singh#303/1762;Mudra Sahu#303/1434;S. Sudarshan#s/SSudarshan1	https://dblp.org/db/conf/dbpl/
+2025	session	Papers		https://dblp.org/db/conf/dbpl/
+2025	paper	JTutor: JSON Schema Validation Explained	Lyes Attouche#287/7106;Mohamed-Amine Baazizi#17/5657;Dario Colazzo#c/DarioColazzo;Giorgio Ghelli#g/GiorgioGhelli;Kachimsirikwuo Caleb Imo#408/4023;Stefan Klessinger#315/8934;Carlo Sartiani#89/5076;Stefanie Scherzinger#s/StefanieScherzinger	https://dblp.org/db/conf/dbpl/
+2025	paper	Static Typing Meets Adaptive Optimization: A Unified Approach to Recursive Queries	Anna Herlihy#322/3747;Anastasia Ailamaki#a/AnastassiaAilamaki;Martin Odersky#o/MartinOdersky	https://dblp.org/db/conf/dbpl/
+2025	paper	Towards Automatically Extracting the Relational Model of an Operating System	Brian Choi#359/3375;George V. Neville-Neil#77/1804;Alex Yuan#209/9039;Avi Silberschatz#s/AbrahamSilberschatz;Peter Alvaro#25/4106;Robert Soulé#49/6828	https://dblp.org/db/conf/dbpl/
+2025	paper	BIRNE: Mixed-paradigm Workload Execution in SQL Engines	Tim Fischer#38/2368-3;Denis Hirn#238/4353	https://dblp.org/db/conf/dbpl/
+2025	paper	Efficient Enumeration of the Complete Join Search Space	Altan Birler#243/2475;Thomas Neumann#n/ThomasNeumann	https://dblp.org/db/conf/dbpl/
+2025	paper	Cascade: From Imperative Code to Stateful Dataflows	Marcus Schutte#408/3963;Lucas Van Mol#408/3852;George Christodoulou#14/1571-5;Asterios Katsifodimos#64/7497	https://dblp.org/db/conf/dbpl/
+2025	paper	Finitary Relational Calculus	Fritz Henglein#h/FritzHenglein;Mikkel Kragh Mathiesen#323/5468;Mads Rehof#408/3841	https://dblp.org/db/conf/dbpl/

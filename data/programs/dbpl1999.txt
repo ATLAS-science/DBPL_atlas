@@ -1,0 +1,24 @@
+# DBPL 1999 (7th DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Richard Connor {Richard Connor Dblpccgxbhcj} [organizer]; Alberto O. Mendelzon {Alberto O. Mendelzon Dblpmxaomendelzon} [organizer]
+@session Papers | 
+Semistructured Computation | Luca Cardelli {Luca Cardelli Dblpcxlucacardelli}
+On the Power of Incremental Evaluation in SQL-Like Languages | Leonid Libkin {Leonid Libkin Dblplxleonidlibkin}; Limsoon Wong {Limsoon Wong Dblpwxlimsoonwong}
+Optimization of Nested SQL Queries by Tableau Equivalence | Vasilis Aggelis {Vasilis Aggelis Dblpeixcfjgyb}; Stavros S. Cosmadakis {Stavros S. Cosmadakis Dblpebxcagd}
+User-Defined Aggregates in Database Languages | Haixun Wang {Haixun Wang Dblpwxhaixunwang}; Carlo Zaniolo {Carlo Zaniolo Dblpzxczaniolo}
+How to Make SQL Stand for String Query Language | Gösta Grahne {Gösta Grahne Dblpgxgostagrahne}; Emmanuel Waller {Emmanuel Waller Dblpwxemmanuelwaller}
+Structured Document Transformations Based on XSL | Sebastian Maneth {Sebastian Maneth Dblpmxsebastianmaneth}; Frank Neven {Frank Neven Dblpnxfrankneven}
+Extensions of Attribute Grammars for Structured Document Queries | Frank Neven {Frank Neven Dblpnxfrankneven}
+An Overview of Souk Nets: A Component-Based Paradigm for Data Source Integration | William J. McIver Jr. {William J. McIver Jr. Dblpiexegfb}; Karim Keddara {Karim Keddara Dblpifxcbhe}; Christian Och {Christian Och Dblphbxbjag}; Roger King {Roger King Dblpgexcahf}; Clarence A. Ellis {Clarence A. Ellis Dblpexclarenceaellis}; John Todd {John Todd Dblpddxeeja}; Nathan Getrich {Nathan Getrich Dblpijxegba}; Richard Osborne {Richard Osborne Dblpjixejai}; Brian Temple {Brian Temple Dblphfxefbi}
+Defining and Handling Transient Fields in PJama | Tony Printezis {Tony Printezis Dblppxtprintezis}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}; Mick J. Jordan {Mick J. Jordan Dblpdaxgbcg}
+A Framework for Optimizing Distributed Workflow Executions | Guozhu Dong {Guozhu Dong Dblpdxguozhudong}; Richard Hull {Richard Hull Dblphxrichardhull}; Bharat Kumar {Bharat Kumar Dblpjjxfggj}; Jianwen Su {Jianwen Su Dblpsxjwsu}; Gang Zhou {Gang Zhou Dblpghxejae}
+Querying Semistructured Data Based on Schema Matching | André Bergholz {André Bergholz Dblpbxandrebergholz}; Johann Christoph Freytag {Johann Christoph Freytag Dblpfxjcfreytag}
+Union Types for Semistructured Data | Peter Buneman {Peter Buneman Dblpbxpeterbuneman}; Benjamin C. Pierce {Benjamin C. Pierce Dblppxbenjamincpierce}
+Query Optimization for Semistructured Data Using Path Constraints in a Deterministic Data Model | Peter Buneman {Peter Buneman Dblpbxpeterbuneman}; Wenfei Fan {Wenfei Fan Dblpjexcdhc}; Scott Weinstein {Scott Weinstein Dblpwxscottweinstein}
+Expressing Topological Connectivity of Spatial Databases | Floris Geerts {Floris Geerts Dblpgxflorisgeerts}; Bart Kuijpers {Bart Kuijpers Dblpkxbartkuijpers}
+A Representation Independent Language for Planar Spatial Databases with Euclidean Distance | Gabriel M. Kuper {Gabriel M. Kuper Dblphbxeaia}; Jianwen Su {Jianwen Su Dblpsxjwsu}
+An Abstract Interpretation Framework for Termination Analysis of Active Rules | James Bailey {James Bailey Dblpbxjamesbailey}; Alexandra Poulovassilis {Alexandra Poulovassilis Dblppxapoulovassilis}
+On the Difference between Navigating Semi-structured Data and Querying It | Gösta Grahne {Gösta Grahne Dblpgxgostagrahne}; Laks V. S. Lakshmanan {Laks V. S. Lakshmanan Dblplxlvslakshmanan}
+Ozone: Integrating Structured and Semistructured Data | Tirthankar Lahiri {Tirthankar Lahiri Dblpegxej}; Serge Abiteboul {Serge Abiteboul Dblpaxsergeabiteboul}; Jennifer Widom {Jennifer Widom Dblpwxjenniferwidom}

@@ -1,0 +1,11 @@
+# DBPL 2025 (19th DBPL), held with SIGMOD 2025
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+JTutor: JSON Schema Validation Explained | Lyes Attouche {Lyes Attouche Dblpcihxhbag}; Mohamed-Amine Baazizi {Mohamed-Amine Baazizi Dblpbhxfgfh}; Dario Colazzo {Dario Colazzo Dblpcxdariocolazzo}; Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli}; Kachimsirikwuo Caleb Imo {Kachimsirikwuo Caleb Imo Dblpeaixeacd}; Stefan Klessinger {Stefan Klessinger Dblpdbfxijde}; Carlo Sartiani {Carlo Sartiani Dblpijxfahg}; Stefanie Scherzinger {Stefanie Scherzinger Dblpsxstefaniescherzinger}
+Static Typing Meets Adaptive Optimization: A Unified Approach to Recursive Queries | Anna Herlihy {Anna Herlihy Dblpdccxdheh}; Anastasia Ailamaki {Anastasia Ailamaki Dblpaxanastassiaailamaki}; Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+Towards Automatically Extracting the Relational Model of an Operating System | Brian Choi {Brian Choi Dblpdfjxddhf}; George V. Neville-Neil {George V. Neville-Neil Dblphhxbiae}; Alex Yuan {Alex Yuan Dblpcajxjadj}; Avi Silberschatz {Avi Silberschatz Dblpsxabrahamsilberschatz}; Peter Alvaro {Peter Alvaro Dblpcfxebag}; Robert Soulé {Robert Soulé Dblpejxgici}
+BIRNE: Mixed-paradigm Workload Execution in SQL Engines | Tim Fischer {Tim Fischer Dblpdixcdgiyd}; Denis Hirn {Denis Hirn Dblpcdixedfd}
+Efficient Enumeration of the Complete Join Search Space | Altan Birler {Altan Birler Dblpcedxcehf}; Thomas Neumann {Thomas Neumann Dblpnxthomasneumann}
+Cascade: From Imperative Code to Stateful Dataflows | Marcus Schutte {Marcus Schutte Dblpeaixdjgd}; Lucas Van Mol {Lucas Van Mol Dblpeaixdifc}; George Christodoulou {George Christodoulou Dblpbexbfhbyf}; Asterios Katsifodimos {Asterios Katsifodimos Dblpgexhejh}
+Finitary Relational Calculus | Fritz Henglein {Fritz Henglein Dblphxfritzhenglein}; Mikkel Kragh Mathiesen {Mikkel Kragh Mathiesen Dblpdcdxfegi}; Mads Rehof {Mads Rehof Dblpeaixdieb}

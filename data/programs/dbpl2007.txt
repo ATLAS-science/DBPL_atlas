@@ -1,0 +1,23 @@
+# DBPL 2007 (11th DBPL), held with VLDB 2007
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Marcelo Arenas {Marcelo Arenas Dblphgxghdf} [organizer]; Michael I. Schwartzbach {Michael I. Schwartzbach Dblpsxmichaelischwartzbach} [organizer]
+@session Papers | 
+XML Publishing: Bridging Theory and Practice | Wenfei Fan {Wenfei Fan Dblpjexcdhc}
+Efficient Algorithms for the Tree Homeomorphism Problem | Michaela Götz {Michaela Götz Dblpgxmichaelagotz}; Christoph Koch {Christoph Koch Dblpkxchristophkoch}; Wim Martens {Wim Martens Dblpjfxdfbh}
+Datalog Programs over Infinite Databases, Revisited | Sara Cohen {Sara Cohen Dblpcxsaracohen}; Joseph Gil {Joseph Gil Dblpgxjosephgil}; Evelina Zarivach {Evelina Zarivach Dblpihxcicb}
+A Methodology for Coupling Fragments of XPath with Structural Indexes for XML Documents | George H. L. Fletcher {George H. L. Fletcher Dblpfxgeorgehlfletcher}; Dirk Van Gucht {Dirk Van Gucht Dblpgxdirkvangucht}; Yuqing Wu {Yuqing Wu Dblpcaxehd}; Marc Gyssens {Marc Gyssens Dblpgxmarcgyssens}; Sofia Brenes {Sofia Brenes Dblphdxffgg}; Jan Paredaens {Jan Paredaens Dblppxjparedaens}
+Conjunctive Query Containment over Trees | Henrik Björklund {Henrik Björklund Dblpcexifd}; Wim Martens {Wim Martens Dblpjfxdfbh}; Thomas Schwentick {Thomas Schwentick Dblpsxtschwentick}
+A Better Semantics for XQuery with Side-Effects | Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli}; Nicola Onose {Nicola Onose Dblpoxnicolaonose}; Kristoffer Høgsbro Rose {Kristoffer Høgsbro Rose Dblpdcxif}; Jérôme Siméon {Jérôme Siméon Dblpbfxeagb}
+Repairing Inconsistent XML Write-Access Control Policies | Loreto Bravo {Loreto Bravo Dblpbxloretobravo}; James Cheney {James Cheney Dblpjgxdcfd}; Irini Fundulaki {Irini Fundulaki Dblphexgaig}
+On the Consistent Rewriting of Conjunctive Queries Under Primary Key Constraints | Jef Wijsen {Jef Wijsen Dblpwxjefwijsen}
+Relational Completeness of Query Languages for Annotated Databases | Floris Geerts {Floris Geerts Dblpgxflorisgeerts}; Jan Van den Bussche {Jan Van den Bussche Dblpbxjvdbussche}
+Provenance as Dependency Analysis | James Cheney {James Cheney Dblpjgxdcfd}; Amal Ahmed {Amal Ahmed Dblpaxamalahmed}; Umut A. Acar {Umut A. Acar Dblpeexdecb}
+A Theory of Stream Queries | Yuri Gurevich {Yuri Gurevich Dblpgxyurigurevich}; Dirk Leinders {Dirk Leinders Dblpicxgbhb}; Jan Van den Bussche {Jan Van den Bussche Dblpbxjvdbussche}
+Querying Structural and Behavioral Properties of Business Processes | Daniel Deutch {Daniel Deutch Dblpjixgihg}; Tova Milo {Tova Milo Dblpmxtovamilo}
+Efficient Evaluation of | Christopher Ré {Christopher Ré Dblprxchristopherre}; Dan Suciu {Dan Suciu Dblpsxdansuciu}
+Succinctness of Pattern-Based Schema Languages for XML | Wouter Gelade {Wouter Gelade Dblpgdxfiec}; Frank Neven {Frank Neven Dblpnxfrankneven}
+Analysis of Imperative XML Programs | Michael G. Burke {Michael G. Burke Dblpdhxbgai}; Igor Peshansky {Igor Peshansky Dblpfhxihe}; Mukund Raghavachari {Mukund Raghavachari Dblpdexbajc}; Christoph Reichenbach {Christoph Reichenbach Dblpjixefch}
+Efficient Inclusion for a Class of XML Types with Interleaving and Counting | Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli}; Dario Colazzo {Dario Colazzo Dblpcxdariocolazzo}; Carlo Sartiani {Carlo Sartiani Dblpijxfahg}
+Towards Practical Typechecking for Macro Tree Transducers | Alain Frisch {Alain Frisch Dblpfexedib}; Haruo Hosoya {Haruo Hosoya Dblpbdxgfga}

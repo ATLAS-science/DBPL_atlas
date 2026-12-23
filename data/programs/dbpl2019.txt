@@ -1,0 +1,16 @@
+# DBPL 2019 (17th DBPL), held with PLDI 2019
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Alvin Cheung {Alvin Cheung Dblpbgxejbf} [organizer]; Kim Nguyen {Kim Nguyen Dblphcxfdec} [organizer]
+@session Papers | 
+Comprehending Ringads (keynote) | Jeremy Gibbons {Jeremy Gibbons Dblpfdxbaja}
+Programming support for database schema refactoring (keynote) | Isil Dillig {Isil Dillig Dblpifxdgii}
+Fluid data structures | Darshana Balakrishnan {Darshana Balakrishnan Dblpcdexifbd}; Lukasz Ziarek {Lukasz Ziarek Dblpfexgef}; Oliver Kennedy {Oliver Kennedy Dblphfxfehi}
+Detecting unsatisfiable CSS rules in the presence of DTDs | Nobutaka Suzuki {Nobutaka Suzuki Dblphhxijc}; Takuya Okada {Takuya Okada Dblpacxbaaah}; Yeondae Kwon {Yeondae Kwon Dblpjixhcee}
+Towards compiling graph queries in relational engines | Ruby Y. Tahboub {Ruby Y. Tahboub Dblpbixiijg}; Xilun Wu {Xilun Wu Dblpbihxjfja}; Grégory M. Essertel {Grégory M. Essertel Dblpbihxjfhg}; Tiark Rompf {Tiark Rompf Dblpbjxhdhd}
+Streaming saturation for large RDF graphs with dynamic schema information | Mohammad Amin Farvardin {Mohammad Amin Farvardin Dblpbegxjcij}; Dario Colazzo {Dario Colazzo Dblpcxdariocolazzo}; Khalid Belhajjame {Khalid Belhajjame Dblpdjxdfif}; Carlo Sartiani {Carlo Sartiani Dblpijxfahg}
+Arc: an IR for batch and stream programming | Lars Kroll {Lars Kroll Dblpbidxfbbi}; Klas Segeljakt {Klas Segeljakt Dblpcabxjdaj}; Paris Carbone {Paris Carbone Dblpjaxhhae}; Christian Schulte {Christian Schulte Dblpsxchristianschulte}; Seif Haridi {Seif Haridi Dblphxseifharidi}
+On the semantics of Cypher's implicit group-by | Filip Murlak {Filip Murlak Dblpbexecfb}; Jan Posiadala {Jan Posiadala Dblpccbxbhcf}; Pawel Susicki {Pawel Susicki Dblpccbxbidc}
+Mixing set and bag semantics | Wilmer Ricciotti {Wilmer Ricciotti Dblpafxhafa}; James Cheney {James Cheney Dblpjgxdcfd}
+Language-integrated provenance by trace analysis | Stefan Fehrenbach {Stefan Fehrenbach Dblpbdgxhgjb}; James Cheney {James Cheney Dblpjgxdcfd}

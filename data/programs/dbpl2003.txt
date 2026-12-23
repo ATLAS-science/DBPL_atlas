@@ -1,0 +1,22 @@
+# DBPL 2003 (9th DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Georg Lausen {Georg Lausen Dblplxgeorglausen} [organizer]; Dan Suciu {Dan Suciu Dblpsxdansuciu} [organizer]
+@session Papers | 
+CQL: A Language for Continuous Queries over Streams and Relations | Arvind Arasu {Arvind Arasu Dblpaxarvindarasu}; Shivnath Babu {Shivnath Babu Dblpbxshivnathbabu}; Jennifer Widom {Jennifer Widom Dblpwxjenniferwidom}
+XPath Query Processing | Georg Gottlob {Georg Gottlob Dblpgxgeorggottlob}; Christoph Koch {Christoph Koch Dblpkxchristophkoch}
+Satisfiability of XPath Expressions | Jan Hidders {Jan Hidders Dblphxjanhidders}
+Containment of Relational Queries with Annotation Propagation | Wang Chiew Tan {Wang Chiew Tan Dblptxwangchiewtan}
+Avoiding Unnecessary Ordering Operations in XPath | Jan Hidders {Jan Hidders Dblphxjanhidders}; Philippe Michiels {Philippe Michiels Dblpmxphilippemichiels}
+Consistency of Java Transactions | Suad Alagic {Suad Alagic Dblpaxsuadalagic}; Jeremy Logan {Jeremy Logan Dblpffxgfjj}
+Integrating Database and Programming Language Constraints | Oded Shmueli {Oded Shmueli Dblpsxoshmueli}; Mukund Raghavachari {Mukund Raghavachari Dblpdexbajc}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; Rajesh Bordawekar {Rajesh Bordawekar Dblpcixgifb}; Michael G. Burke {Michael G. Burke Dblpdhxbgai}
+A Unifying Semantics for Active Databases Using Non-Markovian Theories of Actions | Iluju Kiringa {Iluju Kiringa Dblpifxdfaj}; Raymond Reiter {Raymond Reiter Dblprxraymondreiter}
+Modelling Dynamic Web Data | Philippa Gardner {Philippa Gardner Dblpgxphilippagardner}; Sergio Maffeis {Sergio Maffeis Dblpmxsergiomaffeis}
+Semantics of Objectified XML Constraints | Suad Alagic {Suad Alagic Dblpaxsuadalagic}; David Briggs {David Briggs Dblpfexbjh}
+M2ORM2: A Model for the Transparent Management of Relationally Persistent Objects | Luca Cabibbo {Luca Cabibbo Dblpcxlucacabibbo}; Roberto Porcelli {Roberto Porcelli Dblpeixgfgg}
+Using XQuery for Flat-File Based Scientific Datasets | Xiaogang Li {Xiaogang Li Dblpadxcahiyb}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+A Query Algebra for Fragmented XML Stream Data | Sujoe Bose {Sujoe Bose Dblpehxjid}; Leonidas Fegaras {Leonidas Fegaras Dblpfxleonidasfegaras}; David Levine {David Levine Dblpffxghbf}; Vamsi Chaluvadi {Vamsi Chaluvadi Dblpdfxcaja}
+Updates and Incremental Validation of XML Documents | Béatrice Bouchou {Béatrice Bouchou Dblpbgxbghh}; Mirian Halfeld Ferrari Alves {Mirian Halfeld Ferrari Alves Dblpfxmirianhalfeldferrarialves}
+Attribute Grammars for Scalable Query Processing on XML Streams | Christoph Koch {Christoph Koch Dblpkxchristophkoch}; Stefanie Scherzinger {Stefanie Scherzinger Dblpsxstefaniescherzinger}
+A General Framework for Estimating XML Query Cardinality | Carlo Sartiani {Carlo Sartiani Dblpijxfahg}

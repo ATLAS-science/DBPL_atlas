@@ -1,0 +1,12 @@
+# DBPL 2009 (12th DBPL), held with VLDB 2009
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Philippa Gardner {Philippa Gardner Dblpgxphilippagardner} [organizer]; Floris Geerts {Floris Geerts Dblpgxflorisgeerts} [organizer]
+@session Papers | 
+Semantics, Types and Effects for XML Updates | Michael Benedikt {Michael Benedikt Dblpbxmichaelbenedikt}; James Cheney {James Cheney Dblpjgxdcfd}
+An Automata-Theoretic Approach to Regular XPath | Diego Calvanese {Diego Calvanese Dblpcxdiegocalvanese}; Giuseppe De Giacomo {Giuseppe De Giacomo Dblpgxgdgiacomo}; Maurizio Lenzerini {Maurizio Lenzerini Dblplxmlenzerini}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+The Script-Writer's Dream: How to Write Great SQL in Your Own Language, and Be Sure It Will Succeed | Ezra Cooper {Ezra Cooper Dblpiexbaba}
+XML Security Views Revisited | Benoît Groz {Benoît Groz Dblpdaxhcci}; Slawomir Staworko {Slawomir Staworko Dblpehxfibh}; Anne-Cécile Caron {Anne-Cécile Caron Dblpcxaccaron}; Yves Roos {Yves Roos Dblpcdxeaei}; Sophie Tison {Sophie Tison Dblptxsophietison}
+A Tractable Subclass of DTDs for XPath Satisfiability with Sibling Axes | Yasunori Ishihara {Yasunori Ishihara Dblpcixcebb}; Takuji Morimoto {Takuji Morimoto Dblpffxhcch}; Shougo Shimizu {Shougo Shimizu Dblpcdxbii}; Kenji Hashimoto {Kenji Hashimoto Dblpccxfgjc}; Toru Fujiwara {Toru Fujiwara Dblpfbxbjci}
+General Database Statistics Using Entropy Maximization | Raghav Kaushik {Raghav Kaushik Dblpajxcjab}; Christopher Ré {Christopher Ré Dblprxchristopherre}; Dan Suciu {Dan Suciu Dblpsxdansuciu}

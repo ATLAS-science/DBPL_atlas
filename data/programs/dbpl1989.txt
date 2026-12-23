@@ -1,0 +1,35 @@
+# DBPL 1989 (2nd DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Richard Hull {Richard Hull Dblphxrichardhull} [organizer]; Ronald Morrison {Ronald Morrison Dblpicxcbid} [organizer]; David W. Stemple {David W. Stemple Dblpsxdavidwstemple} [organizer]
+@session Papers | 
+Questioning Persistent Types | Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}
+Rationale for the Design of Persistence and Query Processing Facilities in the Database Programming Language O++ | Rakesh Agrawal {Rakesh Agrawal Dblpaxragrawal}; Narain H. Gehani {Narain H. Gehani Dblpiixjbb}
+A Different Tack to Providing Persistence in a Language | Peri L. Tarr {Peri L. Tarr Dblptxperiltarr}; Jack C. Wileden {Jack C. Wileden Dblpwxjackcwileden}; Alexander L. Wolf {Alexander L. Wolf Dblpwxalexanderlwolf}
+Supporting an Object-Oriented Programming Methodology using PS-Algol | Paul Philbrow {Paul Philbrow Dblpbgxdfef}; David Harper {David Harper Dblpbhxeafi}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}
+Queries and Views in an Object-Oriented Data Model | Umeshwar Dayal {Umeshwar Dayal Dblphgxcbji}
+An Object-Oriented Query Algebra | Gail M. Shaw {Gail M. Shaw Dblpibxcchi}; Stanley B. Zdonik {Stanley B. Zdonik Dblpzxsbzdonik}
+Manipulation of Structured Values in Object-Oriented Databases | Christophe Lécluse {Christophe Lécluse Dblpicxgh}; Philippe Richard {Philippe Richard Dblpcjxcgij}
+A Query Language for the O2 Object-Oriented Database System | François Bancilhon {François Bancilhon Dblpcixhbi}; Sophie Cluet {Sophie Cluet Dblpcxsophiecluet}; Claude Delobel {Claude Delobel Dblpafxgbb}
+Computational Objects in Object-Oriented Data Models | Jianhua Zhu {Jianhua Zhu Dblphbxeffb}; David Maier {David Maier Dblpmxdavidmaier}
+Mistaking Identity | Jacob Stein {Jacob Stein Dblphcxfecg}; T. Lougenia Anderson {T. Lougenia Anderson Dblpdcxffhh}; David Maier {David Maier Dblpmxdavidmaier}
+A Framework for Comparing Type Systems for Database Programming Languages | Antonio Albano {Antonio Albano Dblpaxaalbano}; Alan Dearle {Alan Dearle Dblpdxalandearle}; Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli}; Chris D. Marlin {Chris D. Marlin Dblpmxchrisdmarlin}; Ronald Morrison {Ronald Morrison Dblpicxcbid}; Renzo Orsini {Renzo Orsini Dblpoxrenzoorsini}; David W. Stemple {David W. Stemple Dblpsxdavidwstemple}
+Napier88 - A Database Programming Language? | Alan Dearle {Alan Dearle Dblpdxalandearle}; Richard C. H. Connor {Richard C. H. Connor Dblpcxrchconnor}; Fred Brown {Fred Brown Dblpbxalfredlbrown}; Ronald Morrison {Ronald Morrison Dblpicxcbid}
+Types for Databases: The Galileo Experience | Antonio Albano {Antonio Albano Dblpaxaalbano}; Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli}; Renzo Orsini {Renzo Orsini Dblpoxrenzoorsini}
+The ADABTPL Type System | Leonidas Fegaras {Leonidas Fegaras Dblpfxleonidasfegaras}; Tim Sheard {Tim Sheard Dblpsxtimsheard}; David W. Stemple {David W. Stemple Dblpsxdavidwstemple}
+The Type System of DBPL | Florian Matthes {Florian Matthes Dblpmxflorianmatthes}; Joachim W. Schmidt {Joachim W. Schmidt Dblpsxjoachimwschmidt}
+Can Object-Oriented Databases be Statically Typed? | Val Tannen {Val Tannen Dblptxvaltannen}; Peter Buneman {Peter Buneman Dblpbxpeterbuneman}; Atsushi Ohori {Atsushi Ohori Dblpoxatsushiohori}
+A Type System for Algebraic Database Programming Languages | Dean Jacobs {Dean Jacobs Dblpjgxcjab}
+Models of Inheritance | Peter Wegner {Peter Wegner Dblpwxpeterwegner}; Stanley B. Zdonik {Stanley B. Zdonik Dblpzxsbzdonik}
+Support for Data-Intensive Applications: Conceptual Design and Software Development | Alexander Borgida {Alexander Borgida Dblpbxaborgida}; John Mylopoulos {John Mylopoulos Dblpmxjohnmylopoulos}; Joachim W. Schmidt {Joachim W. Schmidt Dblpsxjoachimwschmidt}; Ingrid Wetzel {Ingrid Wetzel Dblpwxingridwetzel}
+PROQUEL: a PROgramming QUEry Language | Jean-Yves Lingat {Jean-Yves Lingat Dblpcfxfdd}; Colette Rolland {Colette Rolland Dblprxcrolland}
+An Extensible Rule-Based Language with Complex Objects and data-Functions | Serge Abiteboul {Serge Abiteboul Dblpaxsergeabiteboul}; Stéphane Grumbach {Stéphane Grumbach Dblpgxsgrumbach}; Agnès Voisard {Agnès Voisard Dblpvxavoisard}; Emmanuel Waller {Emmanuel Waller Dblpwxemmanuelwaller}
+HiLog as a Platform for Database Languages | Weidong Chen {Weidong Chen Dblpbaxbeeiyf}; Michael Kifer {Michael Kifer Dblpkxmichaelkifer}; David Scott Warren {David Scott Warren Dblpwxdavidscottwarren}
+Higher-Order Logic As a Data Model | Sanjay Manchanda {Sanjay Manchanda Dblpifxedfa}
+Stratification as a Design Principle in Logical Query Langugages | Shamim A. Naqvi {Shamim A. Naqvi Dblpbgxdaid}
+Addressing Large Distributed Collections of Persistent Objects: The Mneme Project's Approach | J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Compiling FAD, a Database Programming Language | Patrick Valduriez {Patrick Valduriez Dblpvxpatrickvalduriez}; Scott Danforth {Scott Danforth Dblpcaxbgah}; Brian E. Hart {Brian E. Hart Dblpdixbggd}; Ted Briggs {Ted Briggs Dblpfixceca}; Munir Cochinwala {Munir Cochinwala Dblpcaxdbh}
+On Bulk Data type Constructors and Manipulation Primitives: A Framework for Analyzing Power and Complexity | Richard Hull {Richard Hull Dblphxrichardhull}; Jianwen Su {Jianwen Su Dblpsxjwsu}
+On the Expressive Power of the Bounded Iteration Construct | Xiaolei Qian {Xiaolei Qian Dblpjbxcebh}
+Basic Abstractions for a Database Programming Language | Peter A. Buhr {Peter A. Buhr Dblpbxpeterabuhr}; Glen Ditchfield {Glen Ditchfield Dblpgfxghca}; C. Robert Zarnke {C. Robert Zarnke Dblpfexhadi}

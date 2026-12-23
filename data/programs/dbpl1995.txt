@@ -1,0 +1,30 @@
+# DBPL 1995 (5th DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Paolo Atzeni {Paolo Atzeni Dblpaxpatzeni} [organizer]; Val Tannen {Val Tannen Dblptxvaltannen} [organizer]
+@session Papers | 
+Viaggio Lungo il Nilo: OLE DB and Component Databases (abstract only) | José A. Blakeley {José A. Blakeley Dblphjxcfje}
+From Database Programming to Business Process Programming | Umeshwar Dayal {Umeshwar Dayal Dblphgxcbji}; Qiming Chen {Qiming Chen Dblpaaxfdg}
+Union-Types in Object-Oriented Schemes | Jan Hidders {Jan Hidders Dblphxjanhidders}
+Data Mapping and Matching: Languages for Scientific Datasets | Paris C. Kanellakis {Paris C. Kanellakis Dblpkxparisckanellakis}
+Investigating Extension Polymorphism | Richard Connor {Richard C. H. Connor Dblpcxrchconnor}; Dharini Balasubramaniam {Dharini Balasubramaniam Dblpadxech}; Ronald Morrison {Ronald Morrison Dblpicxcbid}
+Scaling Database Languages to Higher-Order Distributed Programming | Bernd Mathiske {Bernd Mathiske Dblpggxeige}; Florian Matthes {Florian Matthes Dblpmxflorianmatthes}; Joachim W. Schmidt {Joachim W. Schmidt Dblpsxjoachimwschmidt}
+Consistency Checking in Complex Object Database Schemata with Integrity Constraints | Domenico Beneventano {Domenico Beneventano Dblpbxdbeneventano}; Sonia Bergamaschi {Sonia Bergamaschi Dblpbxsbergamaschi}; Stefano Lodi {Stefano Lodi Dblpgbxdefb}; Claudio Sartori {Claudio Sartori Dblpsxclaudiosartori}
+A Framework for the Specification of Active Rule Language Semantics | Danilo Montesi {Danilo Montesi Dblpgjxffhi}; Riccardo Torlone {Riccardo Torlone Dblptxriccardotorlone}
+The Restricted and Bounded Fixpoint Closures of the Nested Relational Algebra are Equivalent | Marc Gyssens {Marc Gyssens Dblpgxmarcgyssens}; Dan Suciu {Dan Suciu Dblpsxdansuciu}; Dirk Van Gucht {Dirk Van Gucht Dblpgxdirkvangucht}
+Semantical Considerations on Workflows: An Algebra for Intertask Dependencies | Munindar P. Singh {Munindar P. Singh Dblpsxmunindarpsingh}
+To Form a More Perfect Union (Intersection, Difference) | Mitch Cherniack {Mitch Cherniack Dblpcxmitchcherniack}; Stanley B. Zdonik {Stanley B. Zdonik Dblpzxsbzdonik}; Marian H. Nodine {Marian H. Nodine Dblpjfxcbei}
+Query Language Primitives for Programming with Incomplete Databases | Leonid Libkin {Leonid Libkin Dblplxleonidlibkin}
+On Detecting Conflict Between Proposed Updates | Michael Doherty {Michael Doherty Dblpdexdefi}; Richard Hull {Richard Hull Dblphxrichardhull}; Marcia A. Derr {Marcia A. Derr Dblphbxbacb}; Jacques Durand {Jacques Durand Dblpggxghfb}
+On Impossibility of Decremental Recomputation of Recursive Queries in Relational Calculus and SQL | Guozhu Dong {Guozhu Dong Dblpdxguozhudong}; Leonid Libkin {Leonid Libkin Dblplxleonidlibkin}; Limsoon Wong {Limsoon Wong Dblpwxlimsoonwong}
+Efficient Evaluation of Aggregates on Bulk Types | Sophie Cluet {Sophie Cluet Dblpcxsophiecluet}; Guido Moerkotte {Guido Moerkotte Dblpmxguidomoerkotte}
+Database States in Lazy Functional Programming Languages: Imperative Update and Lazy Retrieval | Yoshihiko Ichikawa {Yoshihiko Ichikawa Dblpfhxccje}
+An Algebraic Framework for Physical OODB Design | Leonidas Fegaras {Leonidas Fegaras Dblpfxleonidasfegaras}; David Maier {David Maier Dblpmxdavidmaier}
+Scheduling Resource Usage in Object-Oriented Queries | Theodore W. Leung {Theodore W. Leung Dblpbexbeac}
+IQL(2): A Model with Ubiquitous Objects | Serge Abiteboul {Serge Abiteboul Dblpaxsergeabiteboul}; Cássio Souza dos Santos {Cássio Souza dos Santos Dblpbexcggh}
+Extensible Objects for Database Evolution: Language Features and Implementation Issues | Antonio Albano {Antonio Albano Dblpaxaalbano}; Milena Diotallevi {Milena Diotallevi Dblpjexdfig}; Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli}
+Observational Distinguishability of Databases with Object Identity | Anthony Kosky {Anthony Kosky Dblpjcxbfhc}
+Computing Queries on Linear Constraint Databases | Stéphane Grumbach {Stéphane Grumbach Dblpgxsgrumbach}; Zoé Lacroix {Zoé Lacroix Dblplxzlacroix}
+Programming Constructs for Unstructured Data | Peter Buneman {Peter Buneman Dblpbxpeterbuneman}; Susan B. Davidson {Susan B. Davidson Dblpdxsbdavidson}; Dan Suciu {Dan Suciu Dblpsxdansuciu}
+Finite Query Languages for Sequence Databases | Giansalvatore Mecca {Giansalvatore Mecca Dblpmxgmecca}; Anthony J. Bonner {Anthony J. Bonner Dblpbxajbonner}

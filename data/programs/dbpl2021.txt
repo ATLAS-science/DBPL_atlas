@@ -1,0 +1,12 @@
+# DBPL 2021 (18th DBPL), held with VLDB 2021
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Amir Shaikhha {Amir Shaikhha Dblpbedxgbig} [organizer]; Norman May {Norman May Dblpijxgahb} [organizer]
+@session Papers | 
+A PACTful Agenda for Cloud Programming Research: (Invited Talk) | Alvin Cheung {Alvin Cheung Dblpbgxejbf}
+Unified Optimization of Declarative and Imperative Code in Relational Databases: (Invited Talk) | Young-Koo Lee {Young-Koo Lee Dblpfdxbdbi}
+Comprehending nulls | James Cheney {James Cheney Dblpjgxdcfd}; Wilmer Ricciotti {Wilmer Ricciotti Dblpafxhafa}
+Debugging of Wrong and Missing Answers in SPARQL✱ | Jesús Manuel Almendros-Jiménez {Jesús Manuel Almendros-Jiménez Dblpaxjesusmanuelalmendrosjimenez}; Antonio Becerra-Terón {Antonio Becerra-Terón Dblpaixcbaf}
+Comprehending Monoids with Class | Lionel Parreaux {Lionel Parreaux Dblpbibxfhif}
+Optimizing Data Science Applications using Static Analysis | Bhushan Pal Singh {Bhushan Pal Singh Dblpdadxbhgc}; Mudra Sahu {Mudra Sahu Dblpdadxbede}; S. Sudarshan {S. Sudarshan Dblpsxssudarshanb}
