@@ -1,0 +1,22 @@
+# Settings of the DBPL atlas. Read by tools/build_atlas.py.
+id: dbpl
+short: "DBPL"
+name: "International Symposium on Database Programming Languages"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DBPL_atlas
+site: https://atlas-science.github.io/DBPL_atlas/
+intro: >-
+  Every circle is a person who took part in DBPL, the International Symposium on Database Programming Languages:
+  a meeting on the languages in which people ask questions to databases.
+  It meets every second year. The first meetings were held alone, later ones with VLDB (a conference on very large databases) and others; the meeting of 2019 was held with PLDI.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/dbpl/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the meetings of 2013 and 2023, the chairs of 2025, and the talks without a paper.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

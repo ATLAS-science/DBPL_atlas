@@ -1,0 +1,29 @@
+# DBPL 1993 (4th DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Catriel Beeri {Catriel Beeri Dblpbxcbeeri} [organizer]; Atsushi Ohori {Atsushi Ohori Dblpoxatsushiohori} [organizer]; Dennis E. Shasha {Dennis E. Shasha Dblpsxdennisshasha} [organizer]
+@session Papers | 
+Designing Linguistic Interfaces to an Object Database or What do C++, SQL, and Hell have in Common? | Tim Andrews {Tim Andrews Dblpdhxgffg}
+Extensible Grammars for Language Specialization | Luca Cardelli {Luca Cardelli Dblpcxlucacardelli}; Florian Matthes {Florian Matthes Dblpmxflorianmatthes}; Martín Abadi {Martín Abadi Dblpaxmartinabadi}
+Linguistic Support for Persistent Modules and Capabilities | John Rosenberg {John Rosenberg Dblpbhxdebb}; Michael Hitchens {Michael Hitchens Dblpijxgaia}
+Octopus: A Reflective Language Mechanism for Object Manipulation | Alex Farkas {Alex Farkas Dblpjbxdhig}; Alan Dearle {Alan Dearle Dblpdxalandearle}
+Calculi for Bags and their Complexity | Stéphane Grumbach {Stéphane Grumbach Dblpgxsgrumbach}; Tova Milo {Tova Milo Dblpmxtovamilo}; Yoram Kornatzky {Yoram Kornatzky Dblpcaxfgd}
+Bulk Data Types, A Theoretical Approach | Catriel Beeri {Catriel Beeri Dblpbxcbeeri}; Paula Ta-Shma {Paula Ta-Shma Dblpdixbihh}
+Some Properties of Query Languages for Bags | Leonid Libkin {Leonid Libkin Dblplxleonidlibkin}; Limsoon Wong {Limsoon Wong Dblpwxlimsoonwong}
+Ordered Types in the AQUA Data Model | Bharathi Subramanian {Bharathi Subramanian Dblpcaxedg}; Stanley B. Zdonik {Stanley B. Zdonik Dblpzxsbzdonik}; Theodore W. Leung {Theodore W. Leung Dblpbexbeac}; Scott L. Vandenberg {Scott L. Vandenberg Dblphcxfdgh}
+A Functional Object Language | Christian Laasch {Christian Laasch Dblpfcxdijg}; Marc H. Scholl {Marc H. Scholl Dblpsxmarchscholl}
+The AQUA Data Model and Algebra | Theodore W. Leung {Theodore W. Leung Dblpbexbeac}; Gail Mitchell {Gail Mitchell Dblpigxbbfa}; Bharathi Subramanian {Bharathi Subramanian Dblpcaxedg}; Bennet Vance {Bennet Vance Dblpdfxgaia}; Scott L. Vandenberg {Scott L. Vandenberg Dblphcxfdgh}; Stanley B. Zdonik {Stanley B. Zdonik Dblpzxsbzdonik}
+An Abstract Object-Oriented Query Execution Language | Bennet Vance {Bennet Vance Dblpdfxgaia}
+Efficient Optimization of Iterative Queries | Leonidas Fegaras {Leonidas Fegaras Dblpfxleonidasfegaras}
+Nested Queries in Object Bases | Sophie Cluet {Sophie Cluet Dblpcxsophiecluet}; Guido Moerkotte {Guido Moerkotte Dblpmxguidomoerkotte}
+Thémis: a database programming language with integrity constraints | Véronique Benzaken {Véronique Benzaken Dblpbxvbenzaken}; Anne Doucet {Anne Doucet Dblpdxannedoucet}
+Bounded Fixpoints for Complex Objects | Dan Suciu {Dan Suciu Dblpsxdansuciu}
+Aggregate Functions, Conservative Extensions, and Linear Orders | Leonid Libkin {Leonid Libkin Dblplxleonidlibkin}; Limsoon Wong {Limsoon Wong Dblpwxlimsoonwong}
+First-Order Incremental Evaluation of Datalog Queries | Guozhu Dong {Guozhu Dong Dblpdxguozhudong}; Jianwen Su {Jianwen Su Dblpsxjwsu}
+Database Programming in Transaction Logic | Anthony J. Bonner {Anthony J. Bonner Dblpbxajbonner}; Michael Kifer {Michael Kifer Dblpkxmichaelkifer}; Mariano P. Consens {Mariano P. Consens Dblpcxmpconsens}
+F&<=: integrating parametric and "ad hoc" second order polymorphism | Giuseppe Castagna {Giuseppe Castagna Dblpcxgiuseppecastagna}
+Building an Integrated Persistent Application | Dag I. K. Sjøberg {Dag I. K. Sjøberg Dblpdcxiij}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}; João Lopes {João Lopes Dblpbbxebcj}; Philip W. Trinder {Philip W. Trinder Dblpihxejfd}
+A Moose and a Fox Can Aid Scientists with Data Management Problems | Janet L. Wiener {Janet L. Wiener Dblpwxjanetlwiener}; Yannis E. Ioannidis {Yannis E. Ioannidis Dblpixyeioannidis}
+InterSQL: A Multidatabase Transaction Programming Language | James G. Mullen {James G. Mullen Dblpcbxbgdj}; Ahmed K. Elmagarmid {Ahmed K. Elmagarmid Dblpexakelmagarmid}
+The Joy of Sets | Richard C. H. Connor {Richard C. H. Connor Dblpcxrchconnor}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}; Sonia Berman {Sonia Berman Dblphdxejai}; Quintin I. Cutts {Quintin I. Cutts Dblpcxqicutts}; Graham N. C. Kirby {Graham N. C. Kirby Dblpkxgnckirby}; Ronald Morrison {Ronald Morrison Dblpicxcbid}

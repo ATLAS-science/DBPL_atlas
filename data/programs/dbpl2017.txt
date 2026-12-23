@@ -1,0 +1,19 @@
+# DBPL 2017 (16th DBPL), held with VLDB 2017
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Tiark Rompf {Tiark Rompf Dblpbjxhdhd} [organizer]; Alexander Alexandrov [organizer]
+@session Papers | 
+Take everything from me, but leave me the comprehension: invited talk | Torsten Grust {Torsten Grust Dblpgxtorstengrust}
+Modern stored procedures using GraalVM: invited talk | Matthias Brantner {Matthias Brantner Dblpicxbhea}
+Bridging the semantical gap between relational data and application-level business objects with core data services: invited talk | Stefan Bäuerle {Stefan Bäuerle Dblpdexfcja}; Alexander Böhm {Alexander Böhm Dblpjcxgfaf}
+DDO-Free XQuery | Hiroyuki Kato {Hiroyuki Kato Dblpghxbhee}; Yasunori Ishihara {Yasunori Ishihara Dblpcixcebb}; Torsten Grust {Torsten Grust Dblpgxtorstengrust}
+From relation algebra to semi-join algebra: an approach for graph query optimization | Jelle Hellings {Jelle Hellings Dblpafxbaghb}; Catherine L. Pilachowski {Catherine L. Pilachowski Dblpcafxfdcc}; Dirk Van Gucht {Dirk Van Gucht Dblpgxdirkvangucht}; Marc Gyssens {Marc Gyssens Dblpgxmarcgyssens}; Yuqing Wu {Yuqing Wu Dblpcaxehd}
+The data cube as a typed linear algebra operator | José Nuno Oliveira {José Nuno Oliveira Dblpoxjosenunooliveira}; Hugo Daniel Macedo {Hugo Daniel Macedo Dblpegxbjei}
+AL: unified analytics in domain specific terms | Johannes Luong {Johannes Luong Dblpbihxbabb}; Dirk Habich {Dirk Habich Dblpjhxfiag}; Wolfgang Lehner {Wolfgang Lehner Dblplxwlehner}
+Property-based testing of SPARQL queries | Jesús Manuel Almendros-Jiménez {Jesús Manuel Almendros-Jiménez Dblpaxjesusmanuelalmendrosjimenez}; Antonio Becerra-Terón {Antonio Becerra-Terón Dblpaixcbaf}
+Counting types for massive JSON datasets | Mohamed-Amine Baazizi {Mohamed-Amine Baazizi Dblpbhxfgfh}; Dario Colazzo {Dario Colazzo Dblpcxdariocolazzo}; Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli}; Carlo Sartiani {Carlo Sartiani Dblpijxfahg}
+Temporal graph algebra | Vera Zaychik Moffitt {Vera Zaychik Moffitt Dblpgixjcfe}; Julia Stoyanovich {Julia Stoyanovich Dblpsxjuliastoyanovich}
+Variational databases | Parisa Ataei {Parisa Ataei Dblpbifxedhg}; Arash Termehchy {Arash Termehchy Dblptxarashtermehchy}; Eric Walkingshaw {Eric Walkingshaw Dblpcbxfdhf}
+Locomotor: transparent migration of client-side database code | Michael J. Mior {Michael J. Mior Dblpcaxjhaj}
+GraphScript: implementing complex graph algorithms in SAP HANA | Marcus Paradies {Marcus Paradies Dblpdbxihgg}; Cornelia Kinder {Cornelia Kinder Dblpcafxfcib}; Jan Bross {Jan Bross Dblpbfaxejig}; Thomas Fischer {Thomas Fischer Dblpdjxdigbybh}; Romans Kasperovics {Romans Kasperovics Dblpghxehaf}; Hinnerk Gildhoff {Hinnerk Gildhoff Dblpcafxfdcj}

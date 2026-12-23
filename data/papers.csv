@@ -1,0 +1,354 @@
+edition,year,kind,title,people,session,track,programme
+1,1987,session,Organizers,,,,dbpl1987.txt
+1,1987,talk,Organizing committee,François Bancilhon (organizer); Peter Buneman (organizer),Organizers,,dbpl1987.txt
+1,1987,session,Papers,,,,dbpl1987.txt
+1,1987,paper,Construction and Calculus of Types for Database Systems,David W. Stemple; Tim Sheard,Papers,,dbpl1987.txt
+1,1987,paper,On the Relationship of Congruence Closure and Unification,Paris C. Kanellakis; Peter Z. Revesz,Papers,,dbpl1987.txt
+1,1987,paper,Class Hierarchies and Their Complexity,Maurizio Lenzerini,Papers,,dbpl1987.txt
+1,1987,paper,Static and Dynamic Type Checking,David C. J. Matthews,Papers,,dbpl1987.txt
+1,1987,paper,An Algebraic Model of Subtype and Inheritance,Kim B. Bruce; Peter Wegner,Papers,,dbpl1987.txt
+1,1987,paper,Orderings and Types in Databases,Atsushi Ohori,Papers,,dbpl1987.txt
+1,1987,paper,Algorithms for Set Containment Inference,Paolo Atzeni; Douglas Stott Parker Jr.,Papers,,dbpl1987.txt
+1,1987,paper,Intensional Concepts in an Object Database Model,David Beech,Papers,,dbpl1987.txt
+1,1987,paper,The Vision Object-Oriented Database Management System,Michael Caruso; Edward Sciore,Papers,,dbpl1987.txt
+1,1987,paper,Implementing Functional Databases,Guy Argo; John Hughes; Philip W. Trinder; Jon Fairbairn; John Launchbury,Papers,,dbpl1987.txt
+1,1987,paper,Data Abstraction amd Transaction Processing in the Database Programming Language RAPP,John G. Hughes; Michelle Connolly,Papers,,dbpl1987.txt
+1,1987,paper,Integration Issues in Implementing Semantic Data Models,Brian A. Nixon; John Mylopoulos,Papers,,dbpl1987.txt
+1,1987,paper,"Sharing, Persistence, and Object-Orientation: A Database Perspective",Setrag Khoshafian; Patrick Valduriez,Papers,,dbpl1987.txt
+1,1987,paper,Polymorphic Names and Iterations,Malcolm P. Atkinson; Ronald Morrison,Papers,,dbpl1987.txt
+1,1987,paper,"O2, an Object-Oriented Data Model",Christophe Lécluse; Philippe Richard; Fernando Vélez,Papers,,dbpl1987.txt
+1,1987,paper,Object-Oriented Type Evolution,Stanley B. Zdonik,Papers,,dbpl1987.txt
+1,1987,paper,Semantics for Transactions in Shared Object Worlds,J. Eliot B. Moss,Papers,,dbpl1987.txt
+1,1987,paper,A Practical Language to Provide Persistence and a rich Typing System,Deborah A. Baker; David A. Fisher; Jonathan C. Shultis,Papers,,dbpl1987.txt
+1,1987,paper,Semantics of Updates in Logic Programming,Shamim A. Naqvi; Ravi Krishnamurthy,Papers,,dbpl1987.txt
+1,1987,paper,Control and Optimization Strategies in the Implementation of LDL,Ravi Krishnamurthy; Carlo Zaniolo,Papers,,dbpl1987.txt
+1,1987,paper,COL: A Logic-Based Language for Complex Objects,Serge Abiteboul; Stéphane Grumbach,Papers,,dbpl1987.txt
+1,1987,paper,Representing Database Programs as Objects,David Maier,Papers,,dbpl1987.txt
+1,1987,paper,Data and Knowledge Model: A Proposal,Maurice A. W. Houtsma; Peter M. G. Apers,Papers,,dbpl1987.txt
+1,1987,paper,The Semantics of Update in a Functional Database Programming Language,Rishiyur S. Nikhil,Papers,,dbpl1987.txt
+1,1987,paper,Towards a Formalism for Module Interconnection and Version Selection,Richard Hull; Dean Jacobs,Papers,,dbpl1987.txt
+1,1987,paper,Manipulating Complex Objects,M. Lacroix; M. Vanhoedenaghe,Papers,,dbpl1987.txt
+2,1989,session,Organizers,,,,dbpl1989.txt
+2,1989,talk,Organizing committee,Richard Hull (organizer); Ronald Morrison (organizer); David W. Stemple (organizer),Organizers,,dbpl1989.txt
+2,1989,session,Papers,,,,dbpl1989.txt
+2,1989,paper,Questioning Persistent Types,Malcolm P. Atkinson,Papers,,dbpl1989.txt
+2,1989,paper,Rationale for the Design of Persistence and Query Processing Facilities in the Database Programming Language O++,Rakesh Agrawal; Narain H. Gehani,Papers,,dbpl1989.txt
+2,1989,paper,A Different Tack to Providing Persistence in a Language,Peri L. Tarr; Jack C. Wileden; Alexander L. Wolf,Papers,,dbpl1989.txt
+2,1989,paper,Supporting an Object-Oriented Programming Methodology using PS-Algol,Paul Philbrow; David Harper; Malcolm P. Atkinson,Papers,,dbpl1989.txt
+2,1989,paper,Queries and Views in an Object-Oriented Data Model,Umeshwar Dayal,Papers,,dbpl1989.txt
+2,1989,paper,An Object-Oriented Query Algebra,Gail M. Shaw; Stanley B. Zdonik,Papers,,dbpl1989.txt
+2,1989,paper,Manipulation of Structured Values in Object-Oriented Databases,Christophe Lécluse; Philippe Richard,Papers,,dbpl1989.txt
+2,1989,paper,A Query Language for the O2 Object-Oriented Database System,François Bancilhon; Sophie Cluet; Claude Delobel,Papers,,dbpl1989.txt
+2,1989,paper,Computational Objects in Object-Oriented Data Models,Jianhua Zhu; David Maier,Papers,,dbpl1989.txt
+2,1989,paper,Mistaking Identity,Jacob Stein; T. Lougenia Anderson; David Maier,Papers,,dbpl1989.txt
+2,1989,paper,A Framework for Comparing Type Systems for Database Programming Languages,Antonio Albano; Alan Dearle; Giorgio Ghelli; Chris D. Marlin; Ronald Morrison; Renzo Orsini; David W. Stemple,Papers,,dbpl1989.txt
+2,1989,paper,Napier88 - A Database Programming Language?,Alan Dearle; Richard C. H. Connor; Fred Brown; Ronald Morrison,Papers,,dbpl1989.txt
+2,1989,paper,Types for Databases: The Galileo Experience,Antonio Albano; Giorgio Ghelli; Renzo Orsini,Papers,,dbpl1989.txt
+2,1989,paper,The ADABTPL Type System,Leonidas Fegaras; Tim Sheard; David W. Stemple,Papers,,dbpl1989.txt
+2,1989,paper,The Type System of DBPL,Florian Matthes; Joachim W. Schmidt,Papers,,dbpl1989.txt
+2,1989,paper,Can Object-Oriented Databases be Statically Typed?,Val Tannen; Peter Buneman; Atsushi Ohori,Papers,,dbpl1989.txt
+2,1989,paper,A Type System for Algebraic Database Programming Languages,Dean Jacobs,Papers,,dbpl1989.txt
+2,1989,paper,Models of Inheritance,Peter Wegner; Stanley B. Zdonik,Papers,,dbpl1989.txt
+2,1989,paper,Support for Data-Intensive Applications: Conceptual Design and Software Development,Alexander Borgida; John Mylopoulos; Joachim W. Schmidt; Ingrid Wetzel,Papers,,dbpl1989.txt
+2,1989,paper,PROQUEL: a PROgramming QUEry Language,Jean-Yves Lingat; Colette Rolland,Papers,,dbpl1989.txt
+2,1989,paper,An Extensible Rule-Based Language with Complex Objects and data-Functions,Serge Abiteboul; Stéphane Grumbach; Agnès Voisard; Emmanuel Waller,Papers,,dbpl1989.txt
+2,1989,paper,HiLog as a Platform for Database Languages,Weidong Chen; Michael Kifer; David Scott Warren,Papers,,dbpl1989.txt
+2,1989,paper,Higher-Order Logic As a Data Model,Sanjay Manchanda,Papers,,dbpl1989.txt
+2,1989,paper,Stratification as a Design Principle in Logical Query Langugages,Shamim A. Naqvi,Papers,,dbpl1989.txt
+2,1989,paper,Addressing Large Distributed Collections of Persistent Objects: The Mneme Project's Approach,J. Eliot B. Moss,Papers,,dbpl1989.txt
+2,1989,paper,"Compiling FAD, a Database Programming Language",Patrick Valduriez; Scott Danforth; Brian E. Hart; Ted Briggs; Munir Cochinwala,Papers,,dbpl1989.txt
+2,1989,paper,On Bulk Data type Constructors and Manipulation Primitives: A Framework for Analyzing Power and Complexity,Richard Hull; Jianwen Su,Papers,,dbpl1989.txt
+2,1989,paper,On the Expressive Power of the Bounded Iteration Construct,Xiaolei Qian,Papers,,dbpl1989.txt
+2,1989,paper,Basic Abstractions for a Database Programming Language,Peter A. Buhr; Glen Ditchfield; C. Robert Zarnke,Papers,,dbpl1989.txt
+3,1991,session,Organizers,,,,dbpl1991.txt
+3,1991,talk,Organizing committee,Paris C. Kanellakis (organizer); Joachim W. Schmidt (organizer),Organizers,,dbpl1991.txt
+3,1991,session,Papers,,,,dbpl1991.txt
+3,1991,paper,A Classification of Object-Oriented Database Systems,François Bancilhon,Papers,,dbpl1991.txt
+3,1991,paper,Structural Recursion as a Query Language,Val Tannen; Peter Buneman; Shamim A. Naqvi,Papers,,dbpl1991.txt
+3,1991,paper,Design Issues in a Map Language,Malcolm P. Atkinson; Christophe Lécluse; Paul Philbrow; Philippe Richard,Papers,,dbpl1991.txt
+3,1991,paper,Bulk Types: Built-In or Add-On?,Florian Matthes; Joachim W. Schmidt,Papers,,dbpl1991.txt
+3,1991,paper,"Comprehensions, a Query Notation for DBPLs",Philip W. Trinder,Papers,,dbpl1991.txt
+3,1991,paper,Rationale and Design of BULK,Steve Rozen; Dennis E. Shasha,Papers,,dbpl1991.txt
+3,1991,paper,MDM: An Object-Oriented Data Model,Joel E. Richardson; Peter M. Schwarz,Papers,,dbpl1991.txt
+3,1991,paper,An Overview of PFL,Carol Small; Alexandra Poulovassilis,Papers,,dbpl1991.txt
+3,1991,paper,Expressiveness and Complexity of Restricted Languages for Complex Objects,Stéphane Grumbach; Victor Vianu,Papers,,dbpl1991.txt
+3,1991,paper,A Remote Execution Mechanism For Distributed Homogeneous Stable Stores,Alan Dearle; John Rosenberg; Francis Vaughan,Papers,,dbpl1991.txt
+3,1991,paper,"Unifying Programming Languages and Databases: Scoping, Metadata, and Process Communication",T. H. Merrett; Heping Shang,Papers,,dbpl1991.txt
+3,1991,paper,Implementation of Information System Design Specifications: A Performance Perspective,Brian A. Nixon,Papers,,dbpl1991.txt
+3,1991,paper,Management of Multiple Models: A Metamodel for Conceptual Models,Paolo Atzeni; Riccardo Torlone,Papers,,dbpl1991.txt
+3,1991,paper,"A Pure Calculus of Subtyping, and Applications (Outline)",Luca Cardelli,Papers,,dbpl1991.txt
+3,1991,paper,A Type System that Reconsiles Classes and Extents,Peter Buneman; Atsushi Ohori,Papers,,dbpl1991.txt
+3,1991,paper,A Semantics of Object-Oriented Sets,Herman Balsters; Chris C. de Vreeze,Papers,,dbpl1991.txt
+3,1991,paper,A Type System for Object-Oriented Database Programming and Querying Languages,Yves Caseau; Laurent Perron,Papers,,dbpl1991.txt
+3,1991,paper,Objects for a Database Programming Language,Antonio Albano; Giorgio Ghelli; Renzo Orsini,Papers,,dbpl1991.txt
+3,1991,paper,From LP to LP: Programming with Constraints,Jean-Louis Lassez,Papers,,dbpl1991.txt
+3,1991,paper,Optimizing Loops in Database Programming Languages,Daniel F. Lieuwen; David J. DeWitt,Papers,,dbpl1991.txt
+3,1991,paper,A Functional DBPL Revealing High Level Optimizations,Martin Erwig; Udo W. Lipeck,Papers,,dbpl1991.txt
+3,1991,paper,Adapting Relational Optimization Technology to Deductive and Object-Oriented Declarative Database Languages,Rosana S. G. Lanzelotte; Jean-Pierre Cheiney,Papers,,dbpl1991.txt
+3,1991,paper,Using Type Transformation in Database Implementation,Leonidas Fegaras; David W. Stemple,Papers,,dbpl1991.txt
+3,1991,paper,Type-safe Linguistic Reflection,David W. Stemple; Ronald Morrison; Malcolm P. Atkinson,Papers,,dbpl1991.txt
+3,1991,paper,Subtyping and Assignment in Database Programming Languages,Richard C. H. Connor; David J. McNally; Ronald Morrison,Papers,,dbpl1991.txt
+3,1991,paper,Object Behaviors and Scripts,Guozhu Dong; Jianwen Su,Papers,,dbpl1991.txt
+3,1991,paper,Integrating Active Concepts into an Object-Oriented database System,Stella Gatziu; Andreas Geppert; Klaus R. Dittrich,Papers,,dbpl1991.txt
+3,1991,paper,Database Programming with Delayed Updates,Dean Jacobs; Richard Hull,Papers,,dbpl1991.txt
+4,1993,session,Organizers,,,,dbpl1993.txt
+4,1993,talk,Organizing committee,Catriel Beeri (organizer); Atsushi Ohori (organizer); Dennis E. Shasha (organizer),Organizers,,dbpl1993.txt
+4,1993,session,Papers,,,,dbpl1993.txt
+4,1993,paper,"Designing Linguistic Interfaces to an Object Database or What do C++, SQL, and Hell have in Common?",Tim Andrews,Papers,,dbpl1993.txt
+4,1993,paper,Extensible Grammars for Language Specialization,Luca Cardelli; Florian Matthes; Martín Abadi,Papers,,dbpl1993.txt
+4,1993,paper,Linguistic Support for Persistent Modules and Capabilities,John Rosenberg; Michael Hitchens,Papers,,dbpl1993.txt
+4,1993,paper,Octopus: A Reflective Language Mechanism for Object Manipulation,Alex Farkas; Alan Dearle,Papers,,dbpl1993.txt
+4,1993,paper,Calculi for Bags and their Complexity,Stéphane Grumbach; Tova Milo; Yoram Kornatzky,Papers,,dbpl1993.txt
+4,1993,paper,"Bulk Data Types, A Theoretical Approach",Catriel Beeri; Paula Ta-Shma,Papers,,dbpl1993.txt
+4,1993,paper,Some Properties of Query Languages for Bags,Leonid Libkin; Limsoon Wong,Papers,,dbpl1993.txt
+4,1993,paper,Ordered Types in the AQUA Data Model,Bharathi Subramanian; Stanley B. Zdonik; Theodore W. Leung; Scott L. Vandenberg,Papers,,dbpl1993.txt
+4,1993,paper,A Functional Object Language,Christian Laasch; Marc H. Scholl,Papers,,dbpl1993.txt
+4,1993,paper,The AQUA Data Model and Algebra,Theodore W. Leung; Gail Mitchell; Bharathi Subramanian; Bennet Vance; Scott L. Vandenberg; Stanley B. Zdonik,Papers,,dbpl1993.txt
+4,1993,paper,An Abstract Object-Oriented Query Execution Language,Bennet Vance,Papers,,dbpl1993.txt
+4,1993,paper,Efficient Optimization of Iterative Queries,Leonidas Fegaras,Papers,,dbpl1993.txt
+4,1993,paper,Nested Queries in Object Bases,Sophie Cluet; Guido Moerkotte,Papers,,dbpl1993.txt
+4,1993,paper,Thémis: a database programming language with integrity constraints,Véronique Benzaken; Anne Doucet,Papers,,dbpl1993.txt
+4,1993,paper,Bounded Fixpoints for Complex Objects,Dan Suciu,Papers,,dbpl1993.txt
+4,1993,paper,"Aggregate Functions, Conservative Extensions, and Linear Orders",Leonid Libkin; Limsoon Wong,Papers,,dbpl1993.txt
+4,1993,paper,First-Order Incremental Evaluation of Datalog Queries,Guozhu Dong; Jianwen Su,Papers,,dbpl1993.txt
+4,1993,paper,Database Programming in Transaction Logic,Anthony J. Bonner; Michael Kifer; Mariano P. Consens,Papers,,dbpl1993.txt
+4,1993,paper,"F&<=: integrating parametric and ""ad hoc"" second order polymorphism",Giuseppe Castagna,Papers,,dbpl1993.txt
+4,1993,paper,Building an Integrated Persistent Application,Dag I. K. Sjøberg; Malcolm P. Atkinson; João Lopes; Philip W. Trinder,Papers,,dbpl1993.txt
+4,1993,paper,A Moose and a Fox Can Aid Scientists with Data Management Problems,Janet L. Wiener; Yannis E. Ioannidis,Papers,,dbpl1993.txt
+4,1993,paper,InterSQL: A Multidatabase Transaction Programming Language,James G. Mullen; Ahmed K. Elmagarmid,Papers,,dbpl1993.txt
+4,1993,paper,The Joy of Sets,Richard C. H. Connor; Malcolm P. Atkinson; Sonia Berman; Quintin I. Cutts; Graham N. C. Kirby; Ronald Morrison,Papers,,dbpl1993.txt
+5,1995,session,Organizers,,,,dbpl1995.txt
+5,1995,talk,Organizing committee,Paolo Atzeni (organizer); Val Tannen (organizer),Organizers,,dbpl1995.txt
+5,1995,session,Papers,,,,dbpl1995.txt
+5,1995,paper,Viaggio Lungo il Nilo: OLE DB and Component Databases (abstract only),José A. Blakeley,Papers,,dbpl1995.txt
+5,1995,paper,From Database Programming to Business Process Programming,Umeshwar Dayal; Qiming Chen,Papers,,dbpl1995.txt
+5,1995,paper,Union-Types in Object-Oriented Schemes,Jan Hidders,Papers,,dbpl1995.txt
+5,1995,paper,Data Mapping and Matching: Languages for Scientific Datasets,Paris C. Kanellakis,Papers,,dbpl1995.txt
+5,1995,paper,Investigating Extension Polymorphism,Richard C. H. Connor; Dharini Balasubramaniam; Ronald Morrison,Papers,,dbpl1995.txt
+5,1995,paper,Scaling Database Languages to Higher-Order Distributed Programming,Bernd Mathiske; Florian Matthes; Joachim W. Schmidt,Papers,,dbpl1995.txt
+5,1995,paper,Consistency Checking in Complex Object Database Schemata with Integrity Constraints,Domenico Beneventano; Sonia Bergamaschi; Stefano Lodi; Claudio Sartori,Papers,,dbpl1995.txt
+5,1995,paper,A Framework for the Specification of Active Rule Language Semantics,Danilo Montesi; Riccardo Torlone,Papers,,dbpl1995.txt
+5,1995,paper,The Restricted and Bounded Fixpoint Closures of the Nested Relational Algebra are Equivalent,Marc Gyssens; Dan Suciu; Dirk Van Gucht,Papers,,dbpl1995.txt
+5,1995,paper,Semantical Considerations on Workflows: An Algebra for Intertask Dependencies,Munindar P. Singh,Papers,,dbpl1995.txt
+5,1995,paper,"To Form a More Perfect Union (Intersection, Difference)",Mitch Cherniack; Stanley B. Zdonik; Marian H. Nodine,Papers,,dbpl1995.txt
+5,1995,paper,Query Language Primitives for Programming with Incomplete Databases,Leonid Libkin,Papers,,dbpl1995.txt
+5,1995,paper,On Detecting Conflict Between Proposed Updates,Michael Doherty; Richard Hull; Marcia A. Derr; Jacques Durand,Papers,,dbpl1995.txt
+5,1995,paper,On Impossibility of Decremental Recomputation of Recursive Queries in Relational Calculus and SQL,Guozhu Dong; Leonid Libkin; Limsoon Wong,Papers,,dbpl1995.txt
+5,1995,paper,Efficient Evaluation of Aggregates on Bulk Types,Sophie Cluet; Guido Moerkotte,Papers,,dbpl1995.txt
+5,1995,paper,Database States in Lazy Functional Programming Languages: Imperative Update and Lazy Retrieval,Yoshihiko Ichikawa,Papers,,dbpl1995.txt
+5,1995,paper,An Algebraic Framework for Physical OODB Design,Leonidas Fegaras; David Maier,Papers,,dbpl1995.txt
+5,1995,paper,Scheduling Resource Usage in Object-Oriented Queries,Theodore W. Leung,Papers,,dbpl1995.txt
+5,1995,paper,IQL(2): A Model with Ubiquitous Objects,Serge Abiteboul; Cássio Souza dos Santos,Papers,,dbpl1995.txt
+5,1995,paper,Extensible Objects for Database Evolution: Language Features and Implementation Issues,Antonio Albano; Milena Diotallevi; Giorgio Ghelli,Papers,,dbpl1995.txt
+5,1995,paper,Observational Distinguishability of Databases with Object Identity,Anthony Kosky,Papers,,dbpl1995.txt
+5,1995,paper,Computing Queries on Linear Constraint Databases,Stéphane Grumbach; Zoé Lacroix,Papers,,dbpl1995.txt
+5,1995,paper,Programming Constructs for Unstructured Data,Peter Buneman; Susan B. Davidson; Dan Suciu,Papers,,dbpl1995.txt
+5,1995,paper,Finite Query Languages for Sequence Databases,Giansalvatore Mecca; Anthony J. Bonner,Papers,,dbpl1995.txt
+6,1997,session,Organizers,,,,dbpl1997.txt
+6,1997,talk,Organizing committee,Sophie Cluet (organizer); Richard Hull (organizer),Organizers,,dbpl1997.txt
+6,1997,session,Papers,,,,dbpl1997.txt
+6,1997,paper,"Eucil, Tarski, and Engler Encompassed (Preliminary Report)",Jan Paredaens; Bart Kuijpers; Gabriel M. Kuper; Luc Vandeurzen,Papers,,dbpl1997.txt
+6,1997,paper,Functional Programming: An Angry Half-Dozen,Philip Wadler,Papers,,dbpl1997.txt
+6,1997,paper,Panel Session: Metadata for Database Interoperation,Sophie Cluet; Richard C. H. Connor; Richard Hull; David Maier; Florian Matthes; Dan Suciu,Papers,,dbpl1997.txt
+6,1997,paper,"DEDALE, A Spatial Constraint Database",Stéphane Grumbach; Philippe Rigaux; Michel Scholl; Luc Segoufin,Papers,,dbpl1997.txt
+6,1997,paper,Degrees of Monotonicity of Spatial Transformations,Bart Kuijpers,Papers,,dbpl1997.txt
+6,1997,paper,Constrained Matching is Type Safe,Suad Alagic,Papers,,dbpl1997.txt
+6,1997,paper,Existentially Quantified Procedures: A Mechanism for Abstracting Type in Dynamic Typing Constructs,Richard C. H. Connor,Papers,,dbpl1997.txt
+6,1997,paper,Querying String Databases with Transducers,Anthony J. Bonner; Giansalvatore Mecca,Papers,,dbpl1997.txt
+6,1997,paper,A Structure-Based Approach to Querying Semi-Structured Data,Mary F. Fernandez; Lucian Popa; Dan Suciu,Papers,,dbpl1997.txt
+6,1997,paper,VQL: A Query Language for Multiversion Databases,Talel Abdessalem; Geneviève Jomier,Papers,,dbpl1997.txt
+6,1997,paper,Object Views and Database Restructuring,Zoé Lacroix; Claude Delobel; Philippe Brèche,Papers,,dbpl1997.txt
+6,1997,paper,Implementing Incremental View Maintenance in Nested Data Models,Akira Kawaguchi; Daniel F. Lieuwen; Inderpal Singh Mumick; Kenneth A. Ross,Papers,,dbpl1997.txt
+6,1997,paper,Incremental Recomputation of Recursive Queries with Nested Sets and Aggregate Functions,Leonid Libkin; Limsoon Wong,Papers,,dbpl1997.txt
+6,1997,paper,Towards a Language for the Fully Generic Queries,Catriel Beeri; Tova Milo; Paula Ta-Shma,Papers,,dbpl1997.txt
+6,1997,paper,On the Power of Aggregation in Relational Query Languages,Leonid Libkin; Limsoon Wong,Papers,,dbpl1997.txt
+6,1997,paper,Datalog and Description Logics: Expressive Power,Marco Cadoli; Luigi Palopoli; Maurizio Lenzerini,Papers,,dbpl1997.txt
+6,1997,paper,Formal Foundations for Optimising Aggregation Functions in Database Programming Languages,Alexandra Poulovassilis; Carol Small,Papers,,dbpl1997.txt
+6,1997,paper,Querying Multidimensional Databases,Luca Cabibbo; Riccardo Torlone,Papers,,dbpl1997.txt
+6,1997,paper,Integrating Organisational and Transactional Aspects of Cooperative Activities,Frans J. Faase; Susan J. Even; Rolf A. de By; Peter M. G. Apers,Papers,,dbpl1997.txt
+6,1997,paper,Business Conversations: A High-level System Model for Agent Coordination,Florian Matthes,Papers,,dbpl1997.txt
+6,1997,paper,Modular Composition of Transaction Programs with Deductive Databases,Anthony J. Bonner,Papers,,dbpl1997.txt
+6,1997,paper,Automatic Verification of Transactions on an Object-Oriented Database,David Spelt; Herman Balsters,Papers,,dbpl1997.txt
+6,1997,paper,Static Analysis of Transactions for Conservative Multigranularity Locking,Giuseppe Amato; Fosca Giannotti; Gianni Mainetto,Papers,,dbpl1997.txt
+7,1999,session,Organizers,,,,dbpl1999.txt
+7,1999,talk,Organizing committee,Richard Connor (organizer); Alberto O. Mendelzon (organizer),Organizers,,dbpl1999.txt
+7,1999,session,Papers,,,,dbpl1999.txt
+7,1999,paper,Semistructured Computation,Luca Cardelli,Papers,,dbpl1999.txt
+7,1999,paper,On the Power of Incremental Evaluation in SQL-Like Languages,Leonid Libkin; Limsoon Wong,Papers,,dbpl1999.txt
+7,1999,paper,Optimization of Nested SQL Queries by Tableau Equivalence,Vasilis Aggelis; Stavros S. Cosmadakis,Papers,,dbpl1999.txt
+7,1999,paper,User-Defined Aggregates in Database Languages,Haixun Wang; Carlo Zaniolo,Papers,,dbpl1999.txt
+7,1999,paper,How to Make SQL Stand for String Query Language,Gösta Grahne; Emmanuel Waller,Papers,,dbpl1999.txt
+7,1999,paper,Structured Document Transformations Based on XSL,Sebastian Maneth; Frank Neven,Papers,,dbpl1999.txt
+7,1999,paper,Extensions of Attribute Grammars for Structured Document Queries,Frank Neven,Papers,,dbpl1999.txt
+7,1999,paper,An Overview of Souk Nets: A Component-Based Paradigm for Data Source Integration,William J. McIver Jr.; Karim Keddara; Christian Och; Roger King; Clarence A. Ellis; John Todd; Nathan Getrich; Richard Osborne; Brian Temple,Papers,,dbpl1999.txt
+7,1999,paper,Defining and Handling Transient Fields in PJama,Tony Printezis; Malcolm P. Atkinson; Mick J. Jordan,Papers,,dbpl1999.txt
+7,1999,paper,A Framework for Optimizing Distributed Workflow Executions,Guozhu Dong; Richard Hull; Bharat Kumar; Jianwen Su; Gang Zhou,Papers,,dbpl1999.txt
+7,1999,paper,Querying Semistructured Data Based on Schema Matching,André Bergholz; Johann Christoph Freytag,Papers,,dbpl1999.txt
+7,1999,paper,Union Types for Semistructured Data,Peter Buneman; Benjamin C. Pierce,Papers,,dbpl1999.txt
+7,1999,paper,Query Optimization for Semistructured Data Using Path Constraints in a Deterministic Data Model,Peter Buneman; Wenfei Fan; Scott Weinstein,Papers,,dbpl1999.txt
+7,1999,paper,Expressing Topological Connectivity of Spatial Databases,Floris Geerts; Bart Kuijpers,Papers,,dbpl1999.txt
+7,1999,paper,A Representation Independent Language for Planar Spatial Databases with Euclidean Distance,Gabriel M. Kuper; Jianwen Su,Papers,,dbpl1999.txt
+7,1999,paper,An Abstract Interpretation Framework for Termination Analysis of Active Rules,James Bailey; Alexandra Poulovassilis,Papers,,dbpl1999.txt
+7,1999,paper,On the Difference between Navigating Semi-structured Data and Querying It,Gösta Grahne; Laks V. S. Lakshmanan,Papers,,dbpl1999.txt
+7,1999,paper,Ozone: Integrating Structured and Semistructured Data,Tirthankar Lahiri; Serge Abiteboul; Jennifer Widom,Papers,,dbpl1999.txt
+8,2001,session,Organizers,,,,dbpl2001.txt
+8,2001,talk,Organizing committee,Giorgio Ghelli (organizer); Gösta Grahne (organizer),Organizers,,dbpl2001.txt
+8,2001,session,Papers,,,,dbpl2001.txt
+8,2001,paper,Typechecking for Semistructured Data,Dan Suciu,Papers,,dbpl2001.txt
+8,2001,paper,Optimization Properties for Classes of Conjunctive Regular Path Queries,Alin Deutsch; Val Tannen,Papers,,dbpl2001.txt
+8,2001,paper,View-Based Query Answering and Query Containment over Semistructured Data,Diego Calvanese; Giuseppe De Giacomo; Maurizio Lenzerini; Moshe Y. Vardi,Papers,,dbpl2001.txt
+8,2001,paper,Model-Checking Based Data Retrieval,Agostino Dovier; Elisa Quintarelli,Papers,,dbpl2001.txt
+8,2001,paper,A Temporal Query Language for OLAP: Implementation and a Case Study,Alejandro A. Vaisman; Alberto O. Mendelzon,Papers,,dbpl2001.txt
+8,2001,paper,Attribute Metadata for Relational OLAP and Data Mining,T. H. Merrett,Papers,,dbpl2001.txt
+8,2001,paper,On Monotone Data Mining Languages,Toon Calders; Jef Wijsen,Papers,,dbpl2001.txt
+8,2001,paper,Reasoning about Keys for XML,Peter Buneman; Susan B. Davidson; Wenfei Fan; Carmem S. Hara; Wang Chiew Tan,Papers,,dbpl2001.txt
+8,2001,paper,TAX: A Tree Algebra for XML,H. V. Jagadish; Laks V. S. Lakshmanan; Divesh Srivastava; Keith Thompson,Papers,,dbpl2001.txt
+8,2001,paper,A Rule-Based Querying and Updating Language for XML,Wolfgang May,Papers,,dbpl2001.txt
+8,2001,paper,"Linear Approximation of Semi-algebraic Spatial Databases Using Transitive Closure Logic, in Arbitrary Dimension",Floris Geerts,Papers,,dbpl2001.txt
+8,2001,paper,A Theory of Spatio-Temporal Database Queries,Floris Geerts; Sofie Haesevoets; Bart Kuijpers,Papers,,dbpl2001.txt
+8,2001,paper,An Application-Specific Database,Kathleen Fisher; Colin R. Goodall; Karin Högstedt; Anne Rogers,Papers,,dbpl2001.txt
+8,2001,paper,A Model Theory for Generic Schema Management,Suad Alagic; Philip A. Bernstein,Papers,,dbpl2001.txt
+8,2001,paper,View Serializable Updates of Concurrent Index Structures,Stavros S. Cosmadakis; Kleoni Ioannidou; Stergios Stergiou,Papers,,dbpl2001.txt
+8,2001,paper,SQL4X: A Flexible Query Language for XML and Relational Databases,Sara Cohen; Yaron Kanza; Yehoshua Sagiv,Papers,,dbpl2001.txt
+8,2001,paper,ERX-QL: Querying an Entity-Relationship DB to Obtain XML Documents,Giuseppe Psaila,Papers,,dbpl2001.txt
+8,2001,paper,Optimising Active Database Rules by Partial Evaluation and Abstract Interpretation,James Bailey; Alexandra Poulovassilis; Simon Courtenage,Papers,,dbpl2001.txt
+8,2001,paper,Simulation of Advanced Transaction Models Using GOLOG,Iluju Kiringa,Papers,,dbpl2001.txt
+9,2003,session,Organizers,,,,dbpl2003.txt
+9,2003,talk,Organizing committee,Georg Lausen (organizer); Dan Suciu (organizer),Organizers,,dbpl2003.txt
+9,2003,session,Papers,,,,dbpl2003.txt
+9,2003,paper,CQL: A Language for Continuous Queries over Streams and Relations,Arvind Arasu; Shivnath Babu; Jennifer Widom,Papers,,dbpl2003.txt
+9,2003,paper,XPath Query Processing,Georg Gottlob; Christoph Koch,Papers,,dbpl2003.txt
+9,2003,paper,Satisfiability of XPath Expressions,Jan Hidders,Papers,,dbpl2003.txt
+9,2003,paper,Containment of Relational Queries with Annotation Propagation,Wang Chiew Tan,Papers,,dbpl2003.txt
+9,2003,paper,Avoiding Unnecessary Ordering Operations in XPath,Jan Hidders; Philippe Michiels,Papers,,dbpl2003.txt
+9,2003,paper,Consistency of Java Transactions,Suad Alagic; Jeremy Logan,Papers,,dbpl2003.txt
+9,2003,paper,Integrating Database and Programming Language Constraints,Oded Shmueli; Mukund Raghavachari; Vivek Sarkar; Rajesh Bordawekar; Michael G. Burke,Papers,,dbpl2003.txt
+9,2003,paper,A Unifying Semantics for Active Databases Using Non-Markovian Theories of Actions,Iluju Kiringa; Raymond Reiter,Papers,,dbpl2003.txt
+9,2003,paper,Modelling Dynamic Web Data,Philippa Gardner; Sergio Maffeis,Papers,,dbpl2003.txt
+9,2003,paper,Semantics of Objectified XML Constraints,Suad Alagic; David Briggs,Papers,,dbpl2003.txt
+9,2003,paper,M2ORM2: A Model for the Transparent Management of Relationally Persistent Objects,Luca Cabibbo; Roberto Porcelli,Papers,,dbpl2003.txt
+9,2003,paper,Using XQuery for Flat-File Based Scientific Datasets,Xiaogang Li; Gagan Agrawal,Papers,,dbpl2003.txt
+9,2003,paper,A Query Algebra for Fragmented XML Stream Data,Sujoe Bose; Leonidas Fegaras; David Levine; Vamsi Chaluvadi,Papers,,dbpl2003.txt
+9,2003,paper,Updates and Incremental Validation of XML Documents,Béatrice Bouchou; Mirian Halfeld Ferrari Alves,Papers,,dbpl2003.txt
+9,2003,paper,Attribute Grammars for Scalable Query Processing on XML Streams,Christoph Koch; Stefanie Scherzinger,Papers,,dbpl2003.txt
+9,2003,paper,A General Framework for Estimating XML Query Cardinality,Carlo Sartiani,Papers,,dbpl2003.txt
+10,2005,session,Organizers,,,,dbpl2005.txt
+10,2005,talk,Organizing committee,Gavin M. Bierman (organizer); Christoph Koch (organizer),Organizers,,dbpl2005.txt
+10,2005,session,Papers,,,,dbpl2005.txt
+10,2005,paper,Patterns and Types for Querying XML Documents,Giuseppe Castagna,Papers,,dbpl2005.txt
+10,2005,paper,Dual Syntax for XML Languages,Claus Brabrand; Anders Møller; Michael I. Schwartzbach,Papers,,dbpl2005.txt
+10,2005,paper,Exploiting Schemas in Data Synchronization,Nate Foster; Michael B. Greenwald; Christian Kirkegaard; Benjamin C. Pierce; Alan Schmitt,Papers,,dbpl2005.txt
+10,2005,paper,Efficiently Enumerating Results of Keyword Search,Benny Kimelfeld; Yehoshua Sagiv,Papers,,dbpl2005.txt
+10,2005,paper,Mapping Maintenance in XML P2P Databases,Dario Colazzo; Carlo Sartiani,Papers,,dbpl2005.txt
+10,2005,paper,Inconsistency Tolerance in P2P Data Integration: An Epistemic Logic Approach,Diego Calvanese; Giuseppe De Giacomo; Domenico Lembo; Maurizio Lenzerini; Riccardo Rosati,Papers,,dbpl2005.txt
+10,2005,paper,XML Data Integration with Identification,Antonella Poggi; Serge Abiteboul,Papers,,dbpl2005.txt
+10,2005,paper,Satisfiability of XPath Queries with Sibling Axes,Floris Geerts; Wenfei Fan,Papers,,dbpl2005.txt
+10,2005,paper,XML Subtree Queries: Specification and Composition,Michael Benedikt; Irini Fundulaki,Papers,,dbpl2005.txt
+10,2005,paper,On the Expressive Power of XQuery Fragments,Jan Hidders; Stefania Marrara; Jan Paredaens; Roel Vercammen,Papers,,dbpl2005.txt
+10,2005,paper,A Type Safe DOM API,Peter Thiemann,Papers,,dbpl2005.txt
+10,2005,paper,Type-Based Optimization for Regular Patterns,Michael Y. Levin; Benjamin C. Pierce,Papers,,dbpl2005.txt
+10,2005,paper,Efficient Memory Representation of XML Documents,Giorgio Busatto; Markus Lohrey; Sebastian Maneth,Papers,,dbpl2005.txt
+10,2005,paper,N-Ary Queries by Tree Automata,Joachim Niehren; Laurent Planque; Jean-Marc Talbot; Sophie Tison,Papers,,dbpl2005.txt
+10,2005,paper,Minimizing Tree Automata for Unranked Trees,Wim Martens; Joachim Niehren,Papers,,dbpl2005.txt
+10,2005,paper,Dependency-Preserving Normalization of Relational and XML Data,Solmaz Kolahi,Papers,,dbpl2005.txt
+10,2005,paper,Complexity and Approximation of Fixing Numerical Attributes in Databases Under Integrity Constraints,Leopoldo E. Bertossi; Loreto Bravo; Enrico Franconi; Andrei Lopatenko,Papers,,dbpl2005.txt
+10,2005,paper,Consistent Query Answers on Numerical Databases Under Aggregate Constraints,Sergio Flesca; Filippo Furfaro; Francesco Parisi,Papers,,dbpl2005.txt
+11,2007,session,Organizers,,,,dbpl2007.txt
+11,2007,talk,Organizing committee,Marcelo Arenas (organizer); Michael I. Schwartzbach (organizer),Organizers,,dbpl2007.txt
+11,2007,session,Papers,,,,dbpl2007.txt
+11,2007,paper,XML Publishing: Bridging Theory and Practice,Wenfei Fan,Papers,,dbpl2007.txt
+11,2007,paper,Efficient Algorithms for the Tree Homeomorphism Problem,Michaela Götz; Christoph Koch; Wim Martens,Papers,,dbpl2007.txt
+11,2007,paper,"Datalog Programs over Infinite Databases, Revisited",Sara Cohen; Joseph Gil; Evelina Zarivach,Papers,,dbpl2007.txt
+11,2007,paper,A Methodology for Coupling Fragments of XPath with Structural Indexes for XML Documents,George H. L. Fletcher; Dirk Van Gucht; Yuqing Wu; Marc Gyssens; Sofia Brenes; Jan Paredaens,Papers,,dbpl2007.txt
+11,2007,paper,Conjunctive Query Containment over Trees,Henrik Björklund; Wim Martens; Thomas Schwentick,Papers,,dbpl2007.txt
+11,2007,paper,A Better Semantics for XQuery with Side-Effects,Giorgio Ghelli; Nicola Onose; Kristoffer Høgsbro Rose; Jérôme Siméon,Papers,,dbpl2007.txt
+11,2007,paper,Repairing Inconsistent XML Write-Access Control Policies,Loreto Bravo; James Cheney; Irini Fundulaki,Papers,,dbpl2007.txt
+11,2007,paper,On the Consistent Rewriting of Conjunctive Queries Under Primary Key Constraints,Jef Wijsen,Papers,,dbpl2007.txt
+11,2007,paper,Relational Completeness of Query Languages for Annotated Databases,Floris Geerts; Jan Van den Bussche,Papers,,dbpl2007.txt
+11,2007,paper,Provenance as Dependency Analysis,James Cheney; Amal Ahmed; Umut A. Acar,Papers,,dbpl2007.txt
+11,2007,paper,A Theory of Stream Queries,Yuri Gurevich; Dirk Leinders; Jan Van den Bussche,Papers,,dbpl2007.txt
+11,2007,paper,Querying Structural and Behavioral Properties of Business Processes,Daniel Deutch; Tova Milo,Papers,,dbpl2007.txt
+11,2007,paper,Efficient Evaluation of,Christopher Ré; Dan Suciu,Papers,,dbpl2007.txt
+11,2007,paper,Succinctness of Pattern-Based Schema Languages for XML,Wouter Gelade; Frank Neven,Papers,,dbpl2007.txt
+11,2007,paper,Analysis of Imperative XML Programs,Michael G. Burke; Igor Peshansky; Mukund Raghavachari; Christoph Reichenbach,Papers,,dbpl2007.txt
+11,2007,paper,Efficient Inclusion for a Class of XML Types with Interleaving and Counting,Giorgio Ghelli; Dario Colazzo; Carlo Sartiani,Papers,,dbpl2007.txt
+11,2007,paper,Towards Practical Typechecking for Macro Tree Transducers,Alain Frisch; Haruo Hosoya,Papers,,dbpl2007.txt
+12,2009,session,Organizers,,,,dbpl2009.txt
+12,2009,talk,Organizing committee,Philippa Gardner (organizer); Floris Geerts (organizer),Organizers,,dbpl2009.txt
+12,2009,session,Papers,,,,dbpl2009.txt
+12,2009,paper,"Semantics, Types and Effects for XML Updates",Michael Benedikt; James Cheney,Papers,,dbpl2009.txt
+12,2009,paper,An Automata-Theoretic Approach to Regular XPath,Diego Calvanese; Giuseppe De Giacomo; Maurizio Lenzerini; Moshe Y. Vardi,Papers,,dbpl2009.txt
+12,2009,paper,"The Script-Writer's Dream: How to Write Great SQL in Your Own Language, and Be Sure It Will Succeed",Ezra Cooper,Papers,,dbpl2009.txt
+12,2009,paper,XML Security Views Revisited,Benoît Groz; Slawomir Staworko; Anne-Cécile Caron; Yves Roos; Sophie Tison,Papers,,dbpl2009.txt
+12,2009,paper,A Tractable Subclass of DTDs for XPath Satisfiability with Sibling Axes,Yasunori Ishihara; Takuji Morimoto; Shougo Shimizu; Kenji Hashimoto; Toru Fujiwara,Papers,,dbpl2009.txt
+12,2009,paper,General Database Statistics Using Entropy Maximization,Raghav Kaushik; Christopher Ré; Dan Suciu,Papers,,dbpl2009.txt
+13,2011,session,Organizers,,,,dbpl2011.txt
+13,2011,talk,Organizing committee,Nate Foster (organizer); Anastasios Kementsietsidis (organizer),Organizers,,dbpl2011.txt
+13,2011,session,Papers,,,,dbpl2011.txt
+13,2011,paper,PSPARQL Query Containment,Melisachew Wudage Chekol; Jérôme Euzenat; Pierre Genevès; Nabil Layaïda,Papers,,dbpl2011.txt
+13,2011,paper,Using Links to prototype a Database Wiki,James Cheney; Sam Lindley; Heiko Müller,Papers,,dbpl2011.txt
+13,2011,paper,Remote Batch Invocation for SQL Databases,William R. Cook; Ben Wiedermann,Papers,,dbpl2011.txt
+13,2011,paper,On guarded simulations and acyclic first-order languages,George H. L. Fletcher; Jan Hidders; Stijn Vansummeren; Yongming Luo; François Picalausa; Paul De Bra,Papers,,dbpl2011.txt
+13,2011,paper,Next Generation Database Programming and Execution Environment,Dirk Habich; Matthias Böhm; Maik Thiele; Benjamin Schlegel; Ulrike Fischer; Hannes Voigt; Wolfgang Lehner,Papers,,dbpl2011.txt
+13,2011,paper,Validity of Positive XPath Queries with Wildcard in the Presence of DTDs,Kenji Hashimoto; Yohei Kusunoki; Yasunori Ishihara; Toru Fujiwara,Papers,,dbpl2011.txt
+13,2011,paper,Temporal Data Model for Program Debugging,Demian Lessa; Bharat Jayaraman; Jan Chomicki,Papers,,dbpl2011.txt
+13,2011,paper,Chasing One's Tail: XPath Containment Under Cyclic DTDs,Manizheh Montazerian; Peter T. Wood,Papers,,dbpl2011.txt
+14,2015,session,Organizers,,,,dbpl2015.txt
+14,2015,talk,Organizing committee,James Cheney (organizer); Thomas Neumann (organizer),Organizers,,dbpl2015.txt
+14,2015,session,Papers,,,,dbpl2015.txt
+14,2015,paper,The Gremlin graph traversal machine and language (invited talk),Marko A. Rodriguez,Papers,,dbpl2015.txt
+14,2015,paper,A common data manipulation language for nested data in heterogeneous environments,João Costa Seco; Hugo Lourenço; Paulo Ferreira,Papers,,dbpl2015.txt
+14,2015,paper,Relational foundations for functorial data migration,David I. Spivak; Ryan Wisnesky,Papers,,dbpl2015.txt
+14,2015,paper,Abstract rewriting Approach to solve Datalog programs,Fernando Tarin Morales; Fuyuki Ishikawa; Shinichi Honiden,Papers,,dbpl2015.txt
+14,2015,paper,Requesting heterogeneous data sources with array comprehensions in hop.js,Yoann Couillec; Manuel Serrano,Papers,,dbpl2015.txt
+14,2015,paper,A Datalog-based protocol for lazy data migration in agile NoSQL Application development,Stefanie Scherzinger; Uta Störl; Meike Klettke,Papers,,dbpl2015.txt
+14,2015,paper,Function inlining in XQuery 3.0 optimization,Leonard Wörteler; Michael Grossniklaus; Christian Grün; Marc H. Scholl,Papers,,dbpl2015.txt
+14,2015,paper,Using dependent types and tactics to enable semantic optimization of language-integrated queries,Gregory Malecha; Ryan Wisnesky,Papers,,dbpl2015.txt
+14,2015,paper,Relative expressive power of downward fragments of navigational query languages on trees and chains,Jelle Hellings; Marc Gyssens; Yuqing Wu; Dirk Van Gucht; Jan Van den Bussche; Stijn Vansummeren; George H. L. Fletcher,Papers,,dbpl2015.txt
+14,2015,paper,Typing regular path query languages for data graphs,Dario Colazzo; Carlo Sartiani,Papers,,dbpl2015.txt
+15,2017,session,Organizers,,,,dbpl2017.txt
+15,2017,talk,Organizing committee,Tiark Rompf (organizer); Alexander Alexandrov (organizer),Organizers,,dbpl2017.txt
+15,2017,session,Papers,,,,dbpl2017.txt
+15,2017,paper,"Take everything from me, but leave me the comprehension: invited talk",Torsten Grust,Papers,,dbpl2017.txt
+15,2017,paper,Modern stored procedures using GraalVM: invited talk,Matthias Brantner,Papers,,dbpl2017.txt
+15,2017,paper,Bridging the semantical gap between relational data and application-level business objects with core data services: invited talk,Stefan Bäuerle; Alexander Böhm,Papers,,dbpl2017.txt
+15,2017,paper,DDO-Free XQuery,Hiroyuki Kato; Yasunori Ishihara; Torsten Grust,Papers,,dbpl2017.txt
+15,2017,paper,From relation algebra to semi-join algebra: an approach for graph query optimization,Jelle Hellings; Catherine L. Pilachowski; Dirk Van Gucht; Marc Gyssens; Yuqing Wu,Papers,,dbpl2017.txt
+15,2017,paper,The data cube as a typed linear algebra operator,José Nuno Oliveira; Hugo Daniel Macedo,Papers,,dbpl2017.txt
+15,2017,paper,AL: unified analytics in domain specific terms,Johannes Luong; Dirk Habich; Wolfgang Lehner,Papers,,dbpl2017.txt
+15,2017,paper,Property-based testing of SPARQL queries,Jesús Manuel Almendros-Jiménez; Antonio Becerra-Terón,Papers,,dbpl2017.txt
+15,2017,paper,Counting types for massive JSON datasets,Mohamed-Amine Baazizi; Dario Colazzo; Giorgio Ghelli; Carlo Sartiani,Papers,,dbpl2017.txt
+15,2017,paper,Temporal graph algebra,Vera Zaychik Moffitt; Julia Stoyanovich,Papers,,dbpl2017.txt
+15,2017,paper,Variational databases,Parisa Ataei; Arash Termehchy; Eric Walkingshaw,Papers,,dbpl2017.txt
+15,2017,paper,Locomotor: transparent migration of client-side database code,Michael J. Mior,Papers,,dbpl2017.txt
+15,2017,paper,GraphScript: implementing complex graph algorithms in SAP HANA,Marcus Paradies; Cornelia Kinder; Jan Bross; Thomas Fischer; Romans Kasperovics; Hinnerk Gildhoff,Papers,,dbpl2017.txt
+16,2019,session,Organizers,,,,dbpl2019.txt
+16,2019,talk,Organizing committee,Alvin Cheung (organizer); Kim Nguyen (organizer),Organizers,,dbpl2019.txt
+16,2019,session,Papers,,,,dbpl2019.txt
+16,2019,paper,Comprehending Ringads (keynote),Jeremy Gibbons,Papers,,dbpl2019.txt
+16,2019,paper,Programming support for database schema refactoring (keynote),Isil Dillig,Papers,,dbpl2019.txt
+16,2019,paper,Fluid data structures,Darshana Balakrishnan; Lukasz Ziarek; Oliver Kennedy,Papers,,dbpl2019.txt
+16,2019,paper,Detecting unsatisfiable CSS rules in the presence of DTDs,Nobutaka Suzuki; Takuya Okada; Yeondae Kwon,Papers,,dbpl2019.txt
+16,2019,paper,Towards compiling graph queries in relational engines,Ruby Y. Tahboub; Xilun Wu; Grégory M. Essertel; Tiark Rompf,Papers,,dbpl2019.txt
+16,2019,paper,Streaming saturation for large RDF graphs with dynamic schema information,Mohammad Amin Farvardin; Dario Colazzo; Khalid Belhajjame; Carlo Sartiani,Papers,,dbpl2019.txt
+16,2019,paper,Arc: an IR for batch and stream programming,Lars Kroll; Klas Segeljakt; Paris Carbone; Christian Schulte; Seif Haridi,Papers,,dbpl2019.txt
+16,2019,paper,On the semantics of Cypher's implicit group-by,Filip Murlak; Jan Posiadala; Pawel Susicki,Papers,,dbpl2019.txt
+16,2019,paper,Mixing set and bag semantics,Wilmer Ricciotti; James Cheney,Papers,,dbpl2019.txt
+16,2019,paper,Language-integrated provenance by trace analysis,Stefan Fehrenbach; James Cheney,Papers,,dbpl2019.txt
+17,2021,session,Organizers,,,,dbpl2021.txt
+17,2021,talk,Organizing committee,Amir Shaikhha (organizer); Norman May (organizer),Organizers,,dbpl2021.txt
+17,2021,session,Papers,,,,dbpl2021.txt
+17,2021,paper,A PACTful Agenda for Cloud Programming Research: (Invited Talk),Alvin Cheung,Papers,,dbpl2021.txt
+17,2021,paper,Unified Optimization of Declarative and Imperative Code in Relational Databases: (Invited Talk),Young-Koo Lee,Papers,,dbpl2021.txt
+17,2021,paper,Comprehending nulls,James Cheney; Wilmer Ricciotti,Papers,,dbpl2021.txt
+17,2021,paper,Debugging of Wrong and Missing Answers in SPARQL✱,Jesús Manuel Almendros-Jiménez; Antonio Becerra-Terón,Papers,,dbpl2021.txt
+17,2021,paper,Comprehending Monoids with Class,Lionel Parreaux,Papers,,dbpl2021.txt
+17,2021,paper,Optimizing Data Science Applications using Static Analysis,Bhushan Pal Singh; Mudra Sahu; S. Sudarshan,Papers,,dbpl2021.txt
+18,2025,session,Papers,,,,dbpl2025.txt
+18,2025,paper,JTutor: JSON Schema Validation Explained,Lyes Attouche; Mohamed-Amine Baazizi; Dario Colazzo; Giorgio Ghelli; Kachimsirikwuo Caleb Imo; Stefan Klessinger; Carlo Sartiani; Stefanie Scherzinger,Papers,,dbpl2025.txt
+18,2025,paper,Static Typing Meets Adaptive Optimization: A Unified Approach to Recursive Queries,Anna Herlihy; Anastasia Ailamaki; Martin Odersky,Papers,,dbpl2025.txt
+18,2025,paper,Towards Automatically Extracting the Relational Model of an Operating System,Brian Choi; George V. Neville-Neil; Alex Yuan; Avi Silberschatz; Peter Alvaro; Robert Soulé,Papers,,dbpl2025.txt
+18,2025,paper,BIRNE: Mixed-paradigm Workload Execution in SQL Engines,Tim Fischer; Denis Hirn,Papers,,dbpl2025.txt
+18,2025,paper,Efficient Enumeration of the Complete Join Search Space,Altan Birler; Thomas Neumann,Papers,,dbpl2025.txt
+18,2025,paper,Cascade: From Imperative Code to Stateful Dataflows,Marcus Schutte; Lucas Van Mol; George Christodoulou; Asterios Katsifodimos,Papers,,dbpl2025.txt
+18,2025,paper,Finitary Relational Calculus,Fritz Henglein; Mikkel Kragh Mathiesen; Mads Rehof,Papers,,dbpl2025.txt

@@ -1,0 +1,24 @@
+# DBPL 2005 (10th DBPL), held with VLDB 2005
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Gavin M. Bierman {Gavin M. Bierman Dblpbxgavinmbierman} [organizer]; Christoph Koch {Christoph Koch Dblpkxchristophkoch} [organizer]
+@session Papers | 
+Patterns and Types for Querying XML Documents | Giuseppe Castagna {Giuseppe Castagna Dblpcxgiuseppecastagna}
+Dual Syntax for XML Languages | Claus Brabrand {Claus Brabrand Dblpgbxgche}; Anders Møller {Anders Møller Dblpffxghdj}; Michael I. Schwartzbach {Michael I. Schwartzbach Dblpsxmichaelischwartzbach}
+Exploiting Schemas in Data Synchronization | J. Nathan Foster {J. Nathan Foster Dblpbfxdcfd}; Michael B. Greenwald {Michael B. Greenwald Dblpgxmichaelbgreenwald}; Christian Kirkegaard {Christian Kirkegaard Dblpcjxeae}; Benjamin C. Pierce {Benjamin C. Pierce Dblppxbenjamincpierce}; Alan Schmitt {Alan Schmitt Dblpdgxfjdc}
+Efficiently Enumerating Results of Keyword Search | Benny Kimelfeld {Benny Kimelfeld Dblphexdbjf}; Yehoshua Sagiv {Yehoshua Sagiv Dblpcgxfaig}
+Mapping Maintenance in XML P2P Databases | Dario Colazzo {Dario Colazzo Dblpcxdariocolazzo}; Carlo Sartiani {Carlo Sartiani Dblpijxfahg}
+Inconsistency Tolerance in P2P Data Integration: An Epistemic Logic Approach | Diego Calvanese {Diego Calvanese Dblpcxdiegocalvanese}; Giuseppe De Giacomo {Giuseppe De Giacomo Dblpgxgdgiacomo}; Domenico Lembo {Domenico Lembo Dblpjbxcbgi}; Maurizio Lenzerini {Maurizio Lenzerini Dblplxmlenzerini}; Riccardo Rosati {Riccardo Rosati Dblpaaxeabe}
+XML Data Integration with Identification | Antonella Poggi {Antonella Poggi Dblpadxefce}; Serge Abiteboul {Serge Abiteboul Dblpaxsergeabiteboul}
+Satisfiability of XPath Queries with Sibling Axes | Floris Geerts {Floris Geerts Dblpgxflorisgeerts}; Wenfei Fan {Wenfei Fan Dblpjexcdhc}
+XML Subtree Queries: Specification and Composition | Michael Benedikt {Michael Benedikt Dblpbxmichaelbenedikt}; Irini Fundulaki {Irini Fundulaki Dblphexgaig}
+On the Expressive Power of XQuery Fragments | Jan Hidders {Jan Hidders Dblphxjanhidders}; Stefania Marrara {Stefania Marrara Dblpbexehjh}; Jan Paredaens {Jan Paredaens Dblppxjparedaens}; Roel Vercammen {Roel Vercammen Dblpvxroelvercammen}
+A Type Safe DOM API | Peter Thiemann {Peter Thiemann Dblptxpeterthiemann}
+Type-Based Optimization for Regular Patterns | Michael Y. Levin {Michael Y. Levin Dblpbhxgajc}; Benjamin C. Pierce {Benjamin C. Pierce Dblppxbenjamincpierce}
+Efficient Memory Representation of XML Documents | Giorgio Busatto {Giorgio Busatto Dblpjgxbaha}; Markus Lohrey {Markus Lohrey Dblphgxbghe}; Sebastian Maneth {Sebastian Maneth Dblpmxsebastianmaneth}
+N-Ary Queries by Tree Automata | Joachim Niehren {Joachim Niehren Dblpnxjniehren}; Laurent Planque {Laurent Planque Dblpegxefdg}; Jean-Marc Talbot {Jean-Marc Talbot Dblptxjmtalbot}; Sophie Tison {Sophie Tison Dblptxsophietison}
+Minimizing Tree Automata for Unranked Trees | Wim Martens {Wim Martens Dblpjfxdfbh}; Joachim Niehren {Joachim Niehren Dblpnxjniehren}
+Dependency-Preserving Normalization of Relational and XML Data | Solmaz Kolahi {Solmaz Kolahi Dblpcfxeji}
+Complexity and Approximation of Fixing Numerical Attributes in Databases Under Integrity Constraints | Leopoldo E. Bertossi {Leopoldo E. Bertossi Dblpdjjxafij}; Loreto Bravo {Loreto Bravo Dblpbxloretobravo}; Enrico Franconi {Enrico Franconi Dblpfxenricofranconi}; Andrei Lopatenko {Andrei Lopatenko Dblpdfxedaj}
+Consistent Query Answers on Numerical Databases Under Aggregate Constraints | Sergio Flesca {Sergio Flesca Dblpjjxfihe}; Filippo Furfaro {Filippo Furfaro Dblpjbxcgec}; Francesco Parisi {Francesco Parisi Dblppxfrancescoparisi}

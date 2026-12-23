@@ -1,0 +1,16 @@
+# DBPL 2015 (15th DBPL), held with SPLASH 2015
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | James Cheney {James Cheney Dblpjgxdcfd} [organizer]; Thomas Neumann {Thomas Neumann Dblpnxthomasneumann} [organizer]
+@session Papers | 
+The Gremlin graph traversal machine and language (invited talk) | Marko A. Rodriguez {Marko A. Rodriguez Dblprxmarkorodriguez}
+A common data manipulation language for nested data in heterogeneous environments | João Costa Seco {João Costa Seco Dblpaixfcfj}; Hugo Lourenço {Hugo Lourenço Dblpicxefgj}; Paulo Ferreira {Paulo Ferreira Dblpbibxchci}
+Relational foundations for functorial data migration | David I. Spivak {David I. Spivak Dblpfjxfdab}; Ryan Wisnesky {Ryan Wisnesky Dblpgcxicj}
+Abstract rewriting Approach to solve Datalog programs | Fernando Tarin Morales {Fernando Tarin Morales Dblpbgjxgiee}; Fuyuki Ishikawa {Fuyuki Ishikawa Dblpadxcghb}; Shinichi Honiden {Shinichi Honiden Dblpbbxcfcc}
+Requesting heterogeneous data sources with array comprehensions in hop.js | Yoann Couillec {Yoann Couillec Dblpbgjxgief}; Manuel Serrano {Manuel Serrano Dblpsxmanuelserrano}
+A Datalog-based protocol for lazy data migration in agile NoSQL Application development | Stefanie Scherzinger {Stefanie Scherzinger Dblpsxstefaniescherzinger}; Uta Störl {Uta Störl Dblpicxbecg}; Meike Klettke {Meike Klettke Dblpkxmeikeklettke}
+Function inlining in XQuery 3.0 optimization | Leonard Wörteler {Leonard Wörteler Dblpbcbxihih}; Michael Grossniklaus {Michael Grossniklaus Dblphdxgbbe}; Christian Grün {Christian Grün Dblpcfxdgda}; Marc H. Scholl {Marc H. Scholl Dblpsxmarchscholl}
+Using dependent types and tactics to enable semantic optimization of language-integrated queries | Gregory Malecha {Gregory Malecha Dblphexhdhd}; Ryan Wisnesky {Ryan Wisnesky Dblpgcxicj}
+Relative expressive power of downward fragments of navigational query languages on trees and chains | Jelle Hellings {Jelle Hellings Dblpafxbaghb}; Marc Gyssens {Marc Gyssens Dblpgxmarcgyssens}; Yuqing Wu {Yuqing Wu Dblpcaxehd}; Dirk Van Gucht {Dirk Van Gucht Dblpgxdirkvangucht}; Jan Van den Bussche {Jan Van den Bussche Dblpbxjvdbussche}; Stijn Vansummeren {Stijn Vansummeren Dblpcixdhjh}; George H. L. Fletcher {George H. L. Fletcher Dblpfxgeorgehlfletcher}
+Typing regular path query languages for data graphs | Dario Colazzo {Dario Colazzo Dblpcxdariocolazzo}; Carlo Sartiani {Carlo Sartiani Dblpijxfahg}

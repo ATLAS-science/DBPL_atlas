@@ -1,0 +1,14 @@
+# DBPL 2011 (13th DBPL), held with VLDB 2011
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Nate Foster {J. Nathan Foster Dblpbfxdcfd} [organizer]; Anastasios Kementsietsidis {Anastasios Kementsietsidis Dblpebxfege} [organizer]
+@session Papers | 
+PSPARQL Query Containment | Melisachew Wudage Chekol {Melisachew Wudage Chekol Dblpbbgxeiid}; Jérôme Euzenat {Jérôme Euzenat Dblpifxbjc}; Pierre Genevès {Pierre Genevès Dblpgxpgeneves}; Nabil Layaïda {Nabil Layaïda Dblplxnabillayaida}
+Using Links to prototype a Database Wiki | James Cheney {James Cheney Dblpjgxdcfd}; Sam Lindley {Sam Lindley Dblpjhxejeg}; Heiko Müller {Heiko Müller Dblpmxheikomuller}
+Remote Batch Invocation for SQL Databases | William R. Cook {William R. Cook Dblpcxwilliamrcook}; Ben Wiedermann {Ben Wiedermann Dblpeexbabj}
+On guarded simulations and acyclic first-order languages | George H. L. Fletcher {George H. L. Fletcher Dblpfxgeorgehlfletcher}; Jan Hidders {Jan Hidders Dblphxjanhidders}; Stijn Vansummeren {Stijn Vansummeren Dblpcixdhjh}; Yongming Luo {Yongming Luo Dblpdexbbece}; François Picalausa {François Picalausa Dblpbaxjfij}; Paul De Bra {Paul De Bra Dblpicxfbib}
+Next Generation Database Programming and Execution Environment | Dirk Habich {Dirk Habich Dblpjhxfiag}; Matthias Böhm {Matthias Böhm Dblphfxiih}; Maik Thiele {Maik Thiele Dblpeixcjej}; Benjamin Schlegel {Benjamin Schlegel Dblphixheac}; Ulrike Fischer {Ulrike Fischer Dblpfgxcbhc}; Hannes Voigt {Hannes Voigt Dblpbjxbaic}; Wolfgang Lehner {Wolfgang Lehner Dblplxwlehner}
+Validity of Positive XPath Queries with Wildcard in the Presence of DTDs | Kenji Hashimoto {Kenji Hashimoto Dblpccxfgjc}; Yohei Kusunoki {Yohei Kusunoki Dblpbebxbdcc}; Yasunori Ishihara {Yasunori Ishihara Dblpcixcebb}; Toru Fujiwara {Toru Fujiwara Dblpfbxbjci}
+Temporal Data Model for Program Debugging | Demian Lessa {Demian Lessa Dblpdaxbajih}; Bharat Jayaraman {Bharat Jayaraman Dblpijxbied}; Jan Chomicki {Jan Chomicki Dblpcxjchomicki}
+Chasing One's Tail: XPath Containment Under Cyclic DTDs | Manizheh Montazerian {Manizheh Montazerian Dblpabxebj}; Peter T. Wood {Peter T. Wood Dblpwxpetertwood}

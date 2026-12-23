@@ -1,0 +1,32 @@
+# DBPL 1987 (1st DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | François Bancilhon {François Bancilhon Dblpcixhbi} [organizer]; Peter Buneman {Peter Buneman Dblpbxpeterbuneman} [organizer]
+@session Papers | 
+Construction and Calculus of Types for Database Systems | David W. Stemple {David W. Stemple Dblpsxdavidwstemple}; Tim Sheard {Tim Sheard Dblpsxtimsheard}
+On the Relationship of Congruence Closure and Unification | Paris C. Kanellakis {Paris C. Kanellakis Dblpkxparisckanellakis}; Peter Z. Revesz {Peter Z. Revesz Dblprxpzrevesz}
+Class Hierarchies and Their Complexity | Maurizio Lenzerini {Maurizio Lenzerini Dblplxmlenzerini}
+Static and Dynamic Type Checking | David C. J. Matthews {David C. J. Matthews Dblpibxbfeb}
+An Algebraic Model of Subtype and Inheritance | Kim B. Bruce {Kim B. Bruce Dblpbxkimbbruce}; Peter Wegner {Peter Wegner Dblpwxpeterwegner}
+Orderings and Types in Databases | Atsushi Ohori {Atsushi Ohori Dblpoxatsushiohori}
+Algorithms for Set Containment Inference | Paolo Atzeni {Paolo Atzeni Dblpaxpatzeni}; Douglas Stott Parker Jr. {Douglas Stott Parker Jr. Dblppxdsparkerjr}
+Intensional Concepts in an Object Database Model | David Beech {David Beech Dblpdjxbdhb}
+The Vision Object-Oriented Database Management System | Michael Caruso {Michael Caruso Dblpjhxdhih}; Edward Sciore {Edward Sciore Dblpeexcdae}
+Implementing Functional Databases | Guy Argo {Guy Argo Dblpedxchci}; John Hughes {John Hughes Dblphxjohnhughes}; Philip W. Trinder {Philip W. Trinder Dblpihxejfd}; Jon Fairbairn {Jon Fairbairn Dblpcexchic}; John Launchbury {John Launchbury Dblplxjlaunchbury}
+Data Abstraction amd Transaction Processing in the Database Programming Language RAPP | John G. Hughes {John G. Hughes Dblphxjohnghughes}; Michelle Connolly {Michelle Connolly Dblpcdxbhe}
+Integration Issues in Implementing Semantic Data Models | Brian A. Nixon {Brian A. Nixon Dblpdfxggha}; John Mylopoulos {John Mylopoulos Dblpmxjohnmylopoulos}
+Sharing, Persistence, and Object-Orientation: A Database Perspective | Setrag Khoshafian {Setrag Khoshafian Dblpbexggdf}; Patrick Valduriez {Patrick Valduriez Dblpvxpatrickvalduriez}
+Polymorphic Names and Iterations | Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}; Ronald Morrison {Ronald Morrison Dblpicxcbid}
+O2, an Object-Oriented Data Model | Christophe Lécluse {Christophe Lécluse Dblpicxgh}; Philippe Richard {Philippe Richard Dblpcjxcgij}; Fernando Vélez {Fernando Vélez Dblpfgxfibg}
+Object-Oriented Type Evolution | Stanley B. Zdonik {Stanley B. Zdonik Dblpzxsbzdonik}
+Semantics for Transactions in Shared Object Worlds | J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+A Practical Language to Provide Persistence and a rich Typing System | Deborah A. Baker {Deborah A. Baker Dblpeexgjdb}; David A. Fisher {David A. Fisher Dblpjaxifj}; Jonathan C. Shultis {Jonathan C. Shultis Dblpihxedjb}
+Semantics of Updates in Logic Programming | Shamim A. Naqvi {Shamim A. Naqvi Dblpbgxdaid}; Ravi Krishnamurthy {Ravi Krishnamurthy Dblpjhxfgfb}
+Control and Optimization Strategies in the Implementation of LDL | Ravi Krishnamurthy {Ravi Krishnamurthy Dblpjhxfgfb}; Carlo Zaniolo {Carlo Zaniolo Dblpzxczaniolo}
+COL: A Logic-Based Language for Complex Objects | Serge Abiteboul {Serge Abiteboul Dblpaxsergeabiteboul}; Stéphane Grumbach {Stéphane Grumbach Dblpgxsgrumbach}
+Representing Database Programs as Objects | David Maier {David Maier Dblpmxdavidmaier}
+Data and Knowledge Model: A Proposal | Maurice A. W. Houtsma {Maurice A. W. Houtsma Dblpjfxeafc}; Peter M. G. Apers {Peter M. G. Apers Dblpaxpetermgapers}
+The Semantics of Update in a Functional Database Programming Language | Rishiyur S. Nikhil {Rishiyur S. Nikhil Dblpjbxdeg}
+Towards a Formalism for Module Interconnection and Version Selection | Richard Hull {Richard Hull Dblphxrichardhull}; Dean Jacobs {Dean Jacobs Dblpjgxcjab}
+Manipulating Complex Objects | M. Lacroix {M. Lacroix Dblpfdxbgfa}; M. Vanhoedenaghe {M. Vanhoedenaghe Dblpeexeajh}

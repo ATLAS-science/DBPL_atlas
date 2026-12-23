@@ -1,0 +1,25 @@
+# DBPL 2001 (8th DBPL)
+# source: https://dblp.org/db/conf/dbpl/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Giorgio Ghelli {Giorgio Ghelli Dblpgxgiorgioghelli} [organizer]; Gösta Grahne {Gösta Grahne Dblpgxgostagrahne} [organizer]
+@session Papers | 
+Typechecking for Semistructured Data | Dan Suciu {Dan Suciu Dblpsxdansuciu}
+Optimization Properties for Classes of Conjunctive Regular Path Queries | Alin Deutsch {Alin Deutsch Dblpdxalindeutsch}; Val Tannen {Val Tannen Dblptxvaltannen}
+View-Based Query Answering and Query Containment over Semistructured Data | Diego Calvanese {Diego Calvanese Dblpcxdiegocalvanese}; Giuseppe De Giacomo {Giuseppe De Giacomo Dblpgxgdgiacomo}; Maurizio Lenzerini {Maurizio Lenzerini Dblplxmlenzerini}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+Model-Checking Based Data Retrieval | Agostino Dovier {Agostino Dovier Dblpdxadovier}; Elisa Quintarelli {Elisa Quintarelli Dblpifxghbg}
+A Temporal Query Language for OLAP: Implementation and a Case Study | Alejandro A. Vaisman {Alejandro A. Vaisman Dblpfixgbdj}; Alberto O. Mendelzon {Alberto O. Mendelzon Dblpmxaomendelzon}
+Attribute Metadata for Relational OLAP and Data Mining | T. H. Merrett {T. H. Merrett Dblpmxthmerrett}
+On Monotone Data Mining Languages | Toon Calders {Toon Calders Dblpcxtooncalders}; Jef Wijsen {Jef Wijsen Dblpwxjefwijsen}
+Reasoning about Keys for XML | Peter Buneman {Peter Buneman Dblpbxpeterbuneman}; Susan B. Davidson {Susan B. Davidson Dblpdxsbdavidson}; Wenfei Fan {Wenfei Fan Dblpjexcdhc}; Carmem S. Hara {Carmem S. Hara Dblpcgxdjbe}; Wang Chiew Tan {Wang Chiew Tan Dblptxwangchiewtan}
+TAX: A Tree Algebra for XML | H. V. Jagadish {H. V. Jagadish Dblpjxhvjagadish}; Laks V. S. Lakshmanan {Laks V. S. Lakshmanan Dblplxlvslakshmanan}; Divesh Srivastava {Divesh Srivastava Dblpsxdiveshsrivastava}; Keith Thompson {Keith Thompson Dblpcexehca}
+A Rule-Based Querying and Updating Language for XML | Wolfgang May {Wolfgang May Dblpmxwolfgangmay}
+Linear Approximation of Semi-algebraic Spatial Databases Using Transitive Closure Logic, in Arbitrary Dimension | Floris Geerts {Floris Geerts Dblpgxflorisgeerts}
+A Theory of Spatio-Temporal Database Queries | Floris Geerts {Floris Geerts Dblpgxflorisgeerts}; Sofie Haesevoets {Sofie Haesevoets Dblphxsofiehaesevoets}; Bart Kuijpers {Bart Kuijpers Dblpkxbartkuijpers}
+An Application-Specific Database | Kathleen Fisher {Kathleen Fisher Dblpidxfjig}; Colin R. Goodall {Colin R. Goodall Dblpfaxbijh}; Karin Högstedt {Karin Högstedt Dblpbhxgbhc}; Anne Rogers {Anne Rogers Dblpcgxfad}
+A Model Theory for Generic Schema Management | Suad Alagic {Suad Alagic Dblpaxsuadalagic}; Philip A. Bernstein {Philip A. Bernstein Dblpbxphilipabernstein}
+View Serializable Updates of Concurrent Index Structures | Stavros S. Cosmadakis {Stavros S. Cosmadakis Dblpebxcagd}; Kleoni Ioannidou {Kleoni Ioannidou Dblpdbxcehc}; Stergios Stergiou {Stergios Stergiou Dblpbcxgaab}
+SQL4X: A Flexible Query Language for XML and Relational Databases | Sara Cohen {Sara Cohen Dblpcxsaracohen}; Yaron Kanza {Yaron Kanza Dblpkxyaronkanza}; Yehoshua Sagiv {Yehoshua Sagiv Dblpcgxfaig}
+ERX-QL: Querying an Entity-Relationship DB to Obtain XML Documents | Giuseppe Psaila {Giuseppe Psaila Dblpifxffci}
+Optimising Active Database Rules by Partial Evaluation and Abstract Interpretation | James Bailey {James Bailey Dblpbxjamesbailey}; Alexandra Poulovassilis {Alexandra Poulovassilis Dblppxapoulovassilis}; Simon Courtenage {Simon Courtenage Dblpcxsimoncourtenage}
+Simulation of Advanced Transaction Models Using GOLOG | Iluju Kiringa {Iluju Kiringa Dblpifxdfaj}

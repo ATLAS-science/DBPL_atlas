@@ -1,0 +1,20 @@
+# One row per edition of DBPL. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	1987	1		September 1987	Roscoff, France	https://dblp.org/db/conf/dbpl/
+2	1989	2		June 4-8, 1989	Gleneden Beach, OR, USA	https://dblp.org/db/conf/dbpl/
+3	1991	3		August 27-30, 1991	Nafplion, Greece	https://dblp.org/db/conf/dbpl/
+4	1993	4		August 30 - September 1, 1993	New York, NY, USA	https://dblp.org/db/conf/dbpl/
+5	1995	5		September 6-8, 1995	Gubbio, Italy	https://dblp.org/db/conf/dbpl/
+6	1997	6		August 18-20, 1997	Estes Park, CO, USA	https://dblp.org/db/conf/dbpl/
+7	1999	7		September 1-3, 1999	Kinloch Rannoch, Scotland, UK	https://dblp.org/db/conf/dbpl/
+8	2001	8		September 8-10, 2001	Frascati, Italy	https://dblp.org/db/conf/dbpl/
+9	2003	9		September 6-8, 2003	Potsdam, Germany	https://dblp.org/db/conf/dbpl/
+10	2005	10	vldb	August 28-29, 2005	Trondheim, Norway	https://dblp.org/db/conf/dbpl/
+11	2007	11	vldb	September 23-24, 2007	Vienna, Austria	https://dblp.org/db/conf/dbpl/
+12	2009	12	vldb	August 24, 2009	Lyon, France	https://dblp.org/db/conf/dbpl/
+13	2011	13	vldb	August 29, 2011	Seattle, WA, USA	https://dblp.org/db/conf/dbpl/
+14	2015	15	splash	October 25-30, 2015	Pittsburgh, PA, USA	https://dblp.org/db/conf/dbpl/
+15	2017	16	vldb	September 1, 2017	Munich, Germany	https://dblp.org/db/conf/dbpl/
+16	2019	17	pldi	June 23, 2019	Phoenix, AZ, USA	https://dblp.org/db/conf/dbpl/
+17	2021	18	vldb	August 16, 2021	Copenhagen, Denmark	https://dblp.org/db/conf/dbpl/
+18	2025	19	sigmod	June 22-27, 2025	Berlin, Germany	https://dblp.org/db/conf/dbpl/
